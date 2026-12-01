@@ -89,7 +89,7 @@ function buildEmailHtml(data: z.infer<typeof inquirySchema>): string {
   const optedIn = intake["emailOptIn"] === true;
 
   const rows: Array<[string, string]> = [];
-  if (data.experience_type) rows.push(["Experience", data.experience_type]);
+  if (data.experience_type) rows.push(["Service", data.experience_type]);
   if (data.destination) rows.push(["Destination", data.destination]);
   if (data.dates) rows.push(["Dates", data.dates]);
   if (data.travelers) rows.push(["Travelers", data.travelers]);
@@ -184,7 +184,7 @@ function buildEmailText(data: z.infer<typeof inquirySchema>): string {
     `Name: ${data.name}`,
     `Email: ${data.email}`,
     data.phone && `Phone: ${formatPhone(data.phone)}`,
-    data.experience_type && `Experience: ${data.experience_type}`,
+    data.experience_type && `Service: ${data.experience_type}`,
     data.destination && `Destination: ${data.destination}`,
     data.dates && `Dates: ${data.dates}`,
     data.travelers && `Travelers: ${data.travelers}`,

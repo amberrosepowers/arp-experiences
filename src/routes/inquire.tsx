@@ -15,14 +15,17 @@ const inquireImage = "/photos/inquire-st-tropez-alley.jpg";
 const processImage = "/photos/card-itinerary-bar.jpg";
 const faqImage = "/photos/blog-fewer-options-spa.jpg";
 
+// Older links used these names; map them to the options the forms offer today.
+const renamedTypes: Record<string, string> = {
+  "Group Booking": "Group Travel",
+  "Hotel Only Booking": "Hotel Booking",
+};
+
 export const Route = createFileRoute("/inquire")({
   validateSearch: (search: Record<string, unknown>): { type?: string | undefined } => ({
-    // Older links used "Group Booking"; the service is now called "Group Travel".
     type:
       typeof search["type"] === "string"
-        ? search["type"] === "Group Booking"
-          ? "Group Travel"
-          : search["type"]
+        ? (renamedTypes[search["type"]] ?? search["type"])
         : undefined,
   }),
   head: () => ({
@@ -438,9 +441,10 @@ function Inquire() {
                         defaultValue={prefillType}
                         className={fieldClass}
                       >
-                        <option>Hotel Only Booking</option>
+                        <option>Hotel Booking</option>
                         <option>Bespoke Itinerary Planning</option>
                         <option>Group Travel</option>
+                        <option>Experiences</option>
                         <option>Cruise</option>
                         <option>Villa</option>
                         <option>Yacht Charter</option>
@@ -622,9 +626,10 @@ function Inquire() {
                         What travel services are you looking for?
                       </label>
                       <select id="servicesWanted" name="servicesWanted" className={fieldClass}>
-                        <option>Hotel Only Booking</option>
+                        <option>Hotel Booking</option>
                         <option>Bespoke Itinerary Planning</option>
                         <option>Group Travel</option>
+                        <option>Experiences</option>
                         <option>Cruise</option>
                         <option>Villa</option>
                         <option>Yacht Charter</option>
