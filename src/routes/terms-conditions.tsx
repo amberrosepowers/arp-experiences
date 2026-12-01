@@ -72,8 +72,8 @@ const sections = [
   {
     heading: "Planning & Fee Policy",
     body: [
-      "Hotel, villa, cruise, and yacht and private jet charter bookings carry no planning fee from ARP Experiences.",
-      "Planning, research, curation, and service fees, where applicable, are due in full before work begins and are non-refundable, as described on our Services page.",
+      "Hotel and cruise bookings, including hotel reservations made through our client booking portal, carry no planning fee from ARP Experiences. Planning fees for other services, if any, are discussed during your consultation and agreed before work begins.",
+      "Planning, research, curation, and service fees, where applicable, are due in full before work begins and are non-refundable.",
       "Flight ticketing fees are due at the time of ticketing and are non-refundable.",
       "Fees charged by ARP Experiences are separate from travel costs, bookings, and other third-party charges unless otherwise noted.",
     ],

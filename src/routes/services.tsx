@@ -8,7 +8,7 @@ export const Route = createFileRoute("/services")({
       {
         name: "description",
         content:
-          "Complimentary hotel, villa, cruise, and charter bookings, bespoke itinerary planning, group experiences, and flights from ARP Experiences.",
+          "Complimentary hotel and cruise bookings, plus villas, charters, bespoke itinerary planning, group experiences, and flights from ARP Experiences.",
       },
       { property: "og:title", content: "Services — ARP Experiences" },
       {
@@ -82,7 +82,7 @@ const offerings: Offering[] = [
           "Exclusive welcome amenities",
           "Additional benefits based on the property and partner program",
         ],
-        investment: "Complimentary",
+        investment: "Always complimentary",
         pricingNote:
           "Share your travel dates and destination, and we'll send a curated selection of hotel options at no cost.",
       },
@@ -104,7 +104,7 @@ const offerings: Offering[] = [
         paragraphs2: [
           "Portal access is reserved for registered ARP Experiences clients — reach out through our inquiry page to be welcomed in. Not every hotel partner is available in the portal just yet; if you don't see the hotel you're looking for, simply reach out and we'll arrange it directly, with applicable preferred partner benefits applied.",
         ],
-        investment: "Complimentary",
+        investment: "Always complimentary",
         externalLink: "https://trips.foratravel.com/arp-experiences/book",
         externalLinkLabel: "Go to Client Portal",
       },
@@ -138,7 +138,7 @@ const offerings: Offering[] = [
           "Pre-trip call a week before departure",
           "Post-trip call to gather feedback & refine future travel experiences",
         ],
-        investment: "Planning fees begin at $525",
+        investment: "Planning fees, if any, are discussed during your consultation",
         feeTiers: [
           {
             label: "Optional Concierge Planning",
@@ -146,7 +146,7 @@ const offerings: Offering[] = [
             description: "Dining, spa, golf, and wellness reservations arranged around your itinerary.",
           },
         ],
-        finenote: "One planning fee, outlined for your approval before work begins.",
+        finenote: "Everything you choose is outlined in one quote for your approval before work begins.",
       },
     ],
   },
@@ -186,9 +186,9 @@ const offerings: Offering[] = [
           },
           {
             label: "Group Sourcing & Proposal Development",
-            investment: "Planning fees apply",
+            investment: "Discussed during your consultation",
             description:
-              "If you'd like us to research properties, identify the right fit, negotiate group rates and concessions, meeting space and F&B minimums, and request and evaluate proposals on your behalf, planning fees apply. They reflect the scope of your group's requirements and are outlined following an initial consultation, before work begins.",
+              "If you'd like us to research properties, identify the right fit, negotiate group rates and concessions, meeting space and F&B minimums, and request and evaluate proposals on your behalf, any planning fees reflect the scope of your group's requirements and are discussed during an initial consultation, before work begins.",
           },
           {
             label: "Additional Group Planning",
@@ -214,9 +214,9 @@ const offerings: Offering[] = [
         paragraphs: [
           "Whether you have a particular villa or yacht in mind, or would like us to find the right fit, we arrange it with the same personal attention as any hotel reservation, and stay in touch with the owner, crew, or operator before you arrive.",
         ],
-        investment: "Complimentary",
+        investment: "Planning fees, if any, are discussed during your consultation",
         pricingNote:
-          "Share your dates, destination, and party size, and we'll send a curated selection of options at no cost.",
+          "Share your dates, destination, and party size, and we'll send a curated selection of options.",
       },
       {
         title: "Cruise Bookings",
@@ -228,7 +228,7 @@ const offerings: Offering[] = [
           "If you already know which cruise line and sailing you'd like to book, we can arrange it on your behalf with the same care and attention as any hotel reservation. Cruises often include onboard credit and other benefits depending on the ship, sailing, and partner program.",
           "Among the cruise lines we work with are Aman at Sea, Belmond, Explora Journeys, Four Seasons Yachts, National Geographic | Lindblad Expeditions, Orient Express Sailing Yachts, Ponant, Sea Cloud Cruises, Silversea, The Ritz-Carlton Yacht Collection, and Uniworld.",
         ],
-        investment: "Complimentary",
+        investment: "Always complimentary",
         pricingNote:
           "Share your travel dates and preferences, and we'll send a curated selection of sailings at no cost.",
       },
@@ -248,7 +248,7 @@ const offerings: Offering[] = [
         paragraphs: [
           "We keep every moving piece connected — and when plans change, our flights desk team is there. Our 24/7 support means you have someone to turn to when a flight is delayed, a connection shifts, or the unexpected happens mid-trip. No waiting in an airport queue. No navigating another time zone alone. Just someone who already knows where you're going — and will help you get there.",
         ],
-        investment: "$50 ticketing fee per passenger",
+        investment: "Ticketing fees shared upon inquiry",
       },
     ],
   },
@@ -473,8 +473,8 @@ function Services() {
           <h2 className="mx-auto mt-6 max-w-2xl text-3xl md:text-4xl">Planning & Fee Policy</h2>
           <div className="mx-auto mt-8 max-w-2xl space-y-4 text-sm font-light leading-relaxed text-muted-foreground">
             <p>
-              All planning, research, curation, and service fees are due in full before work begins
-              and are non-refundable.
+              Any planning or service fees are agreed with you during your consultation, are due in
+              full before work begins, and are non-refundable.
             </p>
             <p>Flight ticketing fees are due at the time of ticketing and are non-refundable.</p>
             <p>

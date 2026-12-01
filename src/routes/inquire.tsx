@@ -74,7 +74,7 @@ const process = [
   {
     n: "03",
     title: "Formalize",
-    body: "Hotel, villa, cruise, and charter bookings are complimentary, including a curated selection of options when you share your dates and destination. For bespoke itinerary planning and group sourcing, a contract is signed and the planning fee is settled before work begins.",
+    body: "Hotel and cruise bookings are always complimentary, including a curated selection of options when you share your dates and destination. For villas, charters, bespoke itineraries, and group travel, any planning fees are discussed during your consultation, and everything is agreed before work begins.",
   },
   {
     n: "04",
@@ -119,16 +119,16 @@ const flightClasses = ["Premium Economy", "Business Class", "First Class", "No f
 
 const faqs = [
   {
-    q: "Why are hotel, villa, cruise, and charter bookings complimentary?",
-    a: "Hotels, villa partners, cruise lines, yacht and private jet charter operators, and other preferred hospitality partners compensate us when we arrange eligible bookings through our professional relationships. This allows us to provide the booking service at no additional cost to you while still offering personal planning, communication with the property, cruise line, or operator, and ongoing support.",
+    q: "Why are hotel and cruise bookings complimentary?",
+    a: "Hotels, cruise lines, and our other preferred hospitality partners compensate us when we arrange eligible bookings through our professional relationships. This allows us to provide hotel and cruise bookings at no additional cost to you, whether we reserve your stay for you or you book through our client portal, while still offering personal planning, communication with the property or cruise line, and ongoing support.",
   },
   {
-    q: "Why do you charge a planning fee for bespoke itinerary planning?",
-    a: "This work involves considerably more than making reservations. The planning fee covers the time, research, expertise, creative direction, supplier communication, itinerary development, revisions, coordination, and ongoing support required to design a trip around you. It also allows us to remain focused on your experience rather than relying only on supplier commissions. Once the planning fee is settled, we can thoughtfully research and select the right options, even when a particular recommendation does not generate commission. The fee is based on the scope and complexity of your trip and is discussed before work begins.",
+    q: "Is there a fee for bespoke itinerary planning?",
+    a: "It depends on the trip. A bespoke itinerary involves considerably more than making reservations: the research, creative direction, supplier communication, revisions, and ongoing support required to design a trip around you. Where a planning fee applies, it allows us to stay focused on your experience rather than relying only on supplier commissions, so we can recommend the right options even when they do not generate commission. Planning fees, if any, are discussed during your consultation, before any work begins.",
   },
   {
-    q: "How are planning fees determined?",
-    a: "Each fee reflects the destination, length, and complexity of the trip, and the level of support involved. Bespoke itinerary planning and group sourcing are scoped following an initial consultation. Your fee is always outlined for your approval before any work begins.",
+    q: "Why don't you publish set fees?",
+    a: "Because no two trips ask for the same thing. Hotel and cruise bookings are always complimentary. For villas, charters, bespoke itineraries, and group travel, we would rather understand what you have in mind first, so planning fees, if any, are discussed during your consultation. Anything agreed is outlined in one clear quote for your approval before work begins.",
   },
   {
     q: "I already booked my hotel directly. Can we still work together?",
@@ -148,7 +148,7 @@ const faqs = [
   },
   {
     q: "Can I work with ARP Experiences for a short weekend away?",
-    a: "Absolutely. We work with travelers planning everything from a single hotel stay to a longer, more layered trip. For bespoke itinerary planning, the scope and planning fee will depend on the destination, length, complexity, and level of support required.",
+    a: "Absolutely. We work with travelers planning everything from a single hotel stay to a longer, more layered trip. For bespoke itinerary planning, the scope, and any planning fee, will depend on the destination, length, complexity, and level of support required.",
   },
   {
     q: "Do you work with Airbnb or VRBO?",
@@ -173,7 +173,7 @@ const finePrint = [
   {
     name: "agreeFees",
     description:
-      "Hotel, villa, cruise, and yacht and private jet charter bookings are complimentary. Bespoke Itinerary Planning begins at $525, with concierge planning available to add, and group fees are outlined after an initial consultation. Whatever you choose, you'll receive one clear quote to approve before any work begins.",
+      "Hotel and cruise bookings are always complimentary, whether we book for you or you reserve through our client portal. For villas, charters, bespoke itineraries, and group travel, planning fees, if any, are discussed during your consultation. Whatever you choose, you'll receive one clear quote to approve before any work begins.",
     agreement: "Yes, I agree to pay any planning fees if applicable to my chosen services.",
   },
   {
@@ -672,8 +672,8 @@ function Inquire() {
                     </p>
                     <div>
                       <p className={labelClass}>
-                        Do you need flights? (Premium economy, business, and first class only — $50
-                        ticketing fee per passenger)
+                        Do you need flights? (Premium economy, business, and first class only; a
+                        ticketing fee applies)
                       </p>
                       <CheckboxRow name="flightClasses" options={flightClasses} />
                     </div>
