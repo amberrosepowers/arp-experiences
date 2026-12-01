@@ -67,7 +67,7 @@ const offerings: Offering[] = [
       {
         title: "Hotel Only Booking",
         num: "01",
-        inquireType: "Hotel Only Booking",
+        inquireType: "Hotel Booking",
         inquireLabel: "Inquire about Hotel Booking",
         lede: "A more personal layer to hotel bookings — whether you know exactly where you want to stay, or you're looking for us to uncover the right place.",
         paragraphs: [
