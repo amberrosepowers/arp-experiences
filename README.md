@@ -2,7 +2,7 @@
 
 I want to build aa website for my company ARP EXPERIENCES. I want warm rich tones like in the inspiration photos above  and current logo idea attached as well. I Ama talking inspiration from Hotel Balzac Paris for my color palette, font and elevated aesthetic. I will need the following pages for my website: HOME, ABOUT, SERVICES, BLOG, INQUIRE,  FAQ (optional). Here is my creative brief belowL:
 
-ARP Experiences is a relationship-led travel and hospitality company creating exceptional travel and gathering experiences for discerning clients.
+ARP Experiences is a relationship-led travel and hospitality company creating exceptional travel and gathering experiences.
 
 Founded by Amber Rose Powers, ARP Experiences brings together over 20 years of experience across fashion, boutique hospitality, experiential design, relationship management, partnerships, and luxury travel.
 

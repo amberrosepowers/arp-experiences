@@ -15,7 +15,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "ARP Experiences is a relationship-led travel and hospitality company creating exceptional travel and gathering experiences for discerning clients.",
+          "ARP Experiences is a relationship-led travel and hospitality company creating exceptional travel and gathering experiences.",
       },
       { property: "og:title", content: "ARP Experiences — Travel, thoughtfully experienced." },
       {
@@ -178,7 +178,7 @@ function Home() {
           </h1>
           <p className="mx-auto mt-8 max-w-3xl text-base font-light leading-relaxed !text-primary-foreground/80 md:text-lg">
             ARP Experiences is a relationship-led travel and hospitality company creating
-            exceptional travel and gathering experiences for discerning clients. We don't simply
+            exceptional travel and gathering experiences. We don't simply
             arrange travel. We create experiences around it.
           </p>
           <p className="mx-auto mt-10 max-w-4xl font-display text-2xl leading-tight md:text-4xl">
