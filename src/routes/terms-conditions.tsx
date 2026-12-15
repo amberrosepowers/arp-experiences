@@ -25,7 +25,7 @@ const sections = [
   {
     heading: "Our Services",
     body: [
-      "ARP Experiences provides travel advisory services, including hotel, villa, cruise, and yacht and private jet charter bookings, bespoke itinerary planning, group travel, flight arrangements, and a la carte travel services, as described on our Services page.",
+      "ARP Experiences provides travel advisory services, including coastal stays (hotel, villa, cruise, and yacht and private jet charter bookings), itinerary planning and experiences, group travel, and flight arrangements, as described on our Services page.",
     ],
   },
   {
@@ -72,7 +72,7 @@ const sections = [
   {
     heading: "Planning & Fee Policy",
     body: [
-      "Hotel and cruise bookings, including hotel reservations made through our client booking portal, carry no planning fee from ARP Experiences. Planning fees for other services, if any, are discussed during your consultation and agreed before work begins.",
+      "Hotel and cruise bookings, including hotel reservations made through our client booking portal, carry no planning fee from ARP Experiences, and neither does planning a client's first itinerary with us. Planning fees for other services, if any, are discussed during your consultation and agreed before work begins.",
       "Planning, research, curation, and service fees, where applicable, are due in full before work begins and are non-refundable.",
       "Flight ticketing fees are due at the time of ticketing and are non-refundable.",
       "Fees charged by ARP Experiences are separate from travel costs, bookings, and other third-party charges unless otherwise noted.",

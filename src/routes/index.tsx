@@ -1,23 +1,25 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 
-const heroPlaceholder = "/photos/hero-balzac-lobby.jpg";
+const heroPlaceholder = "/photos/service-travel-malta.jpg";
 const founderPortrait = "/photos/founder-amber.jpg";
 
-const cardHotel = "/photos/offering-hotel-seafront-room.jpg";
-const cardItinerary = "/photos/offering-flights-paris-dusk.jpg";
-const cardGroup = "/photos/service-gatherings-dining.jpg";
-const cardALaCarte = "/photos/service-travel-malta.jpg";
+const cardStays = "/photos/offering-hotel-seafront-room.jpg";
+const cardExperiences = "/photos/inquire-st-tropez-alley.jpg";
+const cardGroup = "/photos/blog-gathering-tropical-restaurant.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "ARP Experiences — Travel, thoughtfully experienced." },
+      { title: "ARP Experiences — Coastal travel, thoughtfully experienced." },
       {
         name: "description",
         content:
-          "ARP Experiences is a relationship-led travel and hospitality company creating exceptional travel and gathering experiences.",
+          "ARP Experiences is a relationship-led travel company specializing in coastal travel: beachfront hotels, island escapes, surf and sailing, and exceptional seaside stays.",
       },
-      { property: "og:title", content: "ARP Experiences — Travel, thoughtfully experienced." },
+      {
+        property: "og:title",
+        content: "ARP Experiences — Coastal travel, thoughtfully experienced.",
+      },
       {
         property: "og:description",
         content: "Exceptional places. Personal relationships. Experiences worth remembering.",
@@ -25,14 +27,14 @@ export const Route = createFileRoute("/")({
       { property: "og:type", content: "website" },
       {
         property: "og:image",
-        content: "https://www.arpexperiences.com/photos/hero-balzac-lobby-wide.jpg",
+        content: "https://www.arpexperiences.com/photos/service-travel-malta.jpg",
       },
       { property: "og:image:width", content: "1600" },
-      { property: "og:image:height", content: "1200" },
+      { property: "og:image:height", content: "2133" },
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:image",
-        content: "https://www.arpexperiences.com/photos/hero-balzac-lobby-wide.jpg",
+        content: "https://www.arpexperiences.com/photos/service-travel-malta.jpg",
       },
     ],
   }),
@@ -122,32 +124,25 @@ const testimonials = [
 
 const services = [
   {
-    n: "01",
-    label: "Hotel Only Booking",
-    body: "Preferred partner perks and VIP treatment, booked through our direct hotel relationships — breakfast, upgrades, hotel credits, early check-in & late check-out, where available.",
-    to: "hotel-only-bookings",
-    img: cardHotel,
+    n: "I",
+    label: "Coastal Stays",
+    body: "Beachfront hotels, island resorts, cruises, and seaside villas, with preferred partner benefits and a personal introduction before you arrive. Hotel and cruise bookings are always complimentary.",
+    to: "coastal-stays",
+    img: cardStays,
   },
   {
-    n: "02",
-    label: "Bespoke Itinerary Planning",
-    body: "From accommodations, transportation and tours to optional concierge planning — itineraries planned intentionally around how you want your travel experience to feel.",
-    to: "bespoke-itinerary-planning",
-    img: cardItinerary,
+    n: "II",
+    label: "Itineraries & Experiences",
+    body: "Trips shaped around the water, from the Portuguese coast to island hopping, with signature moments like surf, sailing, and private boat days. Your first itinerary with us is complimentary.",
+    to: "itineraries-experiences",
+    img: cardExperiences,
   },
   {
-    n: "03",
-    label: "Group Travel",
-    body: "From hotel sourcing to room blocks, rate negotiation, meeting spaces, and concessions — let us help guide your off-sites, weddings, retreats, corporate gatherings, and milestone celebrations.",
-    to: "group-bookings-experiences",
+    n: "III",
+    label: "Group Travel & Retreats",
+    body: "Off-sites, incentive trips, retreats, and celebrations by the sea, from sourcing and negotiation to the shared moments that bring a group together.",
+    to: "group-travel",
     img: cardGroup,
-  },
-  {
-    n: "04",
-    label: "A La Carte Services",
-    body: "Cruises, flights, villas, yacht charters, and private aviation — plus tickets to hard-to-get events — arranged individually or in addition to other planning services.",
-    to: "cruise-bookings",
-    img: cardALaCarte,
   },
 ];
 
@@ -159,7 +154,7 @@ function Home() {
         <div className="relative h-[78vh] min-h-[520px] w-full overflow-hidden">
           <img
             src={heroPlaceholder}
-            alt="Wood-paneled hotel lobby with black-and-white checkerboard marble floor"
+            alt="Stone archway framing a yacht in a sunlit Malta harbor"
             width={1440}
             height={1920}
             className="h-full w-full object-cover"
@@ -174,12 +169,12 @@ function Home() {
       <section className="bg-walnut text-primary-foreground">
         <div className="mx-auto max-w-[1400px] px-6 py-16 text-center md:px-12 md:py-20">
           <h1 className="mx-auto max-w-4xl text-5xl leading-[1.05] md:text-7xl">
-            Where travel, hospitality, and experience design align.
+            Coastlines, islands, and the places that stay with you.
           </h1>
           <p className="mx-auto mt-8 max-w-3xl text-base font-light leading-relaxed !text-primary-foreground/80 md:text-lg">
-            ARP Experiences is a relationship-led travel and hospitality company creating
-            exceptional travel and gathering experiences. We don't simply
-            arrange travel. We create experiences around it.
+            ARP Experiences is a relationship-led travel company specializing in coastal travel:
+            beachfront hotels, island escapes, surf and sailing, and seaside stays we know
+            firsthand. We don't simply arrange travel. We create experiences around it.
           </p>
           <p className="mx-auto mt-10 max-w-4xl font-display text-2xl leading-tight md:text-4xl">
             Travel, thoughtfully experienced.
@@ -192,7 +187,7 @@ function Home() {
 
       {/* Services */}
       <section className="mx-auto max-w-[1400px] px-6 pt-16 pb-24 md:px-12 md:pt-20 md:pb-32">
-        <div className="grid gap-x-10 gap-y-14 sm:grid-cols-2">
+        <div className="grid gap-x-10 gap-y-14 md:grid-cols-3">
           {services.map((s) => (
             <Link key={s.label} to="/services" hash={s.to} className="group block">
               <div className="overflow-hidden">
