@@ -3,7 +3,7 @@ import { PageHeader, Section } from "@/components/page-shell";
 
 const founderPortrait = "/photos/founder-amber.jpg";
 const partnersImage = "/photos/alluz-golden-bedroom.jpg";
-const approachImage = "/photos/stay-arched-door-sunset.jpg";
+const approachImage = "/photos/comporta-beamed-suite.jpg";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -97,7 +97,11 @@ function About() {
         centered
         eyebrow="About"
         title="Where travel, hospitality, and experience design align."
-        intro="ARP Experiences is a relationship-led travel company designing exceptional stays and experiences along the world's most beautiful coastlines. We don't simply arrange travel; we create the experience around it."
+        intro={[
+          "ARP Experiences is a relationship-led travel company born from a love of hospitality and experience design.",
+          "We have a deep admiration for the ocean and every shore it touches: a rugged Atlantic coastline, a glamorous riviera, a remote island with world-class surf, a fishing village at first light, or open water from the deck of a yacht.",
+          "We don\u2019t simply arrange travel; we design how it feels.",
+        ]}
         introClassName="max-w-4xl"
       />
 
@@ -111,7 +115,7 @@ function About() {
         <div className="grid items-start gap-14 md:grid-cols-2">
           <img
             src={approachImage}
-            alt="Arched doorway open to a sunset over the water"
+            alt="Suite with a vaulted beamed ceiling opening onto a sunlit terrace"
             loading="lazy"
             width={900}
             height={1125}
