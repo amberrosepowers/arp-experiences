@@ -194,7 +194,7 @@ function EmailOptIn() {
 
 function FinePrintSection() {
   return (
-    <div className="space-y-8 border-t border-border pt-10">
+    <div className="space-y-8 pt-10">
       <p className="font-display text-2xl text-highlight">Let's Review the Fine Print</p>
       {finePrint
         .filter((item) => !item.optional)
@@ -238,6 +238,7 @@ function Inquire() {
           referral_source: String(data.get("referral") ?? ""),
           form_type: "quick",
           intake_details: {
+            totalBudget: String(data.get("budget") ?? ""),
             agreedPlanningFees: data.get("agreeTerms") === "on",
             agreedPackagedPricing: data.get("agreeTerms") === "on",
             agreedCommunication: data.get("agreeTerms") === "on",
@@ -299,15 +300,28 @@ function Inquire() {
                 <div className="grid gap-10 sm:grid-cols-2">
                   <div>
                     <label className={labelClass} htmlFor="phone">
-                      Phone
+                      Phone *
                     </label>
-                    <input id="phone" name="phone" maxLength={50} className={fieldClass} />
+                    <input
+                      id="phone"
+                      name="phone"
+                      type="tel"
+                      required
+                      maxLength={50}
+                      className={fieldClass}
+                    />
                   </div>
                   <div>
                     <label className={labelClass} htmlFor="type">
-                      Type of experience
+                      Type of experience *
                     </label>
-                    <select id="type" name="type" defaultValue={prefillType} className={fieldClass}>
+                    <select
+                      id="type"
+                      name="type"
+                      required
+                      defaultValue={prefillType}
+                      className={fieldClass}
+                    >
                       <option>Hotel Booking</option>
                       <option>Flights</option>
                       <option>Itinerary Planning</option>
@@ -349,20 +363,41 @@ function Inquire() {
                   </div>
                 </div>
 
-                <div>
-                  <label className={labelClass} htmlFor="travelers">
-                    Number of travelers
-                  </label>
-                  <input id="travelers" name="travelers" maxLength={50} className={fieldClass} />
+                <div className="grid gap-10 sm:grid-cols-2">
+                  <div>
+                    <label className={labelClass} htmlFor="travelers">
+                      Number of travelers *
+                    </label>
+                    <input
+                      id="travelers"
+                      name="travelers"
+                      required
+                      maxLength={50}
+                      className={fieldClass}
+                    />
+                  </div>
+                  <div>
+                    <label className={labelClass} htmlFor="budget">
+                      Approximate budget *
+                    </label>
+                    <input
+                      id="budget"
+                      name="budget"
+                      required
+                      maxLength={200}
+                      className={fieldClass}
+                    />
+                  </div>
                 </div>
 
                 <div>
                   <label className={labelClass} htmlFor="details">
-                    Tell us about the trip you have in mind
+                    Tell us about the trip you have in mind *
                   </label>
                   <textarea
                     id="details"
                     name="details"
+                    required
                     rows={5}
                     maxLength={2000}
                     className={fieldClass}
@@ -371,9 +406,15 @@ function Inquire() {
 
                 <div>
                   <label className={labelClass} htmlFor="referral">
-                    Who can we thank for referring you?
+                    Who can we thank for referring you? *
                   </label>
-                  <input id="referral" name="referral" maxLength={200} className={fieldClass} />
+                  <input
+                    id="referral"
+                    name="referral"
+                    required
+                    maxLength={200}
+                    className={fieldClass}
+                  />
                 </div>
 
                 <FinePrintSection />
