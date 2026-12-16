@@ -5,7 +5,7 @@ const founderPortrait = "/photos/founder-amber.jpg";
 
 const cardStays = "/photos/offering-hotel-seafront-room.jpg";
 const cardVillas = "/photos/service-travel-malta.jpg";
-const cardExperiences = "/photos/comporta-beamed-suite.jpg";
+const cardExperiences = "/photos/lisbon-rooftops-golden-hour.jpg";
 const cardSignature = "/photos/nazare-single-wave.jpg";
 const cardGroup = "/photos/comporta-indoor-pool.jpg";
 const promiseBackground = "/photos/comporta-empty-beach.jpg";
