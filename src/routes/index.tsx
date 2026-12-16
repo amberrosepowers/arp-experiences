@@ -7,12 +7,14 @@ const cardStays = "/photos/offering-hotel-seafront-room.jpg";
 const cardVillas = "/photos/service-travel-malta.jpg";
 const cardExperiences = "/photos/beach-restaurant-sunset.jpg";
 const cardSignature = "/photos/nazare-single-wave.jpg";
-const cardGroup = "/photos/roundhill-room-veranda.jpg";
+const cardGroup = "/photos/comporta-indoor-pool.jpg";
+const wideSuite = "/photos/white-ocean-suite.jpg";
+const promiseBackground = "/photos/comporta-empty-beach.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "ARP Experiences — Coastal travel, thoughtfully experienced." },
+      { title: "ARP Experiences — Designing exceptional stays & experiences along the world’s most beautiful coastlines." },
       {
         name: "description",
         content:
@@ -20,7 +22,7 @@ export const Route = createFileRoute("/")({
       },
       {
         property: "og:title",
-        content: "ARP Experiences — Coastal travel, thoughtfully experienced.",
+        content: "ARP Experiences — Designing exceptional stays & experiences along the world’s most beautiful coastlines.",
       },
       {
         property: "og:description",
@@ -29,14 +31,14 @@ export const Route = createFileRoute("/")({
       { property: "og:type", content: "website" },
       {
         property: "og:image",
-        content: "https://www.arpexperiences.com/photos/coast-dunes-beach-club-wide.jpg",
+        content: "https://www.arpexperiences.com/photos/og-roundhill-pool.jpg",
       },
-      { property: "og:image:width", content: "2133" },
-      { property: "og:image:height", content: "1600" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:image",
-        content: "https://www.arpexperiences.com/photos/coast-dunes-beach-club-wide.jpg",
+        content: "https://www.arpexperiences.com/photos/og-roundhill-pool.jpg",
       },
     ],
   }),
@@ -239,9 +241,29 @@ function Home() {
         </section>
       </div>
 
+      {/* Hotel image */}
+      <section className="mx-auto max-w-[1400px] px-6 pb-24 md:px-12 md:pb-32">
+        <img
+          src={wideSuite}
+          alt="Bright white hotel suite with floor-to-ceiling windows open to the sea"
+          loading="lazy"
+          width={2000}
+          height={1500}
+          className="aspect-[4/3] w-full object-cover md:aspect-[16/9]"
+        />
+      </section>
+
       {/* CTA */}
-      <section className="bg-deep text-primary-foreground">
-        <div className="mx-auto max-w-[1400px] px-6 py-24 text-center md:px-12">
+      <section className="relative overflow-hidden bg-deep text-primary-foreground">
+        <img
+          src={promiseBackground}
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
+          className="absolute inset-0 h-full w-full object-cover"
+        />
+        <div className="absolute inset-0 bg-deep/55" />
+        <div className="relative mx-auto max-w-[1400px] px-6 py-28 text-center md:px-12 md:py-36">
           <p className="eyebrow !text-primary-foreground/70">Brand promise</p>
           <h2 className="mx-auto mt-6 max-w-3xl text-4xl leading-tight md:text-6xl">
             Exceptional places. Personal relationships. Experiences worth remembering.
