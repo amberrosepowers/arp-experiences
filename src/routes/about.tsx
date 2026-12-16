@@ -98,7 +98,7 @@ function About() {
         eyebrow="About"
         title="Where travel, hospitality, and experience design align."
         intro={[
-          "ARP Experiences is a relationship-led travel company born from a love of hospitality and experience design.",
+          "ARP Experiences is a relationship-led travel company born from a love of hotels, hospitality and experience design.",
           "We have a deep admiration for the ocean and every shore it touches: a rugged Atlantic coastline, a glamorous riviera, a remote island with world-class surf, a fishing village at first light, or open water from the deck of a yacht. Just as much, we love a well-considered hotel, one with warmth, character, beautiful design and genuine hospitality.",
           "We don\u2019t simply arrange travel; we design how it feels.",
         ]}
