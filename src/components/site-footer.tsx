@@ -6,7 +6,7 @@ const instagramPreview = [
   "/photos/coast-golden-cliffs.jpg",
   "/photos/roundhill-pool-loungers.jpg",
   "/photos/dunes-beach-house.jpg",
-  "/photos/roundhill-palm-sunset.jpg",
+  "/photos/beach-cove-loungers.jpg",
 ];
 
 export function SiteFooter() {
