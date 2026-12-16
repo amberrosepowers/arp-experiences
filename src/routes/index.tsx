@@ -190,8 +190,7 @@ function Home() {
             at first light, or open water from the deck of a yacht.
           </p>
           <p className="mx-auto mt-5 max-w-3xl text-base font-light leading-relaxed text-pretty !text-primary-foreground/80 md:text-lg">
-            We don&rsquo;t simply arrange travel; we design every detail around how you want it to
-            feel.
+            We don&rsquo;t simply arrange travel; we design how it feels.
           </p>
           <p className="mx-auto mt-10 max-w-4xl font-display text-2xl leading-tight md:text-4xl">
             Travel, thoughtfully experienced.
