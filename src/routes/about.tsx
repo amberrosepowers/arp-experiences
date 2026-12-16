@@ -2,8 +2,8 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHeader, Section } from "@/components/page-shell";
 
 const founderPortrait = "/photos/founder-amber.jpg";
-const partnersImage = "/photos/roundhill-palm-sunset.jpg";
-const approachImage = "/photos/comporta-beamed-suite.jpg";
+const partnersImage = "/photos/comporta-beamed-suite.jpg";
+const approachImage = "/photos/beach-cove-loungers.jpg";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -115,7 +115,7 @@ function About() {
         <div className="grid items-start gap-14 md:grid-cols-2">
           <img
             src={approachImage}
-            alt="Suite with a vaulted beamed ceiling opening onto a sunlit terrace"
+            alt="Clear turquoise water in a quiet cove lined with loungers"
             loading="lazy"
             width={900}
             height={1125}
@@ -167,7 +167,7 @@ function About() {
             </div>
             <img
               src={partnersImage}
-              alt="Palms framing a sunset over a Caribbean bay"
+              alt="Suite with a vaulted beamed ceiling opening onto a sunlit terrace"
               loading="lazy"
               width={900}
               height={1200}
