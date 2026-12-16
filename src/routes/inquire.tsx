@@ -12,7 +12,7 @@ import {
 import { submitInquiry } from "@/lib/inquiries.functions";
 
 const inquireImage = "/photos/alluz-golden-bedroom.jpg";
-const processImage = "/photos/coast-cliffs-surf-beach.jpg";
+const processImage = "/photos/coast-boardwalk-sunset.jpg";
 const faqImage = "/photos/comporta-indoor-pool.jpg";
 
 // Older links used these names; map them to the options the forms offer today.
@@ -501,7 +501,7 @@ function Inquire() {
           <div className="mt-14 grid gap-14 md:grid-cols-[1fr_1.2fr] md:items-start">
             <img
               src={processImage}
-              alt="Golden cliffs above a long Atlantic beach"
+              alt="Wooden boardwalk leading over the sand to the Atlantic at sunset"
               loading="lazy"
               width={900}
               height={1125}
