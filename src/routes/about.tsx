@@ -4,7 +4,6 @@ import { PageHeader, Section } from "@/components/page-shell";
 const founderPortrait = "/photos/founder-amber.jpg";
 const partnersImage = "/photos/comporta-beamed-suite.jpg";
 const approachImage = "/photos/lisbon-azulejo-hallway.jpg";
-const coastImage = "/photos/wave-rocks-loungers.jpg";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -139,17 +138,6 @@ function About() {
             </div>
           </div>
         </div>
-      </Section>
-
-      <Section className="!pb-0">
-        <img
-          src={coastImage}
-          alt="A wave breaking over dark rocks beside a terrace of white sun loungers"
-          loading="lazy"
-          width={1600}
-          height={2133}
-          className="aspect-[4/5] w-full object-cover object-[center_72%] md:aspect-[3/2]"
-        />
       </Section>
 
       <Section className="!pb-12 md:!pb-16">

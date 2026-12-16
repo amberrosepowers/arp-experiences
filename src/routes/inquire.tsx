@@ -11,8 +11,9 @@ import {
 } from "@/components/ui/accordion";
 import { submitInquiry } from "@/lib/inquiries.functions";
 
-const processImage = "/photos/coast-boardwalk-sunset.jpg";
-const faqImage = "/photos/restaurant-deck-golden-hour.jpg";
+const processImage = "/photos/restaurant-deck-golden-hour.jpg";
+const sprayImage = "/photos/wave-rocks-loungers.jpg";
+const faqImage = "/photos/coast-boardwalk-sunset.jpg";
 
 // Older links used these names; map them to the options the forms offer today.
 const renamedTypes: Record<string, string> = {
@@ -487,12 +488,23 @@ function Inquire() {
       </Section>
 
       <Section className="!pt-0">
+        <img
+          src={sprayImage}
+          alt="A wave breaking over dark rocks beside a terrace of white sun loungers"
+          loading="lazy"
+          width={1600}
+          height={2133}
+          className="aspect-[4/5] w-full object-cover object-[center_72%] md:aspect-[3/2]"
+        />
+      </Section>
+
+      <Section className="!pt-0">
         <div className="border-t border-border pt-16">
           <p className="eyebrow text-center">Our Process</p>
           <div className="mt-14 grid gap-14 md:grid-cols-[1fr_1.2fr] md:items-start">
             <img
               src={processImage}
-              alt="Wooden boardwalk leading over the sand to the Atlantic at sunset"
+              alt="Open-air restaurant with woven lamps and long wooden tables in golden light"
               loading="lazy"
               width={900}
               height={1125}
@@ -535,7 +547,7 @@ function Inquire() {
           </div>
           <img
             src={faqImage}
-            alt="Open-air restaurant with woven lamps and long wooden tables in golden light"
+            alt="Wooden boardwalk leading over the sand to the Atlantic at sunset"
             loading="lazy"
             width={900}
             height={1125}
