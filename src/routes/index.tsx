@@ -133,13 +133,6 @@ const services = [
     img: cardStays,
   },
   {
-    n: "II",
-    label: "Villas, Charters, Cruises & Flights",
-    body: "Private villas, yacht charters, private aviation, cruises, and flights — arranged individually or in addition to other planning services.",
-    to: "villas-charters-cruises",
-    img: cardVillas,
-  },
-  {
     n: "III",
     label: "Itinerary Planning",
     body: "From accommodations, transportation and tours to optional concierge planning — itineraries planned intentionally around how you want your travel experience to feel.",
@@ -147,18 +140,25 @@ const services = [
     img: cardExperiences,
   },
   {
-    n: "IV",
-    label: "Signature Experiences",
-    body: "The experience the trip is built around — a big-wave experience in Nazaré, private chefs and guided days, and access to Formula 1, championship golf, concerts, and sporting events.",
-    to: "signature-experiences",
-    img: cardSignature,
-  },
-  {
     n: "V",
     label: "Group Travel & Retreats",
     body: "From hotel sourcing to room blocks, rate negotiation, meeting spaces, and concessions — let us help guide your off-sites, weddings, retreats, corporate gatherings, and milestone celebrations.",
     to: "group-travel",
     img: cardGroup,
+  },
+  {
+    n: "II",
+    label: "Villas, Charters, Cruises & Flights",
+    body: "Private villas, yacht charters, private aviation, cruises, and flights — arranged individually or in addition to other planning services.",
+    to: "villas-charters-cruises",
+    img: cardVillas,
+  },
+  {
+    n: "IV",
+    label: "Signature Experiences",
+    body: "The experience the trip is built around — a big-wave experience in Nazaré, private chefs and guided days, and access to Formula 1, championship golf, concerts, and sporting events.",
+    to: "signature-experiences",
+    img: cardSignature,
   },
 ];
 

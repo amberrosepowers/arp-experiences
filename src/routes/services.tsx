@@ -94,43 +94,6 @@ const offerings: Offering[] = [
     ],
   },
   {
-    slug: "villas-charters-cruises",
-    img: "/photos/service-travel-malta.jpg",
-    imgAlt: "Stone archway framing a yacht in a Malta harbor",
-    blocks: [
-      {
-        title: "Villas, Charters, Cruises & Flights",
-        num: "II",
-        inquireType: "Villa",
-        inquireLabel: "Inquire about Villas, Charters, Cruises & Flights",
-        lede: "Private villas, crewed yachts, private jets, cruises, and flights — arranged through partners we know and trust.",
-        feeTiers: [
-          {
-            label: "Villas & Charters",
-            description:
-              "Whether you have a particular villa, yacht, or private jet in mind, or would like us to find the right fit, we arrange it with the same personal attention as any hotel reservation, and stay in touch with the owner, crew, or operator before you arrive.",
-            investment: "Planning fees, if any, are discussed during your consultation.",
-          },
-          {
-            label: "Cruises",
-            description:
-              "If you already know which cruise line and sailing you'd like to book, we can arrange it on your behalf with the same care and attention. Cruises often include onboard credit and other benefits depending on the ship, sailing, and partner program. Among the cruise lines we work with are Aman at Sea, Belmond, Explora Journeys, Four Seasons Yachts, National Geographic | Lindblad Expeditions, Orient Express Sailing Yachts, Ponant, Sea Cloud Cruises, Silversea, The Ritz-Carlton Yacht Collection, and Uniworld.",
-            investment: "Always complimentary.",
-          },
-          {
-            label: "Flights",
-            description:
-              "Flights from premium economy through first class are arranged and managed alongside the rest of your itinerary. When plans change, our flights desk team is there, with 24/7 support when a flight is delayed, a connection shifts, or the unexpected happens mid-trip.",
-            investment:
-              "A $50 per person ticketing fee applies to flight bookings. Any additional planning fees are discussed during your consultation.",
-          },
-        ],
-        finenote:
-          "Share your dates, destination, and party size, and we'll send a curated selection of options.",
-      },
-    ],
-  },
-  {
     slug: "itinerary-planning",
     img: "/photos/comporta-beamed-suite.jpg",
     imgAlt: "Suite with a vaulted beamed ceiling opening onto a sunlit terrace",
@@ -169,32 +132,6 @@ const offerings: Offering[] = [
         ],
         finenote:
           "Everything you choose is outlined in one quote for your approval before work begins.",
-      },
-    ],
-  },
-  {
-    slug: "signature-experiences",
-    img: "/photos/experience-atlantic-waves.jpg",
-    imgAlt: "Atlantic waves rolling in under a grey sky",
-    blocks: [
-      {
-        title: "Signature Experiences",
-        num: "IV",
-        inquireType: "Experiences",
-        inquireLabel: "Inquire about Signature Experiences",
-        lede: "Sometimes the experience is the reason for the trip — and everything else is planned around it.",
-        paragraphs: [
-          "Through our trusted destination partners, we arrange the moments that are difficult to find or book on your own — from a big-wave experience in Nazaré to a private chef at your villa or a guided day with a local expert. Whether it's a single experience or the centerpiece of a larger journey, we can plan the stay, transportation, and the rest of the trip around it.",
-          "We also secure access to sought-after events: Formula 1, championship golf, concerts, and the sporting moments worth traveling for.",
-        ],
-        items: [
-          "Big-wave experiences in Nazaré and other once-in-a-lifetime moments",
-          "Tickets to Formula 1, championship golf, concerts, and sporting events",
-          "Private chefs, guides, and specialists",
-          "Accommodations and transportation planned around the experience",
-          "Arranged for individuals, couples, families, and groups",
-        ],
-        investment: "Planning fees, if any, are discussed during your consultation",
       },
     ],
   },
@@ -245,6 +182,69 @@ const offerings: Offering[] = [
               "For management of on-site logistics, off-site activities, dining, transportation, or other event and gathering needs, additional planning fees apply based on the scope and complexity of the engagement.",
           },
         ],
+      },
+    ],
+  },
+  {
+    slug: "villas-charters-cruises",
+    img: "/photos/service-travel-malta.jpg",
+    imgAlt: "Stone archway framing a yacht in a Malta harbor",
+    blocks: [
+      {
+        title: "Villas, Charters, Cruises & Flights",
+        num: "II",
+        inquireType: "Villa",
+        inquireLabel: "Inquire about Villas, Charters, Cruises & Flights",
+        lede: "Private villas, crewed yachts, private jets, cruises, and flights — arranged through partners we know and trust.",
+        feeTiers: [
+          {
+            label: "Villas & Charters",
+            description:
+              "Whether you have a particular villa, yacht, or private jet in mind, or would like us to find the right fit, we arrange it with the same personal attention as any hotel reservation, and stay in touch with the owner, crew, or operator before you arrive.",
+            investment: "Planning fees, if any, are discussed during your consultation.",
+          },
+          {
+            label: "Cruises",
+            description:
+              "If you already know which cruise line and sailing you'd like to book, we can arrange it on your behalf with the same care and attention. Cruises often include onboard credit and other benefits depending on the ship, sailing, and partner program. Among the cruise lines we work with are Aman at Sea, Belmond, Explora Journeys, Four Seasons Yachts, National Geographic | Lindblad Expeditions, Orient Express Sailing Yachts, Ponant, Sea Cloud Cruises, Silversea, The Ritz-Carlton Yacht Collection, and Uniworld.",
+            investment: "Always complimentary.",
+          },
+          {
+            label: "Flights",
+            description:
+              "Flights from premium economy through first class are arranged and managed alongside the rest of your itinerary. When plans change, our flights desk team is there, with 24/7 support when a flight is delayed, a connection shifts, or the unexpected happens mid-trip.",
+            investment:
+              "A $50 per person ticketing fee applies to flight bookings. Any additional planning fees are discussed during your consultation.",
+          },
+        ],
+        finenote:
+          "Share your dates, destination, and party size, and we'll send a curated selection of options.",
+      },
+    ],
+  },
+  {
+    slug: "signature-experiences",
+    img: "/photos/experience-atlantic-waves.jpg",
+    imgAlt: "Atlantic waves rolling in under a grey sky",
+    blocks: [
+      {
+        title: "Signature Experiences",
+        num: "IV",
+        inquireType: "Experiences",
+        inquireLabel: "Inquire about Signature Experiences",
+        lede: "Sometimes the experience is the reason for the trip — and everything else is planned around it.",
+        paragraphs: [
+          "Through our trusted destination partners, we arrange the moments that are difficult to find or book on your own — from a big-wave experience in Nazaré to a private chef at your villa or a guided day with a local expert. Whether it's a single experience or the centerpiece of a larger journey, we can plan the stay, transportation, and the rest of the trip around it.",
+          "We also secure access to sought-after events: Formula 1, championship golf, concerts, and the sporting moments worth traveling for.",
+        ],
+        items: [
+          "Big-wave experiences in Nazaré and other once-in-a-lifetime moments",
+          "Tickets to Formula 1, championship golf, concerts, and sporting events",
+          "Private chefs, guides, and specialists",
+          "Accommodations and transportation planned around the experience",
+          "Arranged for individuals, couples, families, and groups",
+        ],
+        investment: "Planning fees, if any, are discussed during your consultation",
       },
     ],
   },
