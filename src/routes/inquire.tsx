@@ -12,8 +12,8 @@ import {
 import { submitInquiry } from "@/lib/inquiries.functions";
 
 const inquireImage = "/photos/inquire-st-tropez-alley.jpg";
-const processImage = "/photos/card-itinerary-bar.jpg";
-const faqImage = "/photos/blog-fewer-options-spa.jpg";
+const processImage = "/photos/coast-golden-cliffs.jpg";
+const faqImage = "/photos/stay-veranda-palms.jpg";
 
 // Older links used these names; map them to the options the forms offer today.
 const renamedTypes: Record<string, string> = {
@@ -806,7 +806,7 @@ function Inquire() {
           <div className="mt-14 grid gap-14 md:grid-cols-[1fr_1.2fr] md:items-start">
             <img
               src={processImage}
-              alt="Warm walnut cocktail bar with backlit glass shelving"
+              alt="Golden cliffs above a long Atlantic beach"
               loading="lazy"
               width={900}
               height={1125}
@@ -849,7 +849,7 @@ function Inquire() {
           </div>
           <img
             src={faqImage}
-            alt="Dark marble spa corridor with a sauna beyond"
+            alt="Shaded veranda with a table for two among the palms"
             loading="lazy"
             width={900}
             height={1125}

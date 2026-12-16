@@ -60,7 +60,6 @@
   --oxblood: oklch(0.34 0.088 27);
   --brass: oklch(0.62 0.078 72);
   --atlantic: #2b4860;
-  --ink: #1f3140;
   --seaglass: #5f8a78;
 
   /* Where each brand color is used */
@@ -68,17 +67,17 @@
   --highlight: var(--atlantic);
 
   --background: var(--parchment);
-  --foreground: var(--ink);
+  --foreground: var(--walnut);
   --card: oklch(0.975 0.012 88);
-  --card-foreground: var(--ink);
+  --card-foreground: var(--walnut);
   --popover: oklch(0.975 0.012 88);
-  --popover-foreground: var(--ink);
+  --popover-foreground: var(--walnut);
   --primary: var(--deep);
   --primary-foreground: oklch(0.965 0.015 88);
   --secondary: var(--sand);
-  --secondary-foreground: var(--ink);
+  --secondary-foreground: var(--walnut);
   --muted: oklch(0.93 0.02 86);
-  --muted-foreground: oklch(0.48 0.025 70);
+  --muted-foreground: oklch(0.5 0.03 62);
   --accent: var(--brass);
   --accent-foreground: oklch(0.98 0.01 88);
   --destructive: oklch(0.45 0.14 28);
@@ -123,12 +122,12 @@
   font-weight: 400;
   letter-spacing: 0.28em;
   text-transform: uppercase;
-  color: color-mix(in oklab, var(--ink) 62%, transparent);
+  color: color-mix(in oklab, var(--walnut) 62%, transparent);
 }
 
 @utility rule-thin {
   height: 1px;
-  background: color-mix(in oklab, var(--ink) 22%, transparent);
+  background: color-mix(in oklab, var(--walnut) 22%, transparent);
 }
 
 @utility link-underline {

@@ -1,11 +1,11 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 
-const heroPlaceholder = "/photos/service-travel-malta.jpg";
+const heroPlaceholder = "/photos/roundhill-infinity-pool.jpg";
 const founderPortrait = "/photos/founder-amber.jpg";
 
-const cardStays = "/photos/offering-hotel-seafront-room.jpg";
-const cardExperiences = "/photos/inquire-st-tropez-alley.jpg";
-const cardGroup = "/photos/blog-gathering-tropical-restaurant.jpg";
+const cardStays = "/photos/villa-on-the-rocks.jpg";
+const cardExperiences = "/photos/coast-aerial-cliffs-bay.jpg";
+const cardGroup = "/photos/roundhill-pavilion.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -27,14 +27,14 @@ export const Route = createFileRoute("/")({
       { property: "og:type", content: "website" },
       {
         property: "og:image",
-        content: "https://www.arpexperiences.com/photos/service-travel-malta.jpg",
+        content: "https://www.arpexperiences.com/photos/coast-dunes-beach-club-wide.jpg",
       },
-      { property: "og:image:width", content: "1600" },
-      { property: "og:image:height", content: "2133" },
+      { property: "og:image:width", content: "2133" },
+      { property: "og:image:height", content: "1600" },
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:image",
-        content: "https://www.arpexperiences.com/photos/service-travel-malta.jpg",
+        content: "https://www.arpexperiences.com/photos/coast-dunes-beach-club-wide.jpg",
       },
     ],
   }),
@@ -154,7 +154,7 @@ function Home() {
         <div className="relative h-[78vh] min-h-[520px] w-full overflow-hidden">
           <img
             src={heroPlaceholder}
-            alt="Stone archway framing a yacht in a sunlit Malta harbor"
+            alt="Infinity pool meeting the sea, with a single palm on the horizon"
             width={1440}
             height={1920}
             className="h-full w-full object-cover"

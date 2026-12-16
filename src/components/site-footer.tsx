@@ -1,12 +1,12 @@
 import { Link } from "@tanstack/react-router";
 
 const instagramPreview = [
-  "/photos/hero-balzac-lobby.jpg",
-  "/photos/service-travel-malta.jpg",
-  "/photos/blog-fewer-options-spa.jpg",
-  "/photos/inquire-st-tropez-alley.jpg",
-  "/photos/offering-flights-paris-dusk.jpg",
-  "/photos/about-closing-staircase.jpg",
+  "/photos/roundhill-infinity-pool.jpg",
+  "/photos/villa-on-the-rocks.jpg",
+  "/photos/experience-atlantic-waves.jpg",
+  "/photos/roundhill-pool-loungers.jpg",
+  "/photos/coast-boardwalk-sunset.jpg",
+  "/photos/beach-cove-loungers.jpg",
 ];
 
 export function SiteFooter() {

@@ -2,8 +2,8 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHeader, Section } from "@/components/page-shell";
 
 const founderPortrait = "/photos/founder-amber.jpg";
-const partnersImage = "/photos/about-closing-staircase.jpg";
-const approachImage = "/photos/about-approach-window-flowers.jpg";
+const partnersImage = "/photos/roundhill-veranda.jpg";
+const approachImage = "/photos/stay-arched-door-sunset.jpg";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -23,14 +23,14 @@ export const Route = createFileRoute("/about")({
       { property: "og:type", content: "website" },
       {
         property: "og:image",
-        content: "https://www.arpexperiences.com/photos/about-approach-window-flowers.jpg",
+        content: "https://www.arpexperiences.com/photos/coast-dunes-beach-club-wide.jpg",
       },
       { property: "og:image:width", content: "1600" },
       { property: "og:image:height", content: "2133" },
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:image",
-        content: "https://www.arpexperiences.com/photos/about-approach-window-flowers.jpg",
+        content: "https://www.arpexperiences.com/photos/coast-dunes-beach-club-wide.jpg",
       },
     ],
   }),
@@ -111,7 +111,7 @@ function About() {
         <div className="grid items-start gap-14 md:grid-cols-2">
           <img
             src={approachImage}
-            alt="Fresh flowers on a desk beside a tall window"
+            alt="Arched doorway open to a sunset over the water"
             loading="lazy"
             width={900}
             height={1125}
@@ -163,7 +163,7 @@ function About() {
             </div>
             <img
               src={partnersImage}
-              alt="Grand curved staircase with wrought-iron railing and glass orb lighting"
+              alt="Breezy veranda with striped awnings and a checkered floor"
               loading="lazy"
               width={900}
               height={1200}

@@ -18,14 +18,14 @@ export const Route = createFileRoute("/services")({
       { property: "og:type", content: "website" },
       {
         property: "og:image",
-        content: "https://www.arpexperiences.com/photos/service-travel-malta.jpg",
+        content: "https://www.arpexperiences.com/photos/villa-on-the-rocks.jpg",
       },
       { property: "og:image:width", content: "1600" },
       { property: "og:image:height", content: "2133" },
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:image",
-        content: "https://www.arpexperiences.com/photos/service-travel-malta.jpg",
+        content: "https://www.arpexperiences.com/photos/villa-on-the-rocks.jpg",
       },
     ],
   }),
@@ -62,8 +62,8 @@ type Offering = {
 const offerings: Offering[] = [
   {
     slug: "coastal-stays",
-    img: "/photos/offering-hotel-seafront-room.jpg",
-    imgAlt: "Hotel room with arched balcony doors opening onto palms and the sea",
+    img: "/photos/villa-on-the-rocks.jpg",
+    imgAlt: "White villa on the rocks above clear turquoise water",
     blocks: [
       {
         title: "Coastal Stays",
@@ -96,8 +96,8 @@ const offerings: Offering[] = [
   },
   {
     slug: "itineraries-experiences",
-    img: "/photos/inquire-st-tropez-alley.jpg",
-    imgAlt: "A narrow St Tropez lane opening onto the sea",
+    img: "/photos/coast-aerial-cliffs-bay.jpg",
+    imgAlt: "Cliffs above a wide Atlantic bay, with a seaside town beyond",
     blocks: [
       {
         title: "Itineraries & Experiences",
@@ -130,8 +130,8 @@ const offerings: Offering[] = [
   },
   {
     slug: "group-travel",
-    img: "/photos/blog-gathering-tropical-restaurant.jpg",
-    imgAlt: "Open-air restaurant set for a group, with tropical plants and a sculptural chandelier",
+    img: "/photos/roundhill-pavilion.jpg",
+    imgAlt: "Open pavilion with striped awnings and a checkered floor, looking out to the sea",
     blocks: [
       {
         title: "Group Travel & Retreats",
