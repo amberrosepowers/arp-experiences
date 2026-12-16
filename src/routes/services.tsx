@@ -95,8 +95,8 @@ const offerings: Offering[] = [
   },
   {
     slug: "itinerary-planning",
-    img: "/photos/comporta-beamed-suite.jpg",
-    imgAlt: "Suite with a vaulted beamed ceiling opening onto a sunlit terrace",
+    img: "/photos/lisbon-rooftops-golden-hour.jpg",
+    imgAlt: "Lisbon rooftops at golden hour, looking across the Tagus to the bridge",
     blocks: [
       {
         title: "Bespoke Itinerary Planning",
