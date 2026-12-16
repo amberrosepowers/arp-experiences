@@ -195,7 +195,7 @@ function Home() {
       </section>
 
       {/* Services */}
-      <div className="bg-sand">
+      <div>
         <section className="mx-auto max-w-[1400px] px-6 pt-16 pb-24 md:px-12 md:pt-20 md:pb-32">
           <div className="grid gap-x-10 gap-y-14 sm:grid-cols-2">
             {services.map((s) => (
@@ -240,7 +240,7 @@ function Home() {
       </section>
 
       {/* Founder */}
-      <section className="bg-secondary/70">
+      <section>
         <div className="mx-auto max-w-[1400px] px-6 pb-12 pt-24 md:px-12 md:pb-16 md:pt-32">
           <div className="grid items-center gap-14 md:grid-cols-2">
             <img
@@ -282,7 +282,7 @@ function Home() {
           {testimonials.map((t) => (
             <div
               key={t.name}
-              className="w-[300px] shrink-0 snap-start border border-border bg-secondary/40 p-8 md:w-[360px]"
+              className="w-[300px] shrink-0 snap-start border border-border p-8 md:w-[360px]"
             >
               <p className="font-display text-3xl text-brass">&ldquo;</p>
               <p className="-mt-4 text-sm font-light leading-relaxed text-muted-foreground">

@@ -137,7 +137,7 @@ function About() {
       </Section>
 
       <Section className="!pb-12 md:!pb-16">
-        <div className="bg-secondary/70">
+        <div>
           <div className="grid items-stretch gap-0 md:grid-cols-2">
             <div className="order-2 px-6 py-16 md:order-1 md:px-12 md:py-20">
               <p className="eyebrow">Preferred Partners</p>
