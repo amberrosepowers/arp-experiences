@@ -407,7 +407,7 @@ function Services() {
         centered
         eyebrow="Services"
         title="Work with Us."
-        intro="Five ways to work with us, from a single hotel stay to a fully planned trip. Each is planned around your preferences and how you want the time away to feel."
+        intro="From a single hotel stay to a fully planned trip, we would love to work with you. Every trip is planned around your preferences and how you want your time away to feel."
         introClassName="max-w-4xl"
       />
 
