@@ -174,7 +174,7 @@ function Home() {
             alt="Infinity pool with a lone palm, opening onto a deep blue bay"
             width={1440}
             height={1920}
-            className="h-full w-full object-cover object-[center_70%]"
+            className="h-full w-full object-cover object-[center_65%]"
           />
         </div>
       </section>
