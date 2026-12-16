@@ -141,14 +141,14 @@ const services = [
   {
     n: "III",
     label: "Itinerary Planning",
-    body: "Trips shaped around the water, from the Portuguese coast to island hopping, with signature moments like surf, sailing, and private boat days.",
+    body: "Trips planned around you, from city to coast, with signature moments like surf, sailing, and private boat days woven in.",
     to: "itinerary-planning",
     img: cardExperiences,
   },
   {
     n: "IV",
     label: "Group Travel & Retreats",
-    body: "Off-sites, incentive trips, retreats, and celebrations by the sea, from sourcing and negotiation to the shared moments that bring a group together.",
+    body: "Off-sites, incentive trips, retreats, and celebrations, from sourcing and negotiation to the shared moments that bring a group together.",
     to: "group-travel",
     img: cardGroup,
   },
@@ -210,8 +210,7 @@ function Home() {
                     className="aspect-[4/5] w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04]"
                   />
                 </div>
-                <p className="mt-6 font-display text-2xl text-brass">{s.n}</p>
-                <h3 className="link-underline mt-2 inline-block text-2xl">{s.label}</h3>
+                <h3 className="link-underline mt-6 inline-block text-2xl">{s.label}</h3>
                 <p className="mt-4 max-w-sm text-sm font-light leading-relaxed text-muted-foreground">
                   {s.body}
                 </p>
@@ -284,7 +283,7 @@ function Home() {
               key={t.name}
               className="w-[300px] shrink-0 snap-start border border-border p-8 md:w-[360px]"
             >
-              <p className="font-display text-3xl text-brass">&ldquo;</p>
+              <p className="font-display text-3xl text-mist">&ldquo;</p>
               <p className="-mt-4 text-sm font-light leading-relaxed text-muted-foreground">
                 {t.quote}
               </p>

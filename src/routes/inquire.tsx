@@ -815,7 +815,7 @@ function Inquire() {
             <div className="order-1 space-y-10 md:order-2">
               {process.map((p) => (
                 <div key={p.title} className="flex gap-6 border-t border-border pt-6">
-                  <p className="font-display text-2xl text-brass">{p.n}</p>
+                  <p className="font-display text-2xl text-mist">{p.n}</p>
                   <div>
                     <h3 className="text-xl">{p.title}</h3>
                     <p className="mt-3 text-sm font-light leading-relaxed text-muted-foreground">

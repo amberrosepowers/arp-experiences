@@ -103,7 +103,7 @@ const offerings: Offering[] = [
         inquireType: "Villa",
         inquireLabel: "Inquire about villas, charters & cruises",
         lede: "Private villas, crewed yachts, private jets, and cruises, arranged through partners we know and trust.",
-        bestFor: "A villa for the week, a few days on the water, or a sailing along the coast.",
+        bestFor: "A villa for the week, a yacht charter, a private flight, or a cruise.",
         paragraphs: [
           "Share your dates, destination, and party size, and we'll send a selection of options to choose from. Whether you have a particular villa, yacht, or sailing in mind or would like us to find the right fit, we arrange it with the same personal attention as any hotel reservation and stay in touch with the owner, crew, or cruise line before you arrive.",
           "Among the cruise lines and small ships we work with are Sea Cloud, Aman at Sea, Four Seasons Yachts, Orient Express, Ponant, and The Ritz-Carlton Yacht Collection.",
@@ -124,15 +124,15 @@ const offerings: Offering[] = [
         num: "III",
         inquireType: "Itinerary Planning",
         inquireLabel: "Inquire about a trip",
-        lede: "A trip shaped around the water: the right stretch of coast, the right places to stay, and the moments that make the journey worth it.",
+        lede: "Every detail of your trip, planned around you: the right places to stay, the right pace, and the moments that make the journey worth it.",
         bestFor:
-          "Multi-stop coastal trips, island hopping, and travelers who want a signature experience at the heart of the trip.",
+          "Multi-destination trips, from city to coast, and travelers who want a signature experience at the heart of the trip.",
         paragraphs: [
-          "We design each itinerary around your preferences and how you want the time away to feel, from a drive down the Portuguese coast to a week between islands. Through trusted local partners, we arrange the experiences that are hard to find on your own: a morning with a big-wave surf team in Nazaré, a private sail along the coastline, a long lunch at the beach table worth the journey.",
+          "We design each itinerary around your preferences and how you want the time away to feel, from a few days in a favorite city to a drive down the coast. Through trusted local partners, we arrange the experiences that are hard to find on your own: a morning with a big-wave surf team in Nazaré, a private sail along the coastline, a long lunch at the beach table worth the journey.",
         ],
         items: [
           "Consultation call about your travel style and goals for the trip",
-          "Coastal stays selected around your preferences",
+          "Stays selected around your preferences",
           "Preferred partner benefits where applicable",
           "Signature experiences: surf, sailing, diving, and private boat days",
           "Transfers, drivers, ferries, and flights",
@@ -158,11 +158,11 @@ const offerings: Offering[] = [
         num: "IV",
         inquireType: "Group Travel",
         inquireLabel: "Inquire about a group",
-        lede: "Some of the most meaningful travel happens together. We find the coastal setting that suits your group, then take care of the logistics around it.",
+        lede: "Some of the most meaningful travel happens together. We find the setting that suits your group, then take care of the logistics around it.",
         bestFor:
           "Leadership off-sites, incentive trips, wellness and surf retreats, weddings, and milestone celebrations.",
         paragraphs: [
-          "ARP Experiences sources beachfront resorts, island hotels, villas, and small ships, and negotiates group rates, room blocks, amenities, upgrades, and concessions on your behalf. When the trip calls for it, we build the shared moments too: a day in the water, a sunset sail, a long table by the sea.",
+          "ARP Experiences sources hotels, resorts, villas, and small ships, and negotiates group rates, room blocks, amenities, upgrades, and concessions on your behalf. When the trip calls for it, we build the shared moments too: a private dinner, a day on the water, an evening the group will talk about for years.",
         ],
         items: [
           "Hotel, resort, and venue sourcing",
@@ -201,15 +201,14 @@ function splitInHalf<T>(items: T[]): [T[], T[]] {
 function BlockContent({ block }: { block: Block }) {
   return (
     <div>
-      <p className="font-display text-2xl text-brass">{block.num}</p>
-      <h2 className="mt-2 text-3xl md:text-4xl">{block.title}</h2>
+      <h2 className="text-3xl md:text-4xl">{block.title}</h2>
       <p className="mt-4 max-w-xl text-base font-light leading-relaxed text-muted-foreground">
         {block.lede}
       </p>
 
       {block.bestFor && (
         <p className="mt-5 max-w-xl text-sm font-light leading-relaxed text-foreground/90">
-          <span className="eyebrow mr-2 !text-brass">Best suited for</span>
+          <span className="eyebrow mr-2 !text-mist">Best suited for</span>
           {block.bestFor}
         </p>
       )}
@@ -365,7 +364,7 @@ function Services() {
         centered
         eyebrow="Services"
         title="Work with Us."
-        intro="Four ways to travel the coast with us, from a single seaside stay to a trip shaped around the water. Each is planned around your preferences and how you want the time away to feel."
+        intro="Four ways to work with us, from a single hotel stay to a fully planned trip. Each is planned around your preferences and how you want the time away to feel."
         introClassName="max-w-4xl"
       />
 
