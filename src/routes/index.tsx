@@ -4,7 +4,7 @@ const heroPlaceholder = "/photos/roundhill-infinity-pool.jpg";
 const founderPortrait = "/photos/founder-amber.jpg";
 
 const cardStays = "/photos/alluz-golden-french-doors.jpg";
-const cardResearch = "/photos/comporta-pine-pool.jpg";
+const cardVillas = "/photos/comporta-pine-pool.jpg";
 const cardExperiences = "/photos/coast-aerial-cliffs-bay.jpg";
 const cardGroup = "/photos/roundhill-pavilion.jpg";
 
@@ -133,10 +133,10 @@ const services = [
   },
   {
     n: "II",
-    label: "Hotel & Villa Research",
-    body: "Not sure where to stay? We recommend a short, personal selection of hotels, resorts, and villas on the coast you have in mind.",
-    to: "hotel-villa-research",
-    img: cardResearch,
+    label: "Villas, Charters & Cruises",
+    body: "Private villas, crewed yachts, private jets, and cruises, with a selection of options to choose from. Cruise bookings are always complimentary.",
+    to: "villas-charters-cruises",
+    img: cardVillas,
   },
   {
     n: "III",

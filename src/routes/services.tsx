@@ -8,12 +8,13 @@ export const Route = createFileRoute("/services")({
       {
         name: "description",
         content:
-          "Hotel only booking, hotel and villa research, itinerary planning, and group travel from ARP Experiences. Hotel and cruise bookings are always complimentary.",
+          "Hotel only booking, villas, charters and cruises, itinerary planning, and group travel from ARP Experiences. Hotel and cruise bookings are always complimentary.",
       },
       { property: "og:title", content: "Services — ARP Experiences" },
       {
         property: "og:description",
-        content: "Hotel booking, hotel and villa research, itinerary planning, and group travel.",
+        content:
+          "Hotel booking, villas, charters and cruises, itinerary planning, and group travel.",
       },
       { property: "og:type", content: "website" },
       {
@@ -71,10 +72,10 @@ const offerings: Offering[] = [
         inquireType: "Hotel Only Booking",
         inquireLabel: "Inquire about a booking",
         lede: "You already know where you'd like to stay. Bring us in when you're ready to book, and we'll confirm it through our partner relationships so you arrive with the benefits and a personal welcome.",
-        bestFor: "Any hotel, resort, or cruise you've already chosen.",
+        bestFor: "Any hotel or resort you've already chosen.",
         paragraphs: [
           "We connect directly with the property before you arrive, sharing who you are, what matters to you, and how you'd like the stay to feel, so the right people know you're coming. The experience isn't simply what comes with the room. It's how you're welcomed into it.",
-          "The same care extends to cruises and small-ship sailings, among them Sea Cloud, Aman at Sea, Four Seasons Yachts, Orient Express, Ponant, and The Ritz-Carlton Yacht Collection. Existing clients can also reserve select hotels on their own time through our client portal, with every stay still personally looked after by us.",
+          "Existing clients can also reserve select hotels on their own time through our client portal, with every stay still personally looked after by us.",
           "Through our preferred partner relationships, stays come with benefits that may not be available through direct bookings, credit card portals, or other booking platforms:",
         ],
         items: [
@@ -85,29 +86,31 @@ const offerings: Offering[] = [
           "Exclusive welcome amenities",
           "Additional benefits based on the property and partner program",
         ],
-        investment: "Hotel and cruise bookings are always complimentary",
+        investment: "Always complimentary",
         externalLink: "https://trips.foratravel.com/arp-experiences/book",
         externalLinkLabel: "Client Portal",
       },
     ],
   },
   {
-    slug: "hotel-villa-research",
+    slug: "villas-charters-cruises",
     img: "/photos/comporta-pine-pool.jpg",
     imgAlt: "Pool framed by stone pines and loungers under a soft sky",
     blocks: [
       {
-        title: "Hotel & Villa Research",
+        title: "Villas, Charters & Cruises",
         num: "II",
-        inquireType: "Hotel & Villa Research",
-        inquireLabel: "Inquire about research",
-        lede: "Dreaming of a week by the sea but not sure where? Tell us how you'd like the time to feel, and we'll find the right place to stay.",
-        bestFor:
-          "Single-destination beach, island, and wellness trips, and villas or crewed yachts for the week.",
+        inquireType: "Villa",
+        inquireLabel: "Inquire about villas, charters & cruises",
+        lede: "Private villas, crewed yachts, private jets, and cruises, arranged through partners we know and trust.",
+        bestFor: "A villa for the week, a few days on the water, or a sailing along the coast.",
         paragraphs: [
-          "We draw on the coastlines we know and the relationships we've built to recommend a short, personal selection of hotels, resorts, or private villas, each chosen for you rather than pulled from a list. Once you've decided, we book it with our preferred partner benefits and arrange transfers or flights if you need them.",
+          "Share your dates, destination, and party size, and we'll send a selection of options to choose from. Whether you have a particular villa, yacht, or sailing in mind or would like us to find the right fit, we arrange it with the same personal attention as any hotel reservation and stay in touch with the owner, crew, or cruise line before you arrive.",
+          "Among the cruise lines and small ships we work with are Sea Cloud, Aman at Sea, Four Seasons Yachts, Orient Express, Ponant, and The Ritz-Carlton Yacht Collection.",
         ],
-        investment: "Planning fees, if any, are discussed during your consultation",
+        investment: "Cruise bookings are always complimentary",
+        pricingNote:
+          "For villas and yacht or private jet charters, planning fees, if any, are discussed during your consultation.",
       },
     ],
   },
@@ -382,10 +385,9 @@ function Services() {
         <div className="border-t border-border pt-14 text-center">
           <p className="eyebrow">Also arranged</p>
           <p className="mx-auto mt-6 max-w-2xl text-sm font-light leading-relaxed text-muted-foreground">
-            Signature experiences such as surf, sailing, and private boat days. Private villas and
-            crewed yacht charters. Flights from premium economy to first class, and private
-            aviation. Each can be arranged on its own or alongside any of the above, with planning
-            fees, if any, discussed during your consultation.
+            Signature experiences such as surf, sailing, and private boat days, and flights from
+            premium economy to first class. Each can be arranged on its own or alongside any of the
+            above, with planning fees, if any, discussed during your consultation.
           </p>
         </div>
       </Section>
