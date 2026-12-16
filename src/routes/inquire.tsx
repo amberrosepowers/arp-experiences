@@ -239,6 +239,7 @@ function Inquire() {
           form_type: "quick",
           intake_details: {
             totalBudget: String(data.get("budget") ?? ""),
+            celebration: String(data.get("celebration") ?? ""),
             agreedPlanningFees: data.get("agreeTerms") === "on",
             agreedPackagedPricing: data.get("agreeTerms") === "on",
             agreedCommunication: data.get("agreeTerms") === "on",
@@ -341,7 +342,7 @@ function Inquire() {
                 <div className="grid gap-10 sm:grid-cols-2">
                   <div>
                     <label className={labelClass} htmlFor="destination">
-                      Destination *
+                      Destination(s) *
                     </label>
                     <input
                       id="destination"
@@ -353,7 +354,7 @@ function Inquire() {
                   </div>
                   <div>
                     <label className={labelClass} htmlFor="dates">
-                      Dates or timing *
+                      Travel dates *
                     </label>
                     <input
                       id="dates"
@@ -393,6 +394,19 @@ function Inquire() {
                 </div>
 
                 <div>
+                  <label className={labelClass} htmlFor="celebration">
+                    Are you celebrating anything special? *
+                  </label>
+                  <input
+                    id="celebration"
+                    name="celebration"
+                    required
+                    maxLength={200}
+                    className={fieldClass}
+                  />
+                </div>
+
+                <div>
                   <label className={labelClass} htmlFor="details">
                     Tell us about the trip you have in mind *
                   </label>
@@ -400,9 +414,9 @@ function Inquire() {
                     id="details"
                     name="details"
                     required
-                    rows={5}
+                    rows={1}
                     maxLength={2000}
-                    className={fieldClass}
+                    className={`${fieldClass} field-sizing-content resize-none`}
                   />
                 </div>
 
