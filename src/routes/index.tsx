@@ -14,7 +14,7 @@ const promiseBackground = "/photos/comporta-empty-beach.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "ARP Experiences — Coastal travel, thoughtfully experienced." },
+      { title: "ARP Experiences — Designing exceptional stays & experiences along the world’s most beautiful coastlines." },
       {
         name: "description",
         content:
@@ -22,7 +22,7 @@ export const Route = createFileRoute("/")({
       },
       {
         property: "og:title",
-        content: "ARP Experiences — Coastal travel, thoughtfully experienced.",
+        content: "ARP Experiences — Designing exceptional stays & experiences along the world’s most beautiful coastlines.",
       },
       {
         property: "og:description",
