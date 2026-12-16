@@ -3,13 +3,10 @@ import { Link } from "@tanstack/react-router";
 const instagramPreview = [
   "/photos/roundhill-umbrella-infinity-pool.jpg",
   "/photos/lisbon-azulejo-hallway.jpg",
-  "/photos/balandra-yacht.jpg",
-  "/photos/roundhill-sea-view-sitting-room.jpg",
-  "/photos/surf-lineup-soft-blue.jpg",
-  "/photos/sea-view-bedroom.jpg",
+  "/photos/clear-turquoise-bay.jpg",
   "/photos/sea-cloud-deck.jpg",
-  "/photos/roundhill-white-pavilion.jpg",
-  "/photos/nazare-blue-bay-cliffs.jpg",
+  "/photos/surf-lineup-soft-blue.jpg",
+  "/photos/white-suite-ocean-view.jpg",
 ];
 
 export function SiteFooter() {
@@ -62,7 +59,7 @@ export function SiteFooter() {
           >
             @arpexperiences
           </a>
-          <div className="mt-5 grid grid-cols-3 gap-2 sm:grid-cols-9">
+          <div className="mt-5 grid grid-cols-3 gap-2 sm:grid-cols-6">
             {instagramPreview.map((src) => (
               <a
                 key={src}
