@@ -11,9 +11,8 @@ import {
 } from "@/components/ui/accordion";
 import { submitInquiry } from "@/lib/inquiries.functions";
 
-const inquireImage = "/photos/alluz-golden-bedroom.jpg";
 const processImage = "/photos/coast-boardwalk-sunset.jpg";
-const faqImage = "/photos/aethos-arched-lounge.jpg";
+const faqImage = "/photos/restaurant-deck-golden-hour.jpg";
 
 // Older links used these names; map them to the options the forms offer today.
 const renamedTypes: Record<string, string> = {
@@ -278,7 +277,7 @@ function Inquire() {
       />
 
       <Section className="!pt-0">
-        <div className="grid gap-14 md:grid-cols-[1.2fr_1fr] md:items-start">
+        <div className="mx-auto max-w-3xl">
           <div>
             <div>
               <form onSubmit={onSubmitQuick} className="space-y-10">
@@ -484,14 +483,6 @@ function Inquire() {
             </div>
           </div>
 
-          <img
-            src={inquireImage}
-            alt="Sunlit hotel bedroom with tall French doors open to the sea"
-            loading="lazy"
-            width={900}
-            height={1125}
-            className="aspect-[4/5] w-full object-cover"
-          />
         </div>
       </Section>
 
@@ -544,7 +535,7 @@ function Inquire() {
           </div>
           <img
             src={faqImage}
-            alt="Double-height hotel lounge with arched windows looking out to the coast"
+            alt="Open-air restaurant with woven lamps and long wooden tables in golden light"
             loading="lazy"
             width={900}
             height={1125}

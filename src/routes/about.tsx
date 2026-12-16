@@ -3,7 +3,7 @@ import { PageHeader, Section } from "@/components/page-shell";
 
 const founderPortrait = "/photos/founder-amber.jpg";
 const partnersImage = "/photos/comporta-beamed-suite.jpg";
-const approachImage = "/photos/alluz-golden-french-doors.jpg";
+const approachImage = "/photos/lisbon-azulejo-hallway.jpg";
 const coastImage = "/photos/wave-rocks-loungers.jpg";
 
 export const Route = createFileRoute("/about")({
@@ -116,7 +116,7 @@ function About() {
         <div className="grid items-start gap-14 md:grid-cols-2">
           <img
             src={approachImage}
-            alt="Tall French doors opening onto the beach and the Atlantic at golden hour"
+            alt="Hotel hallway lined with blue and white azulejo tiles"
             loading="lazy"
             width={900}
             height={1125}
@@ -148,7 +148,7 @@ function About() {
           loading="lazy"
           width={1600}
           height={2133}
-          className="aspect-[4/5] w-full object-cover md:aspect-[16/9]"
+          className="aspect-[4/5] w-full object-cover object-[center_72%] md:aspect-[3/2]"
         />
       </Section>
 

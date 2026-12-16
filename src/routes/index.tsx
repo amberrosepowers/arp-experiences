@@ -5,16 +5,15 @@ const founderPortrait = "/photos/founder-amber.jpg";
 
 const cardStays = "/photos/offering-hotel-seafront-room.jpg";
 const cardVillas = "/photos/service-travel-malta.jpg";
-const cardExperiences = "/photos/beach-restaurant-sunset.jpg";
+const cardExperiences = "/photos/lisbon-rooftops-golden-hour.jpg";
 const cardSignature = "/photos/nazare-single-wave.jpg";
 const cardGroup = "/photos/comporta-indoor-pool.jpg";
-const wideSuite = "/photos/white-ocean-suite.jpg";
 const promiseBackground = "/photos/comporta-empty-beach.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "ARP Experiences — Designing exceptional stays & experiences along the world’s most beautiful coastlines." },
+      { title: "ARP Experiences — Coastal travel, thoughtfully experienced." },
       {
         name: "description",
         content:
@@ -22,7 +21,7 @@ export const Route = createFileRoute("/")({
       },
       {
         property: "og:title",
-        content: "ARP Experiences — Designing exceptional stays & experiences along the world’s most beautiful coastlines.",
+        content: "ARP Experiences — Coastal travel, thoughtfully experienced.",
       },
       {
         property: "og:description",
@@ -175,7 +174,7 @@ function Home() {
             alt="Infinity pool with a lone palm, opening onto a deep blue bay"
             width={1440}
             height={1920}
-            className="h-full w-full object-cover"
+            className="h-full w-full object-cover object-[center_65%]"
           />
         </div>
       </section>
@@ -191,8 +190,8 @@ function Home() {
             coastlines.
           </h1>
           <p className="mx-auto mt-8 max-w-3xl text-base font-light leading-relaxed text-pretty !text-primary-foreground/80 md:text-lg">
-            ARP Experiences is a relationship-led travel company born from a love of hotels,
-            hospitality and experience design.
+            ARP Experiences is a relationship-led travel company born from a love of hospitality
+            &amp; experience design.
           </p>
           <p className="mx-auto mt-5 max-w-3xl text-base font-light leading-relaxed text-pretty !text-primary-foreground/80 md:text-lg">
             We have a deep admiration for the ocean and every shore it touches: a rugged Atlantic
@@ -240,18 +239,6 @@ function Home() {
           </div>
         </section>
       </div>
-
-      {/* Hotel image */}
-      <section className="mx-auto max-w-[1400px] px-6 pb-24 md:px-12 md:pb-32">
-        <img
-          src={wideSuite}
-          alt="Bright white hotel suite with floor-to-ceiling windows open to the sea"
-          loading="lazy"
-          width={2000}
-          height={1500}
-          className="aspect-[4/3] w-full object-cover md:aspect-[16/9]"
-        />
-      </section>
 
       {/* CTA */}
       <section className="relative overflow-hidden bg-deep text-primary-foreground">
