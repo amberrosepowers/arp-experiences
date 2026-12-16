@@ -235,7 +235,7 @@ const offerings: Offering[] = [
         lede: "Sometimes the experience is the reason for the trip — and everything else is planned around it.",
         paragraphs: [
           "Through our trusted destination partners, we arrange the moments that are difficult to find or book on your own — from a big-wave experience in Nazaré to Formula 1 on the Riviera or a day on the water at Les Voiles de St‑Tropez. Whether it's a single experience or the centerpiece of a larger journey, we can plan the stay, transportation, and the rest of the trip around it.",
-          "We also secure access to the events worth traveling for, from links golf by the sea to the World Cup and front-row concerts.",
+          "We also secure access to the events worth traveling for, from the Masters and the Ryder Cup to the Super Bowl, the World Cup and VIP concerts.",
         ],
         items: [
           "Big-wave experiences in Nazaré",
@@ -245,7 +245,7 @@ const offerings: Offering[] = [
           "VIP concert experiences",
           "Private food and culinary experiences, including chefs at your villa",
           "Guided days with local experts and specialists",
-          "Tickets and hospitality for the world's marquee events: the Masters, the Ryder Cup, the Super Bowl, the World Cup, and more",
+          "Tickets and hospitality for the world's marquee sporting events",
           "Accommodations and transportation planned around the experience",
           "Arranged for individuals, couples, families, and groups",
         ],
