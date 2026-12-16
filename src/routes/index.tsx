@@ -127,7 +127,7 @@ const testimonials = [
 const services = [
   {
     n: "I",
-    label: "Hotel Bookings",
+    label: "Hotel Booking",
     body: "Preferred partner perks and VIP treatment, booked through our direct hotel relationships — breakfast, upgrades, hotel credits, early check-in & late check-out, where available.",
     to: "hotel-bookings",
     img: cardStays,

@@ -67,10 +67,10 @@ const offerings: Offering[] = [
     imgAlt: "Elegant seafront hotel room with arched balcony doors",
     blocks: [
       {
-        title: "Hotel Bookings",
+        title: "Hotel Booking",
         num: "I",
-        inquireType: "Hotel Bookings",
-        inquireLabel: "Inquire about Hotel Bookings",
+        inquireType: "Hotel Booking",
+        inquireLabel: "Inquire about Hotel Booking",
         lede: "A more personal layer to hotel bookings — whether you know exactly where you want to stay, or you're looking for us to uncover the right place.",
         paragraphs: [
           "We connect directly with the property before you arrive, sharing who you are, what matters to you, and how you'd like the stay to feel — so the right people know you're coming. Because the experience isn't simply what comes with the room. It's how you're welcomed into it.",
