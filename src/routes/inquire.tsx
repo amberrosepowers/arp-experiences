@@ -17,10 +17,15 @@ const faqImage = "/photos/restaurant-deck-golden-hour.jpg";
 
 // Older links used these names; map them to the options the forms offer today.
 const renamedTypes: Record<string, string> = {
-  "Group Booking": "Group Travel",
+  "Group Booking": "Group Travel & Retreats",
+  "Group Travel": "Group Travel & Retreats",
   "Hotel Bookings": "Hotel Booking",
   "Hotel Only Booking": "Hotel Booking",
-  "Bespoke Itinerary Planning": "Itinerary Planning",
+  "Itinerary Planning": "Bespoke Itinerary Planning",
+  Experiences: "Signature Experiences",
+  Villa: "Villas",
+  "Yacht Charter": "Yacht Charters",
+  Cruise: "Cruises",
   "A La Carte Service": "Something Else",
 };
 
@@ -326,14 +331,14 @@ function Inquire() {
                       className={fieldClass}
                     >
                       <option>Hotel Booking</option>
-                      <option>Flights</option>
-                      <option>Itinerary Planning</option>
-                      <option>Group Travel</option>
-                      <option>Experiences</option>
-                      <option>Cruise</option>
-                      <option>Villa</option>
-                      <option>Yacht Charter</option>
+                      <option>Bespoke Itinerary Planning</option>
+                      <option>Group Travel &amp; Retreats</option>
+                      <option>Villas</option>
+                      <option>Yacht Charters</option>
                       <option>Private Aviation</option>
+                      <option>Cruises</option>
+                      <option>Flights</option>
+                      <option>Signature Experiences</option>
                       <option>Something Else</option>
                     </select>
                   </div>

@@ -101,7 +101,7 @@ const offerings: Offering[] = [
       {
         title: "Bespoke Itinerary Planning",
         num: "III",
-        inquireType: "Itinerary Planning",
+        inquireType: "Bespoke Itinerary Planning",
         inquireLabel: "Inquire about Bespoke Itinerary Planning",
         lede: "Every detail of your travel, planned strategically and intentionally around you — from where you stay to where you dine.",
         paragraphs: [
@@ -143,8 +143,8 @@ const offerings: Offering[] = [
       {
         title: "Group Travel & Retreats",
         num: "V",
-        inquireType: "Group Travel",
-        inquireLabel: "Inquire about Group Travel",
+        inquireType: "Group Travel & Retreats",
+        inquireLabel: "Inquire about Group Travel & Retreats",
         lede: "Some of the most meaningful travel happens together — and it starts with the right location and logistics.",
         paragraphs: [
           "ARP Experiences sources locations and negotiates group rates, room blocks, amenities, upgrades, and concessions with hotels, resorts, cruise lines, and hospitality partners on your behalf — from wedding room blocks to corporate group stays, incentive trips, retreats, and milestone celebrations.",
@@ -193,7 +193,7 @@ const offerings: Offering[] = [
       {
         title: "Villas, Charters, Cruises & Flights",
         num: "II",
-        inquireType: "Villa",
+        inquireType: "Villas",
         inquireLabel: "Inquire about Villas, Charters, Cruises & Flights",
         lede: "Private villas, crewed yachts, private jets, cruises, and flights — arranged through partners we know and trust.",
         feeTiers: [
@@ -230,7 +230,7 @@ const offerings: Offering[] = [
       {
         title: "Signature Experiences",
         num: "IV",
-        inquireType: "Experiences",
+        inquireType: "Signature Experiences",
         inquireLabel: "Inquire about Signature Experiences",
         lede: "Sometimes the experience is the reason for the trip — and everything else is planned around it.",
         paragraphs: [
