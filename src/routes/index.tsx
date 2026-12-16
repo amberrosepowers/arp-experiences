@@ -126,9 +126,9 @@ const testimonials = [
 const services = [
   {
     n: "I",
-    label: "Hotel Only Booking",
+    label: "Hotel Bookings",
     body: "You've chosen where to stay. We book it with preferred partner benefits and a personal introduction before you arrive. Always complimentary.",
-    to: "hotel-only-booking",
+    to: "hotel-bookings",
     img: cardStays,
   },
   {

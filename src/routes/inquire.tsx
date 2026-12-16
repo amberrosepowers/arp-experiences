@@ -18,7 +18,8 @@ const faqImage = "/photos/roundhill-room-veranda.jpg";
 // Older links used these names; map them to the options the forms offer today.
 const renamedTypes: Record<string, string> = {
   "Group Booking": "Group Travel",
-  "Hotel Booking": "Hotel Only Booking",
+  "Hotel Booking": "Hotel Bookings",
+  "Hotel Only Booking": "Hotel Bookings",
   "Bespoke Itinerary Planning": "Itinerary Planning",
   "A La Carte Service": "Something Else",
 };
@@ -443,7 +444,7 @@ function Inquire() {
                         defaultValue={prefillType}
                         className={fieldClass}
                       >
-                        <option>Hotel Only Booking</option>
+                        <option>Hotel Bookings</option>
                         <option>Itinerary Planning</option>
                         <option>Group Travel</option>
                         <option>Experiences</option>
@@ -628,7 +629,7 @@ function Inquire() {
                         What travel services are you looking for?
                       </label>
                       <select id="servicesWanted" name="servicesWanted" className={fieldClass}>
-                        <option>Hotel Only Booking</option>
+                        <option>Hotel Bookings</option>
                         <option>Itinerary Planning</option>
                         <option>Group Travel</option>
                         <option>Experiences</option>

@@ -8,13 +8,13 @@ export const Route = createFileRoute("/services")({
       {
         name: "description",
         content:
-          "Hotel only booking, villas, charters and cruises, itinerary planning, and group travel from ARP Experiences. Hotel and cruise bookings are always complimentary.",
+          "Hotel bookings, villas, charters and cruises, itinerary planning, and group travel from ARP Experiences. Hotel and cruise bookings are always complimentary.",
       },
       { property: "og:title", content: "Services — ARP Experiences" },
       {
         property: "og:description",
         content:
-          "Hotel booking, villas, charters and cruises, itinerary planning, and group travel.",
+          "Hotel bookings, villas, charters and cruises, itinerary planning, and group travel.",
       },
       { property: "og:type", content: "website" },
       {
@@ -62,14 +62,14 @@ type Offering = {
 
 const offerings: Offering[] = [
   {
-    slug: "hotel-only-booking",
+    slug: "hotel-bookings",
     img: "/photos/alluz-golden-french-doors.jpg",
     imgAlt: "Tall French doors opening onto a balcony above the beach in golden light",
     blocks: [
       {
-        title: "Hotel Only Booking",
+        title: "Hotel Bookings",
         num: "I",
-        inquireType: "Hotel Only Booking",
+        inquireType: "Hotel Bookings",
         inquireLabel: "Inquire about a booking",
         lede: "You already know where you'd like to stay. Bring us in when you're ready to book, and we'll confirm it through our partner relationships so you arrive with the benefits and a personal welcome.",
         bestFor: "Any hotel or resort you've already chosen.",
