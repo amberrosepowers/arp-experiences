@@ -225,6 +225,12 @@ function About() {
               nearby, from morning markets and fishing boats to long lunches by the sea and riviera
               evenings that stretch past midnight.
             </p>
+            <p>
+              Hotels matter just as much. For Amber, the right hotel is often the destination
+              itself: a place with a point of view, a welcome that feels personal, and rooms you are
+              sorry to leave. She seeks out the ones that capture where they are, then builds the
+              rest of the trip around them.
+            </p>
             <p className="font-display text-xl italic leading-snug text-foreground">
               She is drawn to the places where land meets the sea, and where hospitality and a sense
               of place come together.

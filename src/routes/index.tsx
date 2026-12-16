@@ -281,7 +281,8 @@ function Home() {
                 cared for, connected, and at home.
               </p>
               <p className="mt-6 font-display text-xl italic leading-snug text-foreground">
-                Always in search of the perfect beach.
+                She is drawn to the places where land meets the sea, and where hospitality and a
+                sense of place come together.
               </p>
               <Link to="/about" className="eyebrow link-underline mt-10 inline-block">
                 Read her story
