@@ -4,10 +4,10 @@ const instagramPreview = [
   "/photos/roundhill-umbrella-infinity-pool.jpg",
   "/photos/lisbon-azulejo-hallway.jpg",
   "/photos/clear-turquoise-bay.jpg",
-  "/photos/sea-cloud-deck.jpg",
+  "/photos/aethos-arched-windows.jpg",
   "/photos/surf-lineup-soft-blue.jpg",
   "/photos/white-suite-ocean-view.jpg",
-  "/photos/aethos-arched-windows.jpg",
+  "/photos/sea-cloud-deck.jpg",
   "/photos/roundhill-white-pavilion.jpg",
   "/photos/nazare-blue-bay-cliffs.jpg",
 ];
