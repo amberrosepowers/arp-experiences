@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 
-const heroPlaceholder = "/photos/roundhill-umbrella-infinity-pool.jpg";
+const heroPlaceholder = "/photos/roundhill-infinity-pool.jpg";
 const founderPortrait = "/photos/founder-amber.jpg";
 
 const cardStays = "/photos/offering-hotel-seafront-room.jpg";
@@ -170,7 +170,7 @@ function Home() {
         <div className="relative h-[78vh] min-h-[520px] w-full overflow-hidden">
           <img
             src={heroPlaceholder}
-            alt="Infinity pool beneath a white umbrella and palms, opening onto a blue bay"
+            alt="Infinity pool with a lone palm, opening onto a deep blue bay"
             width={1440}
             height={1920}
             className="h-full w-full object-cover"
