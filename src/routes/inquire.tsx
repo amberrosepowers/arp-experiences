@@ -11,8 +11,8 @@ import {
 } from "@/components/ui/accordion";
 import { submitInquiry } from "@/lib/inquiries.functions";
 
-const inquireImage = "/photos/inquire-st-tropez-alley.jpg";
-const processImage = "/photos/surf-lineup-soft-blue.jpg";
+const inquireImage = "/photos/surf-lineup-soft-blue.jpg";
+const processImage = "/photos/coast-cliffs-surf-beach.jpg";
 const faqImage = "/photos/restaurant-deck-golden-hour.jpg";
 
 // Older links used these names; map them to the options the forms offer today.
@@ -460,7 +460,7 @@ function Inquire() {
 
           <img
             src={inquireImage}
-            alt="Narrow sunlit alley leading toward the sea in Saint-Tropez"
+            alt="Surfers waiting on a soft blue Atlantic swell"
             loading="lazy"
             width={900}
             height={1125}
@@ -475,7 +475,7 @@ function Inquire() {
           <div className="mt-14 grid gap-14 md:grid-cols-[1fr_1.2fr] md:items-start">
             <img
               src={processImage}
-              alt="Surfers waiting on a soft blue Atlantic swell"
+              alt="Golden cliffs above a long Atlantic beach"
               loading="lazy"
               width={900}
               height={1125}
