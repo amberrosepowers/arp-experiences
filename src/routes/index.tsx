@@ -3,7 +3,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 const heroPlaceholder = "/photos/roundhill-infinity-pool.jpg";
 const founderPortrait = "/photos/founder-amber.jpg";
 
-const cardStays = "/photos/villa-on-the-rocks.jpg";
+const cardStays = "/photos/stay-veranda-palms.jpg";
 const cardExperiences = "/photos/coast-aerial-cliffs-bay.jpg";
 const cardGroup = "/photos/roundhill-pavilion.jpg";
 
@@ -169,12 +169,13 @@ function Home() {
       <section className="bg-deep text-primary-foreground">
         <div className="mx-auto max-w-[1400px] px-6 py-16 text-center md:px-12 md:py-20">
           <h1 className="mx-auto max-w-4xl text-5xl leading-[1.05] md:text-7xl">
-            Coastlines, islands, and the places that stay with you.
+            Designing exceptional stays &amp; experiences along the world&rsquo;s most beautiful
+            coastlines.
           </h1>
           <p className="mx-auto mt-8 max-w-3xl text-base font-light leading-relaxed !text-primary-foreground/80 md:text-lg">
-            ARP Experiences is a relationship-led travel company specializing in coastal travel:
-            beachfront hotels, island escapes, surf and sailing, and seaside stays we know
-            firsthand. We don't simply arrange travel. We create experiences around it.
+            ARP Experiences is a relationship-led travel company born from a love of the ocean and
+            the places beside it: warm sand, open water, wild coastal nature, and the culture of
+            seaside towns. We don't simply arrange travel. We create experiences around it.
           </p>
           <p className="mx-auto mt-10 max-w-4xl font-display text-2xl leading-tight md:text-4xl">
             Travel, thoughtfully experienced.
@@ -201,7 +202,7 @@ function Home() {
                     className="aspect-[4/5] w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04]"
                   />
                 </div>
-                <p className="mt-6 font-display text-2xl text-seaglass">{s.n}</p>
+                <p className="mt-6 font-display text-2xl text-brass">{s.n}</p>
                 <h3 className="link-underline mt-2 inline-block text-2xl">{s.label}</h3>
                 <p className="mt-4 max-w-sm text-sm font-light leading-relaxed text-muted-foreground">
                   {s.body}
@@ -250,6 +251,9 @@ function Home() {
                 experience building the kinds of places and experiences people never forget. She is
                 highly relationship-driven, with an instinct for what makes people feel genuinely
                 cared for, connected, and at home.
+              </p>
+              <p className="mt-6 font-display text-xl italic leading-snug text-foreground">
+                Always in search of the perfect beach.
               </p>
               <Link to="/about" className="eyebrow link-underline mt-10 inline-block">
                 Read her story

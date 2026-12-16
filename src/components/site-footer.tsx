@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 
 const instagramPreview = [
   "/photos/roundhill-infinity-pool.jpg",
-  "/photos/villa-on-the-rocks.jpg",
+  "/photos/roundhill-room-veranda.jpg",
   "/photos/experience-atlantic-waves.jpg",
   "/photos/roundhill-pool-loungers.jpg",
   "/photos/coast-boardwalk-sunset.jpg",

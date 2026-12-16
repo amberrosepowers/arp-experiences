@@ -12,7 +12,7 @@ export const Route = createFileRoute("/about")({
       {
         name: "description",
         content:
-          "ARP Experiences brings together travel, hospitality, relationships, and experience design. Founded by Amber Rose Powers.",
+          "ARP Experiences designs exceptional stays and experiences along the world's most beautiful coastlines. Founded by Amber Rose Powers.",
       },
       { property: "og:title", content: "About — ARP Experiences" },
       {
@@ -97,7 +97,7 @@ function About() {
         centered
         eyebrow="About"
         title="Travel, thoughtfully experienced."
-        intro="ARP Experiences is a relationship-led travel and hospitality company creating exceptional travel and gathering experiences. We don't simply arrange travel. We create experiences around it."
+        intro="Designing exceptional stays & experiences along the world's most beautiful coastlines. ARP Experiences is a relationship-led travel company. We don't simply arrange travel. We create experiences around it."
         introClassName="max-w-4xl"
       />
 
@@ -214,9 +214,15 @@ function About() {
               and partners that create exceptional guest experiences. In 2026, she founded ARP
               Experiences at the intersection of travel, hospitality, and experience design.
             </p>
+            <p>
+              The coast runs through all of it. Amber is always in search of the perfect beach, and
+              she pays attention to what makes a coastline worth the journey: the feel of the sand,
+              the color of the water, the nature around it, and the rhythm of the seaside towns
+              nearby, from morning markets and fishing boats to long lunches by the sea.
+            </p>
             <p className="font-display text-xl italic leading-snug text-foreground">
-              She is drawn to environments where those elements converge — building experiences
-              worth belonging to.
+              She is drawn to the places where land meets the sea, and where hospitality and a sense
+              of place come together.
             </p>
           </div>
         </div>

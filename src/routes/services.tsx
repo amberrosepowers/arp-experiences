@@ -18,14 +18,14 @@ export const Route = createFileRoute("/services")({
       { property: "og:type", content: "website" },
       {
         property: "og:image",
-        content: "https://www.arpexperiences.com/photos/villa-on-the-rocks.jpg",
+        content: "https://www.arpexperiences.com/photos/stay-veranda-palms.jpg",
       },
       { property: "og:image:width", content: "1600" },
       { property: "og:image:height", content: "2133" },
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:image",
-        content: "https://www.arpexperiences.com/photos/villa-on-the-rocks.jpg",
+        content: "https://www.arpexperiences.com/photos/stay-veranda-palms.jpg",
       },
     ],
   }),
@@ -62,8 +62,8 @@ type Offering = {
 const offerings: Offering[] = [
   {
     slug: "coastal-stays",
-    img: "/photos/villa-on-the-rocks.jpg",
-    imgAlt: "White villa on the rocks above clear turquoise water",
+    img: "/photos/stay-veranda-palms.jpg",
+    imgAlt: "Balcony with striped awning and a table for two among the palms",
     blocks: [
       {
         title: "Coastal Stays",
@@ -181,7 +181,7 @@ function splitInHalf<T>(items: T[]): [T[], T[]] {
 function BlockContent({ block }: { block: Block }) {
   return (
     <div>
-      <p className="font-display text-2xl text-seaglass">{block.num}</p>
+      <p className="font-display text-2xl text-brass">{block.num}</p>
       <h2 className="mt-2 text-3xl md:text-4xl">{block.title}</h2>
       <p className="mt-4 max-w-xl text-base font-light leading-relaxed text-muted-foreground">
         {block.lede}
@@ -189,7 +189,7 @@ function BlockContent({ block }: { block: Block }) {
 
       {block.bestFor && (
         <p className="mt-5 max-w-xl text-sm font-light leading-relaxed text-foreground/90">
-          <span className="eyebrow mr-2 !text-seaglass">Best suited for</span>
+          <span className="eyebrow mr-2 !text-brass">Best suited for</span>
           {block.bestFor}
         </p>
       )}

@@ -6,7 +6,7 @@
 
 /*
  * ARP EXPERIENCES design system
- * Coastal, editorial: parchment cream, sand, Atlantic blue, sea-glass green, brass.
+ * Coastal, editorial: parchment cream, sand, walnut, Atlantic blue, brass.
  *
  * To change the palette, edit the brand colors in :root below.
  * --deep colors the bands, footer and filled buttons; --highlight colors
@@ -45,7 +45,6 @@
   --color-atlantic: var(--atlantic);
   --color-deep: var(--deep);
   --color-highlight: var(--highlight);
-  --color-seaglass: var(--seaglass);
   --font-display: "Cormorant Garamond", Georgia, serif;
   --font-sans: "Archivo", "Helvetica Neue", sans-serif;
   --font-weight-light: 400;
@@ -60,7 +59,6 @@
   --oxblood: oklch(0.34 0.088 27);
   --brass: oklch(0.62 0.078 72);
   --atlantic: #2b4860;
-  --seaglass: #5f8a78;
 
   /* Where each brand color is used */
   --deep: var(--atlantic);
