@@ -195,14 +195,16 @@ function Home() {
           <p className="mx-auto mt-5 max-w-3xl text-base font-light leading-relaxed text-pretty !text-primary-foreground/80 md:text-lg">
             We have a deep admiration for the ocean and every shore it touches: a rugged Atlantic
             coastline, a glamorous riviera, a remote island with world-class surf, a fishing village
-            at first light, or open water from the deck of a yacht.
+            at first light, or open water from the deck of a yacht. Just as much, we love a great
+            hotel: one with a soul of its own, thoughtful design, and people who make you feel at
+            home.
           </p>
           <p className="mx-auto mt-5 max-w-3xl text-base font-light leading-relaxed text-pretty !text-primary-foreground/80 md:text-lg">
-            We don&rsquo;t simply arrange travel; we design how it feels.
-          </p>
-          <p className="mx-auto mt-10 max-w-2xl font-display text-lg italic leading-snug text-pretty !text-primary-foreground/80 md:text-xl">
             We are drawn to the places where land meets the sea, and where hospitality and a sense
             of place come together.
+          </p>
+          <p className="mx-auto mt-10 max-w-2xl font-display text-lg italic leading-snug text-pretty !text-primary-foreground/80 md:text-xl">
+            We don&rsquo;t simply arrange travel; we design how it feels.
           </p>
           <p className="mx-auto mt-8 max-w-4xl font-display text-2xl leading-tight md:text-4xl">
             Travel, thoughtfully experienced.
