@@ -182,8 +182,10 @@ function Home() {
           </h1>
           <p className="mx-auto mt-8 max-w-3xl text-base font-light leading-relaxed !text-primary-foreground/80 md:text-lg">
             ARP Experiences is a relationship-led travel company born from a love of the ocean and
-            the places beside it: warm sand, open water, wild coastal nature, and the culture of
-            seaside towns. We don't simply arrange travel. We create experiences around it.
+            every shore it touches: a rugged Atlantic coastline, a sun-washed riviera, a quiet
+            island, a fishing village at first light, the polish of Monaco, or open water from the
+            deck of a yacht. We don&rsquo;t simply arrange travel; we design the experience around
+            it.
           </p>
           <p className="mx-auto mt-10 max-w-4xl font-display text-2xl leading-tight md:text-4xl">
             Travel, thoughtfully experienced.
