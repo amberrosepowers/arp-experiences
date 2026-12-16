@@ -79,7 +79,7 @@ const process = [
   {
     n: "03",
     title: "Formalize",
-    body: "Hotel and cruise bookings are always complimentary, including a curated selection of options when you share your dates and destination, and so is planning your first itinerary with us. For later itineraries, villas, charters, and group travel, any planning fees are discussed during your consultation, and everything is agreed before work begins.",
+    body: "Hotel and cruise bookings are always complimentary, including a curated selection of options when you share your dates and destination. For itineraries, villas, charters, and group travel, any planning fees are discussed during your consultation, and everything is agreed before work begins.",
   },
   {
     n: "04",
@@ -129,11 +129,11 @@ const faqs = [
   },
   {
     q: "Is there a fee for itinerary planning?",
-    a: "Your first itinerary with us is complimentary. It's the simplest way to see how we work. After that, it depends on the trip: an itinerary involves far more than reservations, from research and creative direction to supplier communication, revisions, and support while you're away. Where a planning fee applies, it lets us recommend the right places even when they don't pay a commission. Planning fees, if any, are discussed during your consultation, before any work begins.",
+    a: "It depends on the trip. An itinerary involves far more than reservations, from research and creative direction to supplier communication, revisions, and support while you're away. Where a planning fee applies, it lets us recommend the right places even when they don't pay a commission. Planning fees, if any, are discussed during your consultation, before any work begins.",
   },
   {
     q: "Why don't you publish set fees?",
-    a: "Because no two trips ask for the same thing. Hotel and cruise bookings are always complimentary, and so is planning your first itinerary with us. For later itineraries, villas, charters, and group travel, we would rather understand what you have in mind first, so planning fees, if any, are discussed during your consultation. Anything agreed is outlined in one clear quote for your approval before work begins.",
+    a: "Because no two trips ask for the same thing. Hotel and cruise bookings are always complimentary. For itineraries, villas, charters, and group travel, we would rather understand what you have in mind first, so planning fees, if any, are discussed during your consultation. Anything agreed is outlined in one clear quote for your approval before work begins.",
   },
   {
     q: "I already booked my hotel directly. Can we still work together?",
@@ -153,7 +153,7 @@ const faqs = [
   },
   {
     q: "Can I work with ARP Experiences for a short weekend away?",
-    a: "Absolutely. We work with travelers planning everything from a single hotel stay to a longer, more layered trip. For itinerary planning, the scope, and any planning fee after your first trip with us, will depend on the destination, length, complexity, and level of support required.",
+    a: "Absolutely. We work with travelers planning everything from a single hotel stay to a longer, more layered trip. For itinerary planning, the scope, and any planning fee, will depend on the destination, length, complexity, and level of support required.",
   },
   {
     q: "Do you work with Airbnb or VRBO?",
@@ -178,7 +178,7 @@ const finePrint = [
   {
     name: "agreeFees",
     description:
-      "Hotel and cruise bookings are always complimentary, whether we book for you or you reserve through our client portal. Your first itinerary with us is complimentary too. For later itineraries, villas, charters, and group travel, planning fees, if any, are discussed during your consultation. Whatever you choose, you'll receive one clear quote to approve before any work begins.",
+      "Hotel and cruise bookings are always complimentary, whether we book for you or you reserve through our client portal. For itineraries, villas, charters, and group travel, planning fees, if any, are discussed during your consultation. Whatever you choose, you'll receive one clear quote to approve before any work begins.",
     agreement: "Yes, I agree to pay any planning fees if applicable to my chosen services.",
   },
   {

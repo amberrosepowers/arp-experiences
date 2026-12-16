@@ -122,9 +122,9 @@ const offerings: Offering[] = [
           "Pre-trip call the week before departure",
           "Post-trip call to refine future travel",
         ],
-        investment: "Your first itinerary with us is complimentary",
+        investment: "Planning fees, if any, are discussed during your consultation",
         finenote:
-          "For trips after that, planning fees, if any, are discussed during your consultation and outlined in one quote before work begins.",
+          "Everything you choose is outlined in one quote for your approval before work begins.",
       },
     ],
   },
@@ -376,10 +376,7 @@ function Services() {
           <p className="eyebrow">Policy</p>
           <h2 className="mx-auto mt-6 max-w-2xl text-3xl md:text-4xl">Planning & Fee Policy</h2>
           <div className="mx-auto mt-8 max-w-2xl space-y-4 text-sm font-light leading-relaxed text-muted-foreground">
-            <p>
-              Hotel and cruise bookings are always complimentary, and so is the planning of your
-              first itinerary with us.
-            </p>
+            <p>Hotel and cruise bookings are always complimentary.</p>
             <p>
               Any other planning or service fees are agreed with you during your consultation, are
               due in full before work begins, and are non-refundable.

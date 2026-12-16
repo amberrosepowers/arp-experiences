@@ -133,7 +133,7 @@ const services = [
   {
     n: "II",
     label: "Itineraries & Experiences",
-    body: "Trips shaped around the water, from the Portuguese coast to island hopping, with signature moments like surf, sailing, and private boat days. Your first itinerary with us is complimentary.",
+    body: "Trips shaped around the water, from the Portuguese coast to island hopping, with signature moments like surf, sailing, and private boat days.",
     to: "itineraries-experiences",
     img: cardExperiences,
   },
