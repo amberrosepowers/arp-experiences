@@ -273,8 +273,10 @@ function Inquire() {
           <div>
             <div>
               <form onSubmit={onSubmitQuick} className="space-y-10">
-                <p className="font-display text-2xl text-highlight">Client Intake</p>
-                <p className="text-xs font-light text-muted-foreground">* Required</p>
+                <div className="text-center">
+                  <p className="font-display text-2xl text-highlight">Client Intake</p>
+                  <p className="mt-2 text-xs font-light text-muted-foreground">* Required</p>
+                </div>
                 <div className="grid gap-10 sm:grid-cols-2">
                   <div>
                     <label className={labelClass} htmlFor="name">
