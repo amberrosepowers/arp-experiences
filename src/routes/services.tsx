@@ -112,8 +112,7 @@ const offerings: Offering[] = [
         investment: "Cruise bookings are always complimentary",
         pricingNote:
           "For villas, yacht and private jet charters, and flights, planning fees, if any, are discussed during your consultation. Share your dates, destination, and party size, and we'll send a curated selection of options.",
-        finenote:
-          "For flights, a $50 per person ticketing fee applies, or it can be included in your planning fee.",
+        finenote: "A $50 per person ticketing fee applies to flight bookings.",
       },
     ],
   },

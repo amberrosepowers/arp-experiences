@@ -147,7 +147,7 @@ const finePrint = [
   {
     name: "agreeFees",
     description:
-      "Hotel and cruise bookings are always complimentary, whether we book for you or you reserve through our client portal. For villas, charters, flights, itineraries, and group travel, planning fees, if any, are discussed during your consultation. For flights, a $50 per person ticketing fee applies, or it can be included in your planning fee. Whatever you choose, you'll receive one clear quote to approve before any work begins.",
+      "Hotel and cruise bookings are always complimentary, whether we book for you or you reserve through our client portal. For villas, charters, flights, itineraries, and group travel, planning fees, if any, are discussed during your consultation. A $50 per person ticketing fee applies to flight bookings. Whatever you choose, you'll receive one clear quote to approve before any work begins.",
     agreement: "Yes, I agree to pay any planning fees if applicable to my chosen services.",
   },
   {
