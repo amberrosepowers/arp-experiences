@@ -1,12 +1,12 @@
 import { Link } from "@tanstack/react-router";
 
 const instagramPreview = [
-  "/photos/roundhill-infinity-pool.jpg",
-  "/photos/roundhill-room-veranda.jpg",
+  "/photos/comporta-indoor-pool.jpg",
+  "/photos/lisbon-azulejo-hallway.jpg",
   "/photos/experience-atlantic-waves.jpg",
   "/photos/roundhill-pool-loungers.jpg",
-  "/photos/coast-boardwalk-sunset.jpg",
-  "/photos/beach-cove-loungers.jpg",
+  "/photos/dunes-beach-house.jpg",
+  "/photos/roundhill-palm-sunset.jpg",
 ];
 
 export function SiteFooter() {

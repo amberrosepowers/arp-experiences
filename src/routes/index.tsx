@@ -1,12 +1,12 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 
-const heroPlaceholder = "/photos/roundhill-infinity-pool.jpg";
+const heroPlaceholder = "/photos/hero-boardwalk-sunset.jpg";
 const founderPortrait = "/photos/founder-amber.jpg";
 
 const cardStays = "/photos/offering-hotel-seafront-room.jpg";
 const cardVillas = "/photos/service-travel-malta.jpg";
 const cardExperiences = "/photos/comporta-beamed-suite.jpg";
-const cardGroup = "/photos/roundhill-pavilion.jpg";
+const cardGroup = "/photos/beach-restaurant-sunset.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -162,7 +162,7 @@ function Home() {
         <div className="relative h-[78vh] min-h-[520px] w-full overflow-hidden">
           <img
             src={heroPlaceholder}
-            alt="Infinity pool meeting the sea, with a single palm on the horizon"
+            alt="Wooden boardwalk leading over the dunes to the sea at sunset"
             width={1440}
             height={1920}
             className="h-full w-full object-cover"

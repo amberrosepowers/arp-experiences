@@ -12,8 +12,8 @@ import {
 import { submitInquiry } from "@/lib/inquiries.functions";
 
 const inquireImage = "/photos/inquire-st-tropez-alley.jpg";
-const processImage = "/photos/coast-golden-cliffs.jpg";
-const faqImage = "/photos/roundhill-room-veranda.jpg";
+const processImage = "/photos/coast-cliffs-surf-beach.jpg";
+const faqImage = "/photos/restaurant-deck-golden-hour.jpg";
 
 // Older links used these names; map them to the options the forms offer today.
 const renamedTypes: Record<string, string> = {
@@ -852,7 +852,7 @@ function Inquire() {
           </div>
           <img
             src={faqImage}
-            alt="Bright white room opening onto a veranda and the garden beyond"
+            alt="Restaurant deck with wooden tables in golden evening light"
             loading="lazy"
             width={900}
             height={1125}
