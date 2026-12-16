@@ -134,7 +134,7 @@ const services = [
   },
   {
     n: "III",
-    label: "Itinerary Planning",
+    label: "Bespoke Itinerary Planning",
     body: "From accommodations, transportation and tours to optional concierge planning — itineraries planned intentionally around how you want your travel experience to feel.",
     to: "itinerary-planning",
     img: cardExperiences,

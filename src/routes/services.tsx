@@ -99,10 +99,10 @@ const offerings: Offering[] = [
     imgAlt: "Suite with a vaulted beamed ceiling opening onto a sunlit terrace",
     blocks: [
       {
-        title: "Itinerary Planning",
+        title: "Bespoke Itinerary Planning",
         num: "III",
         inquireType: "Itinerary Planning",
-        inquireLabel: "Inquire about Itinerary Planning",
+        inquireLabel: "Inquire about Bespoke Itinerary Planning",
         lede: "Every detail of your travel, planned strategically and intentionally around you — from where you stay to where you dine.",
         paragraphs: [
           "From accommodations, tours, and transportation to the experiences you'd like woven in, we design your itinerary around your preferences and how you want your trip to feel.",
