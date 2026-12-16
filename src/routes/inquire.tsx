@@ -11,7 +11,7 @@ import {
 } from "@/components/ui/accordion";
 import { submitInquiry } from "@/lib/inquiries.functions";
 
-const inquireImage = "/photos/surf-lineup-soft-blue.jpg";
+const inquireImage = "/photos/alluz-golden-bedroom.jpg";
 const processImage = "/photos/coast-cliffs-surf-beach.jpg";
 const faqImage = "/photos/restaurant-deck-golden-hour.jpg";
 
@@ -460,7 +460,7 @@ function Inquire() {
 
           <img
             src={inquireImage}
-            alt="Surfers waiting on a soft blue Atlantic swell"
+            alt="Sunlit hotel bedroom with tall French doors open to the sea"
             loading="lazy"
             width={900}
             height={1125}
