@@ -224,8 +224,8 @@ const offerings: Offering[] = [
   },
   {
     slug: "signature-experiences",
-    img: "/photos/nazare-single-wave.jpg",
-    imgAlt: "A single wave breaking off Nazaré under a grey Atlantic sky",
+    img: "/photos/nazare-jetski-lighthouse.jpg",
+    imgAlt: "Jet skis on the Atlantic below the Nazaré lighthouse, with a wave breaking against the cliffs",
     blocks: [
       {
         title: "Signature Experiences",
