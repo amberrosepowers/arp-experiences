@@ -87,7 +87,7 @@ const offerings: Offering[] = [
         ],
         investment: "Always complimentary",
         pricingNote:
-          "Share your travel dates and destination, and we'll send a curated selection of hotel options at no cost.",
+          "Share your travel dates and destination, and we'll send a curated selection of hotel options.",
         externalLink: "https://trips.foratravel.com/arp-experiences/book",
         externalLinkLabel: "Client Portal",
       },
@@ -281,7 +281,7 @@ function BlockContent({ block }: { block: Block }) {
       ))}
 
       {block.items && (
-        <div className="mt-8 grid max-w-xl gap-x-8 sm:grid-cols-2">
+        <div className="mt-8 grid max-w-xl gap-x-8 gap-y-3 sm:grid-cols-2">
           {splitInHalf(block.items).map((column, i) => (
             <ul key={i} className="space-y-3">
               {column.map((item) => (
