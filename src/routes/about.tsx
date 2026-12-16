@@ -2,8 +2,8 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHeader, Section } from "@/components/page-shell";
 
 const founderPortrait = "/photos/founder-amber.jpg";
-const partnersImage = "/photos/alluz-dining-room-sea-view.jpg";
-const approachImage = "/photos/alluz-arched-doors-beach.jpg";
+const partnersImage = "/photos/comporta-beamed-suite.jpg";
+const approachImage = "/photos/alluz-golden-french-doors.jpg";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -115,7 +115,7 @@ function About() {
         <div className="grid items-start gap-14 md:grid-cols-2">
           <img
             src={approachImage}
-            alt="Arched French doors opening onto a sunlit beach and cliffs in Nazaré"
+            alt="Tall French doors opening onto the beach and the Atlantic at golden hour"
             loading="lazy"
             width={900}
             height={1125}
@@ -142,8 +142,8 @@ function About() {
 
       <Section className="!pb-12 md:!pb-16">
         <div>
-          <div className="grid items-stretch gap-0 md:grid-cols-2">
-            <div className="order-2 px-6 py-16 md:order-1 md:px-12 md:py-20">
+          <div className="grid items-start gap-0 md:grid-cols-2">
+            <div className="order-2 pt-14 md:order-1 md:py-4 md:pr-14">
               <p className="eyebrow">Preferred Partners</p>
               <h2 className="mt-6 max-w-lg text-3xl md:text-4xl">
                 Direct relationships, meaningful benefits.
@@ -167,7 +167,7 @@ function About() {
             </div>
             <img
               src={partnersImage}
-              alt="A warm dining room opening onto the beach and the Atlantic"
+              alt="Suite with a vaulted beamed ceiling opening onto a sunlit terrace"
               loading="lazy"
               width={900}
               height={1200}
