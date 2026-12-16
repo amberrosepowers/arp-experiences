@@ -25,8 +25,7 @@ const sections = [
   {
     heading: "Information We Collect",
     body: [
-      "When you submit a Quick Inquiry or Detailed Trip Intake form, we collect the information you provide directly, which may include: your name, email address, phone number, destination, travel dates, number of travelers, the type of service you're interested in, and any additional details you share about your trip.",
-      "If you complete the Detailed Trip Intake form, we may also collect: traveler names and birthdates as listed on passports, departure city, budget preferences, accommodation and room preferences, flight class and airline preferences, allergies, mobility needs, dietary or drink preferences, and any other information relevant to planning your travel.",
+      "When you submit our inquiry form, we collect the information you provide directly, which may include: your name, email address, phone number, destination, travel dates, number of travelers, the type of service you're interested in, and any additional details you share about your trip.",
       "We do not knowingly collect payment card numbers, bank account details, or Social Security numbers through this Site.",
     ],
   },

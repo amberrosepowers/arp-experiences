@@ -1,17 +1,17 @@
 import { Link } from "@tanstack/react-router";
 
 const instagramPreview = [
-  "/photos/hero-balzac-lobby.jpg",
-  "/photos/service-travel-malta.jpg",
-  "/photos/blog-fewer-options-spa.jpg",
-  "/photos/inquire-st-tropez-alley.jpg",
-  "/photos/offering-flights-paris-dusk.jpg",
-  "/photos/about-closing-staircase.jpg",
+  "/photos/roundhill-umbrella-infinity-pool.jpg",
+  "/photos/lisbon-azulejo-hallway.jpg",
+  "/photos/surf-lineup-soft-blue.jpg",
+  "/photos/roundhill-sea-view-sitting-room.jpg",
+  "/photos/nazare-blue-bay-cliffs.jpg",
+  "/photos/roundhill-white-pavilion.jpg",
 ];
 
 export function SiteFooter() {
   return (
-    <footer className="mt-16 bg-walnut text-primary-foreground md:mt-20">
+    <footer className="mt-16 bg-deep text-primary-foreground md:mt-20">
       <div className="mx-auto max-w-[1400px] px-6 py-20 md:px-12">
         <div className="grid gap-14 md:grid-cols-[1.2fr_1fr_1fr]">
           <div>

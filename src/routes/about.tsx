@@ -2,8 +2,8 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHeader, Section } from "@/components/page-shell";
 
 const founderPortrait = "/photos/founder-amber.jpg";
-const partnersImage = "/photos/about-closing-staircase.jpg";
-const approachImage = "/photos/about-approach-window-flowers.jpg";
+const partnersImage = "/photos/comporta-beamed-suite.jpg";
+const approachImage = "/photos/alluz-golden-french-doors.jpg";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -12,7 +12,7 @@ export const Route = createFileRoute("/about")({
       {
         name: "description",
         content:
-          "ARP Experiences brings together travel, hospitality, relationships, and experience design. Founded by Amber Rose Powers.",
+          "ARP Experiences designs exceptional stays and experiences along the world's most beautiful coastlines. Founded by Amber Rose Powers.",
       },
       { property: "og:title", content: "About — ARP Experiences" },
       {
@@ -23,14 +23,14 @@ export const Route = createFileRoute("/about")({
       { property: "og:type", content: "website" },
       {
         property: "og:image",
-        content: "https://www.arpexperiences.com/photos/about-approach-window-flowers.jpg",
+        content: "https://www.arpexperiences.com/photos/coast-dunes-beach-club-wide.jpg",
       },
       { property: "og:image:width", content: "1600" },
       { property: "og:image:height", content: "2133" },
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:image",
-        content: "https://www.arpexperiences.com/photos/about-approach-window-flowers.jpg",
+        content: "https://www.arpexperiences.com/photos/coast-dunes-beach-club-wide.jpg",
       },
     ],
   }),
@@ -96,8 +96,12 @@ function About() {
       <PageHeader
         centered
         eyebrow="About"
-        title="Travel, thoughtfully experienced."
-        intro="ARP Experiences is a relationship-led travel and hospitality company creating exceptional travel and gathering experiences. We don't simply arrange travel. We create experiences around it."
+        title="Where travel, hospitality, and experience design align."
+        intro={[
+          "ARP Experiences is a relationship-led travel company born from a love of hotels, hospitality and experience design.",
+          "We have a deep admiration for the ocean and every shore it touches: a rugged Atlantic coastline, a glamorous riviera, a remote island with world-class surf, a fishing village at first light, or open water from the deck of a yacht. Just as much, we love a well-considered hotel, one with warmth, character, beautiful design and genuine hospitality.",
+          "We don\u2019t simply arrange travel; we design how it feels.",
+        ]}
         introClassName="max-w-4xl"
       />
 
@@ -111,7 +115,7 @@ function About() {
         <div className="grid items-start gap-14 md:grid-cols-2">
           <img
             src={approachImage}
-            alt="Fresh flowers on a desk beside a tall window"
+            alt="Tall French doors opening onto the beach and the Atlantic at golden hour"
             loading="lazy"
             width={900}
             height={1125}
@@ -120,12 +124,12 @@ function About() {
           <div>
             <p className="eyebrow">Our Approach</p>
             <h2 className="mt-6 text-4xl md:text-5xl">
-              We begin with the person, then build the experience.
+              We begin with you, then build the experience.
             </h2>
             <div className="mt-10 space-y-6">
               {approach.map((a) => (
                 <div key={a.title} className="border-t border-border pt-5">
-                  <h3 className="font-display text-xl text-oxblood">{a.title}</h3>
+                  <h3 className="font-display text-xl text-highlight">{a.title}</h3>
                   <p className="mt-2 text-sm font-light leading-relaxed text-muted-foreground">
                     {a.body}
                   </p>
@@ -137,9 +141,9 @@ function About() {
       </Section>
 
       <Section className="!pb-12 md:!pb-16">
-        <div className="bg-secondary/70">
-          <div className="grid items-stretch gap-0 md:grid-cols-2">
-            <div className="order-2 px-6 py-16 md:order-1 md:px-12 md:py-20">
+        <div>
+          <div className="grid items-start gap-0 md:grid-cols-2">
+            <div className="order-2 pt-14 md:order-1 md:py-4 md:pr-14">
               <p className="eyebrow">Preferred Partners</p>
               <h2 className="mt-6 max-w-lg text-3xl md:text-4xl">
                 Direct relationships, meaningful benefits.
@@ -163,11 +167,11 @@ function About() {
             </div>
             <img
               src={partnersImage}
-              alt="Grand curved staircase with wrought-iron railing and glass orb lighting"
+              alt="Suite with a vaulted beamed ceiling opening onto a sunlit terrace"
               loading="lazy"
               width={900}
               height={1200}
-              className="order-1 h-full min-h-[420px] w-full object-cover md:order-2"
+              className="order-1 aspect-[4/5] w-full object-cover md:order-2"
             />
           </div>
         </div>
@@ -214,9 +218,22 @@ function About() {
               and partners that create exceptional guest experiences. In 2026, she founded ARP
               Experiences at the intersection of travel, hospitality, and experience design.
             </p>
+            <p>
+              The coast runs through all of it. Amber is always in search of the perfect beach, and
+              she pays attention to what makes a coastline worth the journey: the feel of the sand,
+              the color of the water, the nature around it, and the rhythm of the seaside towns
+              nearby, from morning markets and fishing boats to long lunches by the sea and riviera
+              evenings that stretch past midnight.
+            </p>
+            <p>
+              Hotels matter just as much. For Amber, the right hotel is often the destination
+              itself: a place with a point of view, a welcome that feels personal, and rooms you are
+              sorry to leave. She seeks out the ones that capture where they are, then builds the
+              rest of the trip around them.
+            </p>
             <p className="font-display text-xl italic leading-snug text-foreground">
-              She is drawn to environments where those elements converge — building experiences
-              worth belonging to.
+              She is drawn to the places where land meets the sea, and where hospitality and a sense
+              of place come together.
             </p>
           </div>
         </div>

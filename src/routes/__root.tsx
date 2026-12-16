@@ -83,7 +83,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "A relationship-led travel and hospitality company creating exceptional travel and gathering experiences.",
+          "A relationship-led travel company specializing in coastal travel, island escapes, and exceptional seaside stays.",
       },
       { name: "author", content: "ARP Experiences" },
       { property: "og:site_name", content: "ARP Experiences" },
@@ -137,4 +137,3 @@ function RootComponent() {
     </QueryClientProvider>
   );
 }
-

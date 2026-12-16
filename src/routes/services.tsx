@@ -8,24 +8,25 @@ export const Route = createFileRoute("/services")({
       {
         name: "description",
         content:
-          "Complimentary hotel and cruise bookings, plus villas, charters, bespoke itinerary planning, group experiences, and flights from ARP Experiences.",
+          "Hotel bookings, villas, charters, cruises and flights, itinerary planning, and group travel from ARP Experiences. Hotel and cruise bookings are always complimentary.",
       },
       { property: "og:title", content: "Services — ARP Experiences" },
       {
         property: "og:description",
-        content: "How ARP Experiences takes care of your trip.",
+        content:
+          "Hotel bookings, villas, charters, cruises and flights, itinerary planning, and group travel.",
       },
       { property: "og:type", content: "website" },
       {
         property: "og:image",
-        content: "https://www.arpexperiences.com/photos/service-concierge-balcony.jpg",
+        content: "https://www.arpexperiences.com/photos/alluz-golden-french-doors.jpg",
       },
       { property: "og:image:width", content: "1600" },
       { property: "og:image:height", content: "2133" },
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:image",
-        content: "https://www.arpexperiences.com/photos/service-concierge-balcony.jpg",
+        content: "https://www.arpexperiences.com/photos/alluz-golden-french-doors.jpg",
       },
     ],
   }),
@@ -36,6 +37,7 @@ type Block = {
   title: string;
   num: string;
   lede: string;
+  bestFor?: string;
   paragraphs?: string[];
   quote?: string;
   paragraphs2?: string[];
@@ -60,18 +62,19 @@ type Offering = {
 
 const offerings: Offering[] = [
   {
-    slug: "hotel-only-bookings",
+    slug: "hotel-bookings",
     img: "/photos/offering-hotel-seafront-room.jpg",
     imgAlt: "Elegant seafront hotel room with arched balcony doors",
     blocks: [
       {
-        title: "Hotel Only Booking",
-        num: "01",
+        title: "Hotel Booking",
+        num: "I",
         inquireType: "Hotel Booking",
         inquireLabel: "Inquire about Hotel Booking",
         lede: "A more personal layer to hotel bookings — whether you know exactly where you want to stay, or you're looking for us to uncover the right place.",
         paragraphs: [
           "We connect directly with the property before you arrive, sharing who you are, what matters to you, and how you'd like the stay to feel — so the right people know you're coming. Because the experience isn't simply what comes with the room. It's how you're welcomed into it.",
+          "Registered clients can also book select preferred partner hotels on their own time through our client portal. Once reserved, your stay is still personally serviced by ARP Experiences — we'll connect with the property ahead of your arrival, arrange your preferred partner amenities, note your preferences, and advocate for upgrades.",
           "Through our preferred partner relationships, hotel bookings come with benefits and privileges that may not be available through direct bookings, credit card portals, or other booking platforms:",
         ],
         items: [
@@ -84,42 +87,22 @@ const offerings: Offering[] = [
         ],
         investment: "Always complimentary",
         pricingNote:
-          "Share your travel dates and destination, and we'll send a curated selection of hotel options at no cost.",
-      },
-    ],
-  },
-  {
-    slug: "hotel-self-booking-portal",
-    img: "/photos/offering-portal-suite-desk.jpg",
-    imgAlt: "Quiet suite sitting area with desk by a window",
-    blocks: [
-      {
-        title: "Hotel Booking Client Portal",
-        num: "02",
-        lede: "For the traveler who already knows where they want to stay, or prefers to research independently.",
-        paragraphs: [
-          "Our client booking portal gives you access to select preferred partner rates while allowing you to browse and book on your own time. Once reserved, your stay is still personally serviced by ARP Experiences — we'll connect with the property ahead of your arrival, arrange your preferred partner amenities, note your preferences, advocate for upgrades, and make sure your reservation receives the attention it deserves.",
-        ],
-        quote: "The ease of booking yourself. The relationships behind the reservation.",
-        paragraphs2: [
-          "Portal access is reserved for registered ARP Experiences clients — reach out through our inquiry page to be welcomed in. Not every hotel partner is available in the portal just yet; if you don't see the hotel you're looking for, simply reach out and we'll arrange it directly, with applicable preferred partner benefits applied.",
-        ],
-        investment: "Always complimentary",
+          "Share your travel dates and destination, and we'll send a curated selection of hotel options.",
         externalLink: "https://trips.foratravel.com/arp-experiences/book",
-        externalLinkLabel: "Go to Client Portal",
+        externalLinkLabel: "Client Booking Portal",
       },
     ],
   },
   {
-    slug: "bespoke-itinerary-planning",
-    img: "/photos/service-concierge-balcony.jpg",
-    imgAlt: "Champagne chilling on a Paris balcony at golden hour",
+    slug: "itinerary-planning",
+    img: "/photos/beach-restaurant-sunset.jpg",
+    imgAlt: "Beach restaurant with long tables and a sunset over the ocean",
     blocks: [
       {
         title: "Bespoke Itinerary Planning",
-        num: "03",
+        num: "III",
         inquireType: "Bespoke Itinerary Planning",
-        inquireLabel: "Inquire about Itinerary Planning",
+        inquireLabel: "Inquire about Bespoke Itinerary Planning",
         lede: "Every detail of your travel, planned strategically and intentionally around you — from where you stay to where you dine.",
         paragraphs: [
           "From accommodations, tours, and transportation to the experiences you'd like woven in, we design your itinerary around your preferences and how you want your trip to feel.",
@@ -143,23 +126,25 @@ const offerings: Offering[] = [
           {
             label: "Optional Concierge Planning",
             investment: "Added to your quote upon request",
-            description: "Dining, spa, golf, and wellness reservations arranged around your itinerary.",
+            description:
+              "Dining, spa, golf, and wellness reservations arranged around your itinerary.",
           },
         ],
-        finenote: "Everything you choose is outlined in one quote for your approval before work begins.",
+        finenote:
+          "Everything you choose is outlined in one quote for your approval before work begins.",
       },
     ],
   },
   {
-    slug: "group-bookings-experiences",
-    img: "/photos/service-gatherings-dining.jpg",
-    imgAlt: "Wood-paneled dining room set for a group, with a statement ring-light fixture",
+    slug: "group-travel",
+    img: "/photos/roundhill-room-veranda.jpg",
+    imgAlt: "White hotel room opening onto a veranda and palms",
     blocks: [
       {
-        title: "Group Travel & Experiences",
-        num: "04",
-        inquireType: "Group Travel",
-        inquireLabel: "Inquire about Group Travel",
+        title: "Group Travel & Retreats",
+        num: "V",
+        inquireType: "Group Travel & Retreats",
+        inquireLabel: "Inquire about Group Travel & Retreats",
         lede: "Some of the most meaningful travel happens together — and it starts with the right location and logistics.",
         paragraphs: [
           "ARP Experiences sources locations and negotiates group rates, room blocks, amenities, upgrades, and concessions with hotels, resorts, cruise lines, and hospitality partners on your behalf — from wedding room blocks to corporate group stays, incentive trips, retreats, and milestone celebrations.",
@@ -201,88 +186,70 @@ const offerings: Offering[] = [
     ],
   },
   {
-    slug: "cruise-bookings",
+    slug: "villas-charters-cruises",
     img: "/photos/service-travel-malta.jpg",
     imgAlt: "Stone archway framing a yacht in a Malta harbor",
     blocks: [
       {
-        title: "Villa, Yacht & Private Jet Charters",
-        num: "05",
-        inquireType: "Villa",
-        inquireLabel: "Inquire about Villas & Charters",
-        lede: "Private villas, crewed yachts, and private jets — arranged through partners we know and trust.",
-        paragraphs: [
-          "Whether you have a particular villa or yacht in mind, or would like us to find the right fit, we arrange it with the same personal attention as any hotel reservation, and stay in touch with the owner, crew, or operator before you arrive.",
-        ],
-        investment: "Planning fees, if any, are discussed during your consultation",
-        pricingNote:
-          "Share your dates, destination, and party size, and we'll send a curated selection of options.",
-      },
-      {
-        title: "Cruise Bookings",
-        num: "06",
-        inquireType: "Cruise",
-        inquireLabel: "Inquire about Cruise Booking",
-        lede: "That same personal layer to cruise bookings — whether you know exactly which sailing you want, or you're looking for us to uncover the right one.",
-        paragraphs: [
-          "If you already know which cruise line and sailing you'd like to book, we can arrange it on your behalf with the same care and attention as any hotel reservation. Cruises often include onboard credit and other benefits depending on the ship, sailing, and partner program.",
-          "Among the cruise lines we work with are Aman at Sea, Belmond, Explora Journeys, Four Seasons Yachts, National Geographic | Lindblad Expeditions, Orient Express Sailing Yachts, Ponant, Sea Cloud Cruises, Silversea, The Ritz-Carlton Yacht Collection, and Uniworld.",
-        ],
-        investment: "Always complimentary",
-        pricingNote:
-          "Share your travel dates and preferences, and we'll send a curated selection of sailings at no cost.",
-      },
-    ],
-  },
-  {
-    slug: "flight-services",
-    img: "/photos/offering-flights-paris-dusk.jpg",
-    imgAlt: "Paris at dusk over the Seine, with the Eiffel Tower lit on the horizon",
-    blocks: [
-      {
-        title: "Flight Services",
-        num: "07",
-        inquireType: "A La Carte Service",
-        inquireLabel: "Inquire about Flight Services",
-        lede: "From premium economy through first class, arranged and managed alongside the rest of your itinerary.",
-        paragraphs: [
-          "We keep every moving piece connected — and when plans change, our flights desk team is there. Our 24/7 support means you have someone to turn to when a flight is delayed, a connection shifts, or the unexpected happens mid-trip. No waiting in an airport queue. No navigating another time zone alone. Just someone who already knows where you're going — and will help you get there.",
-        ],
-        investment: "Ticketing fees shared upon inquiry",
-      },
-    ],
-  },
-  {
-    slug: "a-la-carte-offerings",
-    img: "/photos/offering-alacarte-drawing-room.jpg",
-    imgAlt: "Grand drawing room with crystal chandelier and gilded mirror",
-    blocks: [
-      {
-        title: "A La Carte Services",
-        num: "08",
-        inquireType: "A La Carte Service",
-        inquireLabel: "Inquire about A La Carte Services",
-        lede: "Individual travel offerings, each thoughtfully tailored to your needs.",
+        title: "Villas, Charters, Cruises & Flights",
+        num: "II",
+        inquireType: "Villas",
+        inquireLabel: "Inquire about Villas, Charters, Cruises & Flights",
+        lede: "Private villas, crewed yachts, private jets, cruises, and flights — arranged through partners we know and trust.",
         feeTiers: [
           {
-            label: "Concierge Services",
-            investment: "Fees vary by scope",
+            label: "Villas & Charters",
             description:
-              "Ongoing, hands-on support before, during or after your trip. Fees are based on the scope and complexity of what's needed.",
+              "Whether you have a particular villa, yacht, or private jet in mind, or would like us to find the right fit, we arrange it with the same personal attention as any hotel reservation, and stay in touch with the owner, crew, or operator before you arrive.",
+            investment: "Planning fees, if any, are discussed during your consultation.",
           },
           {
-            label: "Private Travel Consultation Call",
-            investment: "Fees shared upon inquiry",
+            label: "Cruises",
             description:
-              "For travelers who would like our expertise while planning the trip themselves or who want extra dedicated time from us. A dedicated session for travel guidance, inspiration, and personalized recommendations, followed by a short written summary of our recommendations.",
+              "If you already know which cruise line and sailing you'd like to book, we can arrange it on your behalf with the same care and attention. Cruises often include onboard credit and other benefits depending on the ship, sailing, and partner program. Among the cruise lines we work with are Aman at Sea, Belmond, Explora Journeys, Four Seasons Yachts, National Geographic | Lindblad Expeditions, Orient Express Sailing Yachts, Ponant, Sea Cloud Cruises, Silversea, The Ritz-Carlton Yacht Collection, and Uniworld.",
+            investment: "Always complimentary.",
           },
           {
-            label: "Custom Experiences & Event Access",
-            investment: "Fees vary by scope",
+            label: "Flights",
             description:
-              "For celebrations, special experiences, and access to sporting events, concerts, and more — each request is scoped and priced based on the experience and level of planning required.",
+              "Flights from premium economy through first class are arranged and managed alongside the rest of your itinerary. When plans change, our flights desk team is there, with 24/7 support when a flight is delayed, a connection shifts, or the unexpected happens mid-trip.",
+            investment:
+              "A $50 per person ticketing fee applies to flight bookings. Any additional planning fees are discussed during your consultation.",
           },
         ],
+        finenote:
+          "Share your dates, destination, and party size, and we'll send a curated selection of options.",
+      },
+    ],
+  },
+  {
+    slug: "signature-experiences",
+    img: "/photos/nazare-jetski-lighthouse.jpg",
+    imgAlt: "Jet skis on the Atlantic below the Nazaré lighthouse, with a wave breaking against the cliffs",
+    blocks: [
+      {
+        title: "Signature Experiences",
+        num: "IV",
+        inquireType: "Signature Experiences",
+        inquireLabel: "Inquire about Signature Experiences",
+        lede: "Sometimes the experience is the reason for the trip — and everything else is planned around it.",
+        paragraphs: [
+          "Through our trusted destination partners, we arrange the moments that are difficult to find or book on your own — from a big-wave experience in Nazaré to Formula 1 on the Riviera or a day on the water at Les Voiles de St‑Tropez. Whether it's a single experience or the centerpiece of a larger journey, we can plan the stay, transportation, and the rest of the trip around it.",
+          "We also secure access to the events worth traveling for, from the Masters and the Ryder Cup to the Super Bowl, the World Cup and VIP concerts.",
+        ],
+        items: [
+          "Big-wave experiences in Nazaré",
+          "Surf expeditions to remote breaks, with guides who know the water",
+          "Private yacht days and sailing events, such as Les Voiles de St‑Tropez and the America's Cup",
+          "Sporting events on the coast: Formula 1 on the Riviera and in Miami, and links golf at St Andrews, the Open, and Pebble Beach",
+          "VIP concert experiences",
+          "Private food and culinary experiences, including chefs at your villa",
+          "Guided days with local experts and specialists",
+          "Tickets and hospitality for the world's marquee sporting events",
+          "Accommodations and transportation planned around the experience",
+          "Arranged for individuals, couples, families, and groups",
+        ],
+        investment: "Planning fees, if any, are discussed during your consultation",
       },
     ],
   },
@@ -296,11 +263,17 @@ function splitInHalf<T>(items: T[]): [T[], T[]] {
 function BlockContent({ block }: { block: Block }) {
   return (
     <div>
-      <p className="font-display text-2xl text-brass">{block.num}</p>
-      <h2 className="mt-2 text-3xl md:text-4xl">{block.title}</h2>
+      <h2 className="text-3xl md:text-4xl">{block.title}</h2>
       <p className="mt-4 max-w-xl text-base font-light leading-relaxed text-muted-foreground">
         {block.lede}
       </p>
+
+      {block.bestFor && (
+        <p className="mt-5 max-w-xl text-sm font-light leading-relaxed text-foreground/90">
+          <span className="eyebrow mr-2 !text-mist">Best suited for</span>
+          {block.bestFor}
+        </p>
+      )}
 
       {block.paragraphs?.map((p) => (
         <p
@@ -327,7 +300,7 @@ function BlockContent({ block }: { block: Block }) {
       ))}
 
       {block.items && (
-        <div className="mt-8 grid max-w-xl gap-x-8 sm:grid-cols-2">
+        <div className="mt-8 grid max-w-xl gap-x-8 gap-y-3 sm:grid-cols-2">
           {splitInHalf(block.items).map((column, i) => (
             <ul key={i} className="space-y-3">
               {column.map((item) => (
@@ -364,7 +337,9 @@ function BlockContent({ block }: { block: Block }) {
               <p className="mt-2 max-w-xl text-sm font-light leading-relaxed text-muted-foreground">
                 {tier.description}
               </p>
-              <p className="mt-2 text-sm font-light italic text-muted-foreground">{tier.investment}</p>
+              <p className="mt-2 text-sm font-light italic text-muted-foreground">
+                {tier.investment}
+              </p>
             </div>
           ))}
         </div>
@@ -385,7 +360,7 @@ function BlockContent({ block }: { block: Block }) {
           <Link
             to="/inquire"
             search={{ type: block.inquireType }}
-            className="eyebrow border border-border px-5 py-3 text-oxblood transition-colors hover:bg-oxblood hover:text-primary-foreground"
+            className="eyebrow border border-border px-5 py-3 text-highlight transition-colors hover:bg-highlight hover:text-primary-foreground"
           >
             {block.inquireLabel ?? "Inquire about this"}
           </Link>
@@ -396,7 +371,7 @@ function BlockContent({ block }: { block: Block }) {
             href={block.externalLink}
             target="_blank"
             rel="noopener noreferrer"
-            className="eyebrow border border-border px-5 py-3 text-oxblood transition-colors hover:bg-oxblood hover:text-primary-foreground"
+            className="eyebrow border border-border px-5 py-3 text-highlight transition-colors hover:bg-highlight hover:text-primary-foreground"
           >
             {block.externalLinkLabel ?? "Learn more"}
           </a>
@@ -451,7 +426,7 @@ function Services() {
         centered
         eyebrow="Services"
         title="Work with Us."
-        intro="From a complimentary hotel booking, to a fully planned itinerary with optional concierge planning — each offering is designed around your preferences and how you want your travel experience to feel."
+        intro="From a single hotel stay to a fully planned trip, we would love to work with you. Every trip is planned around your preferences and how you want your time away to feel."
         introClassName="max-w-4xl"
       />
 
@@ -472,11 +447,11 @@ function Services() {
           <p className="eyebrow">Policy</p>
           <h2 className="mx-auto mt-6 max-w-2xl text-3xl md:text-4xl">Planning & Fee Policy</h2>
           <div className="mx-auto mt-8 max-w-2xl space-y-4 text-sm font-light leading-relaxed text-muted-foreground">
+            <p>Hotel and cruise bookings are always complimentary.</p>
             <p>
-              Any planning or service fees are agreed with you during your consultation, are due in
-              full before work begins, and are non-refundable.
+              Any other planning or service fees are agreed with you during your consultation, are
+              due in full before work begins, and are non-refundable.
             </p>
-            <p>Flight ticketing fees are due at the time of ticketing and are non-refundable.</p>
             <p>
               Fees are separate from travel costs, bookings, and other third-party charges unless
               otherwise noted.

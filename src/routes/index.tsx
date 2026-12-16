@@ -1,23 +1,27 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 
-const heroPlaceholder = "/photos/hero-balzac-lobby.jpg";
+const heroPlaceholder = "/photos/roundhill-infinity-pool.jpg";
 const founderPortrait = "/photos/founder-amber.jpg";
 
-const cardHotel = "/photos/offering-hotel-seafront-room.jpg";
-const cardItinerary = "/photos/offering-flights-paris-dusk.jpg";
-const cardGroup = "/photos/service-gatherings-dining.jpg";
-const cardALaCarte = "/photos/service-travel-malta.jpg";
+const cardStays = "/photos/offering-hotel-seafront-room.jpg";
+const cardVillas = "/photos/service-travel-malta.jpg";
+const cardExperiences = "/photos/beach-restaurant-sunset.jpg";
+const cardSignature = "/photos/nazare-single-wave.jpg";
+const cardGroup = "/photos/roundhill-room-veranda.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "ARP Experiences — Travel, thoughtfully experienced." },
+      { title: "ARP Experiences — Coastal travel, thoughtfully experienced." },
       {
         name: "description",
         content:
-          "ARP Experiences is a relationship-led travel and hospitality company creating exceptional travel and gathering experiences.",
+          "ARP Experiences is a relationship-led travel company specializing in coastal travel: beachfront hotels, island escapes, surf and sailing, and exceptional seaside stays.",
       },
-      { property: "og:title", content: "ARP Experiences — Travel, thoughtfully experienced." },
+      {
+        property: "og:title",
+        content: "ARP Experiences — Coastal travel, thoughtfully experienced.",
+      },
       {
         property: "og:description",
         content: "Exceptional places. Personal relationships. Experiences worth remembering.",
@@ -25,14 +29,14 @@ export const Route = createFileRoute("/")({
       { property: "og:type", content: "website" },
       {
         property: "og:image",
-        content: "https://www.arpexperiences.com/photos/hero-balzac-lobby-wide.jpg",
+        content: "https://www.arpexperiences.com/photos/coast-dunes-beach-club-wide.jpg",
       },
-      { property: "og:image:width", content: "1600" },
-      { property: "og:image:height", content: "1200" },
+      { property: "og:image:width", content: "2133" },
+      { property: "og:image:height", content: "1600" },
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:image",
-        content: "https://www.arpexperiences.com/photos/hero-balzac-lobby-wide.jpg",
+        content: "https://www.arpexperiences.com/photos/coast-dunes-beach-club-wide.jpg",
       },
     ],
   }),
@@ -122,32 +126,39 @@ const testimonials = [
 
 const services = [
   {
-    n: "01",
-    label: "Hotel Only Booking",
+    n: "I",
+    label: "Hotel Booking",
     body: "Preferred partner perks and VIP treatment, booked through our direct hotel relationships — breakfast, upgrades, hotel credits, early check-in & late check-out, where available.",
-    to: "hotel-only-bookings",
-    img: cardHotel,
+    to: "hotel-bookings",
+    img: cardStays,
   },
   {
-    n: "02",
+    n: "III",
     label: "Bespoke Itinerary Planning",
     body: "From accommodations, transportation and tours to optional concierge planning — itineraries planned intentionally around how you want your travel experience to feel.",
-    to: "bespoke-itinerary-planning",
-    img: cardItinerary,
+    to: "itinerary-planning",
+    img: cardExperiences,
   },
   {
-    n: "03",
-    label: "Group Travel",
+    n: "V",
+    label: "Group Travel & Retreats",
     body: "From hotel sourcing to room blocks, rate negotiation, meeting spaces, and concessions — let us help guide your off-sites, weddings, retreats, corporate gatherings, and milestone celebrations.",
-    to: "group-bookings-experiences",
+    to: "group-travel",
     img: cardGroup,
   },
   {
-    n: "04",
-    label: "A La Carte Services",
-    body: "Cruises, flights, villas, yacht charters, and private aviation — plus tickets to hard-to-get events — arranged individually or in addition to other planning services.",
-    to: "cruise-bookings",
-    img: cardALaCarte,
+    n: "II",
+    label: "Villas, Charters, Cruises & Flights",
+    body: "Private villas, yacht charters, private aviation, cruises, and flights — arranged individually or in addition to other planning services.",
+    to: "villas-charters-cruises",
+    img: cardVillas,
+  },
+  {
+    n: "IV",
+    label: "Signature Experiences",
+    body: "The experience the trip is built around — big-wave days in Nazaré, surf expeditions, regattas and Formula 1 on the Riviera, links golf by the sea, VIP concerts, and private culinary experiences.",
+    to: "signature-experiences",
+    img: cardSignature,
   },
 ];
 
@@ -159,7 +170,7 @@ function Home() {
         <div className="relative h-[78vh] min-h-[520px] w-full overflow-hidden">
           <img
             src={heroPlaceholder}
-            alt="Wood-paneled hotel lobby with black-and-white checkerboard marble floor"
+            alt="Infinity pool with a lone palm, opening onto a deep blue bay"
             width={1440}
             height={1920}
             className="h-full w-full object-cover"
@@ -171,18 +182,25 @@ function Home() {
       <div className="h-16 md:h-24" />
 
       {/* Statement */}
-      <section className="bg-walnut text-primary-foreground">
+      <section className="bg-deep text-primary-foreground">
         <div className="mx-auto max-w-[1400px] px-6 py-16 text-center md:px-12 md:py-20">
           <h1 className="mx-auto max-w-4xl text-5xl leading-[1.05] md:text-7xl">
-            Where travel, hospitality, and experience design align.
+            Designing exceptional stays &amp; experiences along the world&rsquo;s most beautiful
+            coastlines.
           </h1>
-          <p className="mx-auto mt-8 max-w-3xl text-base font-light leading-relaxed !text-primary-foreground/80 md:text-lg">
-            ARP Experiences is a relationship-led travel and hospitality company creating
-            exceptional travel and gathering experiences. We don't simply
-            arrange travel. We create experiences around it.
+          <p className="mx-auto mt-8 max-w-3xl text-base font-light leading-relaxed text-pretty !text-primary-foreground/80 md:text-lg">
+            ARP Experiences is a relationship-led travel company born from a love of hotels,
+            hospitality and experience design.
           </p>
-          <p className="mx-auto mt-10 max-w-4xl font-display text-2xl leading-tight md:text-4xl">
-            Travel, thoughtfully experienced.
+          <p className="mx-auto mt-5 max-w-3xl text-base font-light leading-relaxed text-pretty !text-primary-foreground/80 md:text-lg">
+            We have a deep admiration for the ocean and every shore it touches: a rugged Atlantic
+            coastline, a glamorous riviera, a remote island with world-class surf, a fishing village
+            at first light, or open water from the deck of a yacht. Just as much, we love a
+            well-considered hotel, one with warmth, character, beautiful design and genuine
+            hospitality.
+          </p>
+          <p className="mx-auto mt-10 max-w-2xl font-display text-lg italic leading-snug text-pretty !text-primary-foreground/80 md:text-xl">
+            We don&rsquo;t simply arrange travel; we design how it feels.
           </p>
           <Link to="/inquire" className="btn-arp-ghost mt-10">
             Inquire
@@ -191,37 +209,38 @@ function Home() {
       </section>
 
       {/* Services */}
-      <section className="mx-auto max-w-[1400px] px-6 pt-16 pb-24 md:px-12 md:pt-20 md:pb-32">
-        <div className="grid gap-x-10 gap-y-14 sm:grid-cols-2">
-          {services.map((s) => (
-            <Link key={s.label} to="/services" hash={s.to} className="group block">
-              <div className="overflow-hidden">
-                <img
-                  src={s.img}
-                  alt={s.label}
-                  loading="lazy"
-                  width={900}
-                  height={1125}
-                  className="aspect-[4/5] w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04]"
-                />
-              </div>
-              <p className="mt-6 font-display text-2xl text-brass">{s.n}</p>
-              <h3 className="link-underline mt-2 inline-block text-2xl">{s.label}</h3>
-              <p className="mt-4 max-w-sm text-sm font-light leading-relaxed text-muted-foreground">
-                {s.body}
-              </p>
+      <div>
+        <section className="mx-auto max-w-[1400px] px-6 pt-16 pb-24 md:px-12 md:pt-20 md:pb-32">
+          <div className="grid gap-x-10 gap-y-14 sm:grid-cols-2 sm:[&>*:last-child:nth-child(odd)]:col-span-2 sm:[&>*:last-child:nth-child(odd)]:mx-auto sm:[&>*:last-child:nth-child(odd)]:w-[calc(50%-1.25rem)]">
+            {services.map((s) => (
+              <Link key={s.label} to="/services" hash={s.to} className="group block">
+                <div className="overflow-hidden">
+                  <img
+                    src={s.img}
+                    alt={s.label}
+                    loading="lazy"
+                    width={900}
+                    height={1125}
+                    className="aspect-[4/5] w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04]"
+                  />
+                </div>
+                <h3 className="link-underline mt-6 inline-block text-2xl">{s.label}</h3>
+                <p className="mt-4 max-w-sm text-sm font-light leading-relaxed text-muted-foreground">
+                  {s.body}
+                </p>
+              </Link>
+            ))}
+          </div>
+          <div className="mt-14">
+            <Link to="/services" className="eyebrow link-underline">
+              All services
             </Link>
-          ))}
-        </div>
-        <div className="mt-14">
-          <Link to="/services" className="eyebrow link-underline">
-            All services
-          </Link>
-        </div>
-      </section>
+          </div>
+        </section>
+      </div>
 
       {/* CTA */}
-      <section className="bg-walnut text-primary-foreground">
+      <section className="bg-deep text-primary-foreground">
         <div className="mx-auto max-w-[1400px] px-6 py-24 text-center md:px-12">
           <p className="eyebrow !text-primary-foreground/70">Brand promise</p>
           <h2 className="mx-auto mt-6 max-w-3xl text-4xl leading-tight md:text-6xl">
@@ -234,7 +253,7 @@ function Home() {
       </section>
 
       {/* Founder */}
-      <section className="bg-secondary/70">
+      <section>
         <div className="mx-auto max-w-[1400px] px-6 pb-12 pt-24 md:px-12 md:pb-16 md:pt-32">
           <div className="grid items-center gap-14 md:grid-cols-2">
             <img
@@ -253,6 +272,10 @@ function Home() {
                 experience building the kinds of places and experiences people never forget. She is
                 highly relationship-driven, with an instinct for what makes people feel genuinely
                 cared for, connected, and at home.
+              </p>
+              <p className="mt-6 font-display text-xl italic leading-snug text-foreground">
+                She is drawn to the places where land meets the sea, and where hospitality and a
+                sense of place come together.
               </p>
               <Link to="/about" className="eyebrow link-underline mt-10 inline-block">
                 Read her story
@@ -273,9 +296,9 @@ function Home() {
           {testimonials.map((t) => (
             <div
               key={t.name}
-              className="w-[300px] shrink-0 snap-start border border-border bg-secondary/40 p-8 md:w-[360px]"
+              className="w-[300px] shrink-0 snap-start border border-border p-8 md:w-[360px]"
             >
-              <p className="font-display text-3xl text-brass">&ldquo;</p>
+              <p className="font-display text-3xl text-mist">&ldquo;</p>
               <p className="-mt-4 text-sm font-light leading-relaxed text-muted-foreground">
                 {t.quote}
               </p>

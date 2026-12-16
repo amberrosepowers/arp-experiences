@@ -10,7 +10,7 @@ export function PageHeader({
 }: {
   eyebrow: string;
   title: ReactNode;
-  intro?: string;
+  intro?: string | string[];
   centered?: boolean;
   introClassName?: string;
   titleClassName?: string;
@@ -25,13 +25,14 @@ export function PageHeader({
       >
         {title}
       </h1>
-      {intro && (
+      {(Array.isArray(intro) ? intro : intro ? [intro] : []).map((paragraph, i) => (
         <p
-          className={`fade-up mt-8 text-lg font-light leading-relaxed text-muted-foreground ${introClassName} ${centered ? "mx-auto" : ""}`}
+          key={i}
+          className={`fade-up ${i === 0 ? "mt-8" : "mt-5"} text-lg font-light leading-relaxed text-pretty text-muted-foreground ${introClassName} ${centered ? "mx-auto" : ""}`}
         >
-          {intro}
+          {paragraph}
         </p>
-      )}
+      ))}
     </section>
   );
 }

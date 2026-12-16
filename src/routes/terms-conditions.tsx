@@ -25,7 +25,7 @@ const sections = [
   {
     heading: "Our Services",
     body: [
-      "ARP Experiences provides travel advisory services, including hotel, villa, cruise, and yacht and private jet charter bookings, bespoke itinerary planning, group travel, flight arrangements, and a la carte travel services, as described on our Services page.",
+      "ARP Experiences provides travel advisory services, including coastal stays (hotel, villa, cruise, and yacht and private jet charter bookings), itinerary planning and experiences, group travel, and flight arrangements, as described on our Services page.",
     ],
   },
   {

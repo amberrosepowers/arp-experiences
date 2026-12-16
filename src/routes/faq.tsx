@@ -27,12 +27,12 @@ const faqs = [
     a: "Hotels, cruise lines, and our other preferred hospitality partners compensate us when we arrange eligible bookings through our professional relationships. This allows us to provide hotel and cruise bookings at no additional cost to you, whether we reserve your stay for you or you book through our client portal, while still offering personal planning, communication with the property or cruise line, and ongoing support.",
   },
   {
-    q: "Is there a fee for bespoke itinerary planning?",
-    a: "It depends on the trip. A bespoke itinerary involves considerably more than making reservations: the research, creative direction, supplier communication, revisions, and ongoing support required to design a trip around you. Where a planning fee applies, it allows us to stay focused on your experience rather than relying only on supplier commissions, so we can recommend the right options even when they do not generate commission. Planning fees, if any, are discussed during your consultation, before any work begins.",
+    q: "Is there a fee for itinerary planning?",
+    a: "It depends on the trip. An itinerary involves far more than reservations, from research and creative direction to supplier communication, revisions, and support while you're away. Where a planning fee applies, it lets us recommend the right places even when they don't pay a commission. Planning fees, if any, are discussed during your consultation, before any work begins.",
   },
   {
     q: "Why don't you publish set fees?",
-    a: "Because no two trips ask for the same thing. Hotel and cruise bookings are always complimentary. For villas, charters, bespoke itineraries, and group travel, we would rather understand what you have in mind first, so planning fees, if any, are discussed during your consultation. Anything agreed is outlined in one clear quote for your approval before work begins.",
+    a: "Because no two trips ask for the same thing. Hotel and cruise bookings are always complimentary. For villas, charters, flights, itineraries, and group travel, we would rather understand what you have in mind first, so planning fees, if any, are discussed during your consultation. Anything agreed is outlined in one clear quote for your approval before work begins.",
   },
   {
     q: "I already booked my hotel directly. Can we still work together?",
@@ -52,7 +52,7 @@ const faqs = [
   },
   {
     q: "Can I work with ARP Experiences for a short weekend away?",
-    a: "Absolutely. We work with travelers planning everything from a single hotel stay to a longer, more layered trip. For bespoke itinerary planning, the scope, and any planning fee, will depend on the destination, length, complexity, and level of support required.",
+    a: "Absolutely. We work with travelers planning everything from a single hotel stay to a longer, more layered trip. For itinerary planning, the scope, and any planning fee, will depend on the destination, length, complexity, and level of support required.",
   },
   {
     q: "Do you work with Airbnb or VRBO?",
