@@ -158,13 +158,39 @@ const offerings: Offering[] = [
     ],
   },
   {
+    slug: "signature-experiences",
+    img: "/photos/experience-atlantic-waves.jpg",
+    imgAlt: "Atlantic waves rolling in under a grey sky",
+    blocks: [
+      {
+        title: "Signature Experiences",
+        num: "IV",
+        inquireType: "Experiences",
+        inquireLabel: "Inquire about Signature Experiences",
+        lede: "Sometimes the experience is the reason for the trip — and everything else is planned around it.",
+        paragraphs: [
+          "Through our trusted destination partners, we arrange the moments that are difficult to find or book on your own — from big-wave surfing in Nazaré with Nic Von Rupp to a private chef at your villa or a guided day with a local expert. Whether it's a single experience or the centerpiece of a larger journey, we can plan the stay, transportation, and the rest of the trip around it.",
+          "We also secure access to sought-after events: Formula 1, championship golf, concerts, and the sporting moments worth traveling for.",
+        ],
+        items: [
+          "Big-wave surfing and other once-in-a-lifetime experiences",
+          "Tickets to Formula 1, championship golf, concerts, and sporting events",
+          "Private chefs, guides, and specialists",
+          "Accommodations and transportation planned around the experience",
+          "Arranged for individuals, couples, families, and groups",
+        ],
+        investment: "Planning fees, if any, are discussed during your consultation",
+      },
+    ],
+  },
+  {
     slug: "group-travel",
     img: "/photos/beach-restaurant-sunset.jpg",
     imgAlt: "Beach restaurant with long tables and a sunset over the ocean",
     blocks: [
       {
         title: "Group Travel & Retreats",
-        num: "IV",
+        num: "V",
         inquireType: "Group Travel",
         inquireLabel: "Inquire about Group Travel",
         lede: "Some of the most meaningful travel happens together — and it starts with the right location and logistics.",
@@ -380,7 +406,7 @@ function Services() {
         centered
         eyebrow="Services"
         title="Work with Us."
-        intro="Four ways to work with us, from a single hotel stay to a fully planned trip. Each is planned around your preferences and how you want the time away to feel."
+        intro="Five ways to work with us, from a single hotel stay to a fully planned trip. Each is planned around your preferences and how you want the time away to feel."
         introClassName="max-w-4xl"
       />
 
@@ -394,17 +420,6 @@ function Services() {
         {offerings.map((offering, i) => (
           <OfferingRow key={offering.slug} offering={offering} index={i} />
         ))}
-      </Section>
-
-      <Section className="!pt-0 !pb-12 md:!pb-16">
-        <div className="border-t border-border pt-14 text-center">
-          <p className="eyebrow">Also arranged</p>
-          <p className="mx-auto mt-6 max-w-2xl text-sm font-light leading-relaxed text-muted-foreground">
-            Custom experiences and access to sporting events, concerts, and celebrations, arranged
-            on their own or alongside any of the above, with planning fees, if any, discussed during
-            your consultation.
-          </p>
-        </div>
       </Section>
 
       <Section className="!pt-0 !pb-12 md:!pb-16">

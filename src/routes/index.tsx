@@ -6,6 +6,7 @@ const founderPortrait = "/photos/founder-amber.jpg";
 const cardStays = "/photos/offering-hotel-seafront-room.jpg";
 const cardVillas = "/photos/service-travel-malta.jpg";
 const cardExperiences = "/photos/comporta-beamed-suite.jpg";
+const cardSignature = "/photos/experience-atlantic-waves.jpg";
 const cardGroup = "/photos/beach-restaurant-sunset.jpg";
 
 export const Route = createFileRoute("/")({
@@ -147,6 +148,13 @@ const services = [
   },
   {
     n: "IV",
+    label: "Signature Experiences",
+    body: "The experience the trip is built around — big-wave surfing in Nazaré, private chefs and guided days, and access to Formula 1, championship golf, concerts, and sporting events.",
+    to: "signature-experiences",
+    img: cardSignature,
+  },
+  {
+    n: "V",
     label: "Group Travel & Retreats",
     body: "From hotel sourcing to room blocks, rate negotiation, meeting spaces, and concessions — let us help guide your off-sites, weddings, retreats, corporate gatherings, and milestone celebrations.",
     to: "group-travel",
@@ -204,7 +212,7 @@ function Home() {
       {/* Services */}
       <div>
         <section className="mx-auto max-w-[1400px] px-6 pt-16 pb-24 md:px-12 md:pt-20 md:pb-32">
-          <div className="grid gap-x-10 gap-y-14 sm:grid-cols-2">
+          <div className="grid gap-x-10 gap-y-14 sm:grid-cols-2 sm:[&>*:last-child:nth-child(odd)]:col-span-2 sm:[&>*:last-child:nth-child(odd)]:mx-auto sm:[&>*:last-child:nth-child(odd)]:w-[calc(50%-1.25rem)]">
             {services.map((s) => (
               <Link key={s.label} to="/services" hash={s.to} className="group block">
                 <div className="overflow-hidden">
