@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageHeader, Section } from "@/components/page-shell";
 
 const founderPortrait = "/photos/founder-amber.jpg";
-const partnersImage = "/photos/roundhill-veranda.jpg";
+const partnersImage = "/photos/alluz-golden-bedroom.jpg";
 const approachImage = "/photos/stay-arched-door-sunset.jpg";
 
 export const Route = createFileRoute("/about")({
@@ -163,7 +163,7 @@ function About() {
             </div>
             <img
               src={partnersImage}
-              alt="Breezy veranda with striped awnings and a checkered floor"
+              alt="Sunlit bedroom with tall French doors and sheer curtains"
               loading="lazy"
               width={900}
               height={1200}

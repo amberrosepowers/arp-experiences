@@ -3,9 +3,9 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 const heroPlaceholder = "/photos/roundhill-infinity-pool.jpg";
 const founderPortrait = "/photos/founder-amber.jpg";
 
-const cardStays = "/photos/alluz-golden-french-doors.jpg";
-const cardVillas = "/photos/comporta-pine-pool.jpg";
-const cardExperiences = "/photos/coast-aerial-cliffs-bay.jpg";
+const cardStays = "/photos/offering-hotel-seafront-room.jpg";
+const cardVillas = "/photos/service-travel-malta.jpg";
+const cardExperiences = "/photos/comporta-beamed-suite.jpg";
 const cardGroup = "/photos/roundhill-pavilion.jpg";
 
 export const Route = createFileRoute("/")({

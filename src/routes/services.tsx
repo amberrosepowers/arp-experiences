@@ -63,8 +63,8 @@ type Offering = {
 const offerings: Offering[] = [
   {
     slug: "hotel-bookings",
-    img: "/photos/alluz-golden-french-doors.jpg",
-    imgAlt: "Tall French doors opening onto a balcony above the beach in golden light",
+    img: "/photos/offering-hotel-seafront-room.jpg",
+    imgAlt: "Elegant seafront hotel room with arched balcony doors",
     blocks: [
       {
         title: "Hotel Bookings",
@@ -95,8 +95,8 @@ const offerings: Offering[] = [
   },
   {
     slug: "villas-charters-cruises",
-    img: "/photos/comporta-pine-pool.jpg",
-    imgAlt: "Pool framed by stone pines and loungers under a soft sky",
+    img: "/photos/service-travel-malta.jpg",
+    imgAlt: "Stone archway framing a yacht in a Malta harbor",
     blocks: [
       {
         title: "Villas, Charters, Cruises & Flights",
@@ -117,8 +117,8 @@ const offerings: Offering[] = [
   },
   {
     slug: "itinerary-planning",
-    img: "/photos/coast-aerial-cliffs-bay.jpg",
-    imgAlt: "Cliffs above a wide Atlantic bay, with a seaside town beyond",
+    img: "/photos/comporta-beamed-suite.jpg",
+    imgAlt: "Suite with a vaulted beamed ceiling opening onto a sunlit terrace",
     blocks: [
       {
         title: "Itinerary Planning",
