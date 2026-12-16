@@ -4,6 +4,7 @@ const heroPlaceholder = "/photos/roundhill-infinity-pool.jpg";
 const founderPortrait = "/photos/founder-amber.jpg";
 
 const cardStays = "/photos/alluz-golden-french-doors.jpg";
+const cardResearch = "/photos/comporta-pine-pool.jpg";
 const cardExperiences = "/photos/coast-aerial-cliffs-bay.jpg";
 const cardGroup = "/photos/roundhill-pavilion.jpg";
 
@@ -125,20 +126,27 @@ const testimonials = [
 const services = [
   {
     n: "I",
-    label: "Coastal Stays",
-    body: "Beachfront hotels, island resorts, cruises, and seaside villas, with preferred partner benefits and a personal introduction before you arrive. Hotel and cruise bookings are always complimentary.",
-    to: "coastal-stays",
+    label: "Hotel Only Booking",
+    body: "You've chosen where to stay. We book it with preferred partner benefits and a personal introduction before you arrive. Always complimentary.",
+    to: "hotel-only-booking",
     img: cardStays,
   },
   {
     n: "II",
-    label: "Itineraries & Experiences",
-    body: "Trips shaped around the water, from the Portuguese coast to island hopping, with signature moments like surf, sailing, and private boat days.",
-    to: "itineraries-experiences",
-    img: cardExperiences,
+    label: "Hotel & Villa Research",
+    body: "Not sure where to stay? We recommend a short, personal selection of hotels, resorts, and villas on the coast you have in mind.",
+    to: "hotel-villa-research",
+    img: cardResearch,
   },
   {
     n: "III",
+    label: "Itinerary Planning",
+    body: "Trips shaped around the water, from the Portuguese coast to island hopping, with signature moments like surf, sailing, and private boat days.",
+    to: "itinerary-planning",
+    img: cardExperiences,
+  },
+  {
+    n: "IV",
     label: "Group Travel & Retreats",
     body: "Off-sites, incentive trips, retreats, and celebrations by the sea, from sourcing and negotiation to the shared moments that bring a group together.",
     to: "group-travel",
@@ -189,7 +197,7 @@ function Home() {
       {/* Services */}
       <div className="bg-sand">
         <section className="mx-auto max-w-[1400px] px-6 pt-16 pb-24 md:px-12 md:pt-20 md:pb-32">
-          <div className="grid gap-x-10 gap-y-14 md:grid-cols-3">
+          <div className="grid gap-x-10 gap-y-14 sm:grid-cols-2">
             {services.map((s) => (
               <Link key={s.label} to="/services" hash={s.to} className="group block">
                 <div className="overflow-hidden">

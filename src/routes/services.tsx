@@ -8,12 +8,12 @@ export const Route = createFileRoute("/services")({
       {
         name: "description",
         content:
-          "Coastal stays, itineraries and signature experiences, and group travel and retreats from ARP Experiences. Hotel and cruise bookings are always complimentary.",
+          "Hotel only booking, hotel and villa research, itinerary planning, and group travel from ARP Experiences. Hotel and cruise bookings are always complimentary.",
       },
       { property: "og:title", content: "Services — ARP Experiences" },
       {
         property: "og:description",
-        content: "Coastal stays, itineraries and experiences, and group travel.",
+        content: "Hotel booking, hotel and villa research, itinerary planning, and group travel.",
       },
       { property: "og:type", content: "website" },
       {
@@ -61,21 +61,20 @@ type Offering = {
 
 const offerings: Offering[] = [
   {
-    slug: "coastal-stays",
+    slug: "hotel-only-booking",
     img: "/photos/alluz-golden-french-doors.jpg",
     imgAlt: "Tall French doors opening onto a balcony above the beach in golden light",
     blocks: [
       {
-        title: "Coastal Stays",
+        title: "Hotel Only Booking",
         num: "I",
-        inquireType: "Hotel Booking",
-        inquireLabel: "Inquire about a stay",
-        lede: "Beachfront hotels, island resorts, and seaside villas, booked with a more personal layer. Whether you already know where you want to stay or would like us to find it, we take care of the rest.",
-        bestFor:
-          "A single stay by the sea, a cruise or small-ship sailing, or a villa for the week.",
+        inquireType: "Hotel Only Booking",
+        inquireLabel: "Inquire about a booking",
+        lede: "You already know where you'd like to stay. Bring us in when you're ready to book, and we'll confirm it through our partner relationships so you arrive with the benefits and a personal welcome.",
+        bestFor: "Any hotel, resort, or cruise you've already chosen.",
         paragraphs: [
           "We connect directly with the property before you arrive, sharing who you are, what matters to you, and how you'd like the stay to feel, so the right people know you're coming. The experience isn't simply what comes with the room. It's how you're welcomed into it.",
-          "The same care extends to cruises and small-ship sailings, among them Sea Cloud, Aman at Sea, Four Seasons Yachts, Orient Express, Ponant, and The Ritz-Carlton Yacht Collection, and to private villas and crewed yachts. Existing clients can also reserve select hotels on their own time through our client portal, with every stay still personally looked after by us.",
+          "The same care extends to cruises and small-ship sailings, among them Sea Cloud, Aman at Sea, Four Seasons Yachts, Orient Express, Ponant, and The Ritz-Carlton Yacht Collection. Existing clients can also reserve select hotels on their own time through our client portal, with every stay still personally looked after by us.",
           "Through our preferred partner relationships, stays come with benefits that may not be available through direct bookings, credit card portals, or other booking platforms:",
         ],
         items: [
@@ -87,21 +86,39 @@ const offerings: Offering[] = [
           "Additional benefits based on the property and partner program",
         ],
         investment: "Hotel and cruise bookings are always complimentary",
-        pricingNote:
-          "Share your dates and the coastline you have in mind, and we'll send a curated selection of stays at no cost. For villas and yacht charters, planning fees, if any, are discussed during your consultation.",
         externalLink: "https://trips.foratravel.com/arp-experiences/book",
         externalLinkLabel: "Client Portal",
       },
     ],
   },
   {
-    slug: "itineraries-experiences",
+    slug: "hotel-villa-research",
+    img: "/photos/comporta-pine-pool.jpg",
+    imgAlt: "Pool framed by stone pines and loungers under a soft sky",
+    blocks: [
+      {
+        title: "Hotel & Villa Research",
+        num: "II",
+        inquireType: "Hotel & Villa Research",
+        inquireLabel: "Inquire about research",
+        lede: "Dreaming of a week by the sea but not sure where? Tell us how you'd like the time to feel, and we'll find the right place to stay.",
+        bestFor:
+          "Single-destination beach, island, and wellness trips, and villas or crewed yachts for the week.",
+        paragraphs: [
+          "We draw on the coastlines we know and the relationships we've built to recommend a short, personal selection of hotels, resorts, or private villas, each chosen for you rather than pulled from a list. Once you've decided, we book it with our preferred partner benefits and arrange transfers or flights if you need them.",
+        ],
+        investment: "Planning fees, if any, are discussed during your consultation",
+      },
+    ],
+  },
+  {
+    slug: "itinerary-planning",
     img: "/photos/coast-aerial-cliffs-bay.jpg",
     imgAlt: "Cliffs above a wide Atlantic bay, with a seaside town beyond",
     blocks: [
       {
-        title: "Itineraries & Experiences",
-        num: "II",
+        title: "Itinerary Planning",
+        num: "III",
         inquireType: "Itinerary Planning",
         inquireLabel: "Inquire about a trip",
         lede: "A trip shaped around the water: the right stretch of coast, the right places to stay, and the moments that make the journey worth it.",
@@ -135,7 +152,7 @@ const offerings: Offering[] = [
     blocks: [
       {
         title: "Group Travel & Retreats",
-        num: "III",
+        num: "IV",
         inquireType: "Group Travel",
         inquireLabel: "Inquire about a group",
         lede: "Some of the most meaningful travel happens together. We find the coastal setting that suits your group, then take care of the logistics around it.",
@@ -345,7 +362,7 @@ function Services() {
         centered
         eyebrow="Services"
         title="Work with Us."
-        intro="Three ways to travel the coast with us, from a single seaside stay to a trip shaped around the water. Each is planned around your preferences and how you want the time away to feel."
+        intro="Four ways to travel the coast with us, from a single seaside stay to a trip shaped around the water. Each is planned around your preferences and how you want the time away to feel."
         introClassName="max-w-4xl"
       />
 
@@ -365,8 +382,10 @@ function Services() {
         <div className="border-t border-border pt-14 text-center">
           <p className="eyebrow">Also arranged</p>
           <p className="mx-auto mt-6 max-w-2xl text-sm font-light leading-relaxed text-muted-foreground">
-            Flights from premium economy to first class, private aviation, and access to hard-to-get
-            events, arranged alongside any of the above.
+            Signature experiences such as surf, sailing, and private boat days. Private villas and
+            crewed yacht charters. Flights from premium economy to first class, and private
+            aviation. Each can be arranged on its own or alongside any of the above, with planning
+            fees, if any, discussed during your consultation.
           </p>
         </div>
       </Section>

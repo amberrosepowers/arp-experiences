@@ -18,7 +18,7 @@ const faqImage = "/photos/roundhill-room-veranda.jpg";
 // Older links used these names; map them to the options the forms offer today.
 const renamedTypes: Record<string, string> = {
   "Group Booking": "Group Travel",
-  "Hotel Only Booking": "Hotel Booking",
+  "Hotel Booking": "Hotel Only Booking",
   "Bespoke Itinerary Planning": "Itinerary Planning",
   "A La Carte Service": "Something Else",
 };
@@ -79,7 +79,7 @@ const process = [
   {
     n: "03",
     title: "Formalize",
-    body: "Hotel and cruise bookings are always complimentary, including a curated selection of options when you share your dates and destination. For itineraries, villas, charters, and group travel, any planning fees are discussed during your consultation, and everything is agreed before work begins.",
+    body: "Hotel and cruise bookings are always complimentary. For hotel and villa research, itineraries, charters, and group travel, any planning fees are discussed during your consultation, and everything is agreed before work begins.",
   },
   {
     n: "04",
@@ -133,7 +133,7 @@ const faqs = [
   },
   {
     q: "Why don't you publish set fees?",
-    a: "Because no two trips ask for the same thing. Hotel and cruise bookings are always complimentary. For itineraries, villas, charters, and group travel, we would rather understand what you have in mind first, so planning fees, if any, are discussed during your consultation. Anything agreed is outlined in one clear quote for your approval before work begins.",
+    a: "Because no two trips ask for the same thing. Hotel and cruise bookings are always complimentary. For hotel and villa research, itineraries, charters, and group travel, we would rather understand what you have in mind first, so planning fees, if any, are discussed during your consultation. Anything agreed is outlined in one clear quote for your approval before work begins.",
   },
   {
     q: "I already booked my hotel directly. Can we still work together?",
@@ -178,7 +178,7 @@ const finePrint = [
   {
     name: "agreeFees",
     description:
-      "Hotel and cruise bookings are always complimentary, whether we book for you or you reserve through our client portal. For itineraries, villas, charters, and group travel, planning fees, if any, are discussed during your consultation. Whatever you choose, you'll receive one clear quote to approve before any work begins.",
+      "Hotel and cruise bookings are always complimentary, whether we book for you or you reserve through our client portal. For hotel and villa research, itineraries, charters, and group travel, planning fees, if any, are discussed during your consultation. Whatever you choose, you'll receive one clear quote to approve before any work begins.",
     agreement: "Yes, I agree to pay any planning fees if applicable to my chosen services.",
   },
   {
@@ -443,7 +443,8 @@ function Inquire() {
                         defaultValue={prefillType}
                         className={fieldClass}
                       >
-                        <option>Hotel Booking</option>
+                        <option>Hotel Only Booking</option>
+                        <option>Hotel &amp; Villa Research</option>
                         <option>Itinerary Planning</option>
                         <option>Group Travel</option>
                         <option>Experiences</option>
@@ -628,7 +629,8 @@ function Inquire() {
                         What travel services are you looking for?
                       </label>
                       <select id="servicesWanted" name="servicesWanted" className={fieldClass}>
-                        <option>Hotel Booking</option>
+                        <option>Hotel Only Booking</option>
+                        <option>Hotel &amp; Villa Research</option>
                         <option>Itinerary Planning</option>
                         <option>Group Travel</option>
                         <option>Experiences</option>
