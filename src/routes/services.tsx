@@ -89,7 +89,7 @@ const offerings: Offering[] = [
         pricingNote:
           "Share your travel dates and destination, and we'll send a curated selection of hotel options.",
         externalLink: "https://trips.foratravel.com/arp-experiences/book",
-        externalLinkLabel: "Client Portal",
+        externalLinkLabel: "Client Booking Portal",
       },
     ],
   },
