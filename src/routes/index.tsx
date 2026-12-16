@@ -5,9 +5,9 @@ const founderPortrait = "/photos/founder-amber.jpg";
 
 const cardStays = "/photos/offering-hotel-seafront-room.jpg";
 const cardVillas = "/photos/service-travel-malta.jpg";
-const cardExperiences = "/photos/lisbon-rooftops-golden-hour.jpg";
+const cardExperiences = "/photos/beach-restaurant-sunset.jpg";
 const cardSignature = "/photos/nazare-single-wave.jpg";
-const cardGroup = "/photos/beach-restaurant-sunset.jpg";
+const cardGroup = "/photos/roundhill-room-veranda.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({

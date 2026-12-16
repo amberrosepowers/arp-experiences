@@ -95,8 +95,8 @@ const offerings: Offering[] = [
   },
   {
     slug: "itinerary-planning",
-    img: "/photos/lisbon-rooftops-golden-hour.jpg",
-    imgAlt: "Lisbon rooftops at golden hour, looking across the Tagus to the bridge",
+    img: "/photos/beach-restaurant-sunset.jpg",
+    imgAlt: "Beach restaurant with long tables and a sunset over the ocean",
     blocks: [
       {
         title: "Bespoke Itinerary Planning",
@@ -137,8 +137,8 @@ const offerings: Offering[] = [
   },
   {
     slug: "group-travel",
-    img: "/photos/beach-restaurant-sunset.jpg",
-    imgAlt: "Beach restaurant with long tables and a sunset over the ocean",
+    img: "/photos/roundhill-room-veranda.jpg",
+    imgAlt: "White hotel room opening onto a veranda and palms",
     blocks: [
       {
         title: "Group Travel & Retreats",

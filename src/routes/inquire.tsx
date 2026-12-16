@@ -232,7 +232,10 @@ function Inquire() {
     try {
       await send({
         data: {
-          name: String(data.get("name") ?? ""),
+          name: [data.get("firstName"), data.get("lastName")]
+            .map((part) => String(part ?? "").trim())
+            .filter(Boolean)
+            .join(" "),
           email: String(data.get("email") ?? ""),
           phone: String(data.get("phone") ?? ""),
           experience_type: String(data.get("type") ?? ""),
@@ -285,11 +288,34 @@ function Inquire() {
                 </div>
                 <div className="grid gap-10 sm:grid-cols-2">
                   <div>
-                    <label className={labelClass} htmlFor="name">
-                      Full Name *
+                    <label className={labelClass} htmlFor="firstName">
+                      First name *
                     </label>
-                    <input id="name" name="name" required maxLength={100} className={fieldClass} />
+                    <input
+                      id="firstName"
+                      name="firstName"
+                      required
+                      maxLength={50}
+                      autoComplete="given-name"
+                      className={fieldClass}
+                    />
                   </div>
+                  <div>
+                    <label className={labelClass} htmlFor="lastName">
+                      Last name *
+                    </label>
+                    <input
+                      id="lastName"
+                      name="lastName"
+                      required
+                      maxLength={50}
+                      autoComplete="family-name"
+                      className={fieldClass}
+                    />
+                  </div>
+                </div>
+
+                <div className="grid gap-10 sm:grid-cols-2">
                   <div>
                     <label className={labelClass} htmlFor="email">
                       Email *
@@ -303,9 +329,6 @@ function Inquire() {
                       className={fieldClass}
                     />
                   </div>
-                </div>
-
-                <div className="grid gap-10 sm:grid-cols-2">
                   <div>
                     <label className={labelClass} htmlFor="phone">
                       Phone *
@@ -319,6 +342,9 @@ function Inquire() {
                       className={fieldClass}
                     />
                   </div>
+                </div>
+
+                <div>
                   <div>
                     <label className={labelClass} htmlFor="type">
                       Type of experience *
