@@ -37,7 +37,7 @@ export const Route = createFileRoute("/inquire")({
       {
         name: "description",
         content:
-          "Begin an inquiry with ARP Experiences. Send a quick note, or complete the detailed trip intake.",
+          "Begin an inquiry with ARP Experiences, and we will personally follow up to set up your complimentary consultation call.",
       },
       { property: "og:title", content: "Inquiry — ARP Experiences" },
       {
@@ -104,25 +104,6 @@ const process = [
   },
 ];
 
-const accommodationTypes = [
-  "Luxury & exclusive",
-  "Boutique & charming",
-  "Centrally located & functional",
-  "Large resort",
-  "Villa",
-  "Other",
-];
-
-const roomTypes = [
-  "1 bed (Queen or King)",
-  "2 beds (Double or Queen)",
-  "Suite",
-  "Adjoining Rooms",
-  "Other",
-];
-
-const flightClasses = ["Premium Economy", "Business Class", "First Class", "No flights needed"];
-
 const faqs = [
   {
     q: "Why are hotel and cruise bookings complimentary?",
@@ -162,19 +143,6 @@ const faqs = [
   },
 ];
 
-function CheckboxRow({ name, options }: { name: string; options: string[] }) {
-  return (
-    <div className="mt-4 flex flex-wrap gap-x-6 gap-y-3">
-      {options.map((opt) => (
-        <label key={opt} className="flex items-center gap-2 text-sm font-light">
-          <Checkbox name={name} value={opt} />
-          {opt}
-        </label>
-      ))}
-    </div>
-  );
-}
-
 const finePrint = [
   {
     name: "agreeFees",
@@ -198,7 +166,7 @@ const finePrint = [
   {
     name: "agreeComm",
     description:
-      "While planning, we'll stay in touch by email and scheduled calls rather than text, so nothing important is overlooked, and we ask that you respect our business hours. Before you depart, we'll share local contacts for after-hours help, and calls and texts are always open for emergencies while you travel.",
+      "While planning, we'll stay in touch by email and scheduled calls rather than text, so nothing important is overlooked. Before you depart, we'll share local contacts for after-hours help, and calls and texts are always open for emergencies while you travel.",
     agreement: "Yes, I understand and agree.",
   },
   {
@@ -247,7 +215,6 @@ function FinePrintSection() {
 function Inquire() {
   const { type: prefillType } = Route.useSearch();
   const send = useServerFn(submitInquiry);
-  const [mode, setMode] = useState<"quick" | "detailed">("quick");
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const [error, setError] = useState("");
 
@@ -291,504 +258,141 @@ function Inquire() {
     }
   }
 
-  async function onSubmitDetailed(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    const form = event.currentTarget;
-    const data = new FormData(form);
-    setStatus("sending");
-    setError("");
-
-    const getAll = (name: string) => data.getAll(name).map(String);
-    const get = (name: string) => String(data.get(name) ?? "");
-
-    const firstName = get("firstName");
-    const lastName = get("lastName");
-
-    const agreedTerms = data.get("agreeTerms") === "on";
-
-    const intake_details = {
-      travelDatesFlexible: get("datesFlexible"),
-      departureCity: get("departureCity"),
-      celebration: get("celebration"),
-      travelerNames: get("travelerNames"),
-      servicesWanted: get("servicesWanted"),
-      nightlyBudget: get("nightlyBudget"),
-      totalBudget: get("totalBudget"),
-      accommodationType: getAll("accommodationType"),
-      roomType: getAll("roomType"),
-      amenities: get("amenities"),
-      flightClasses: getAll("flightClasses"),
-      preferredAirline: get("preferredAirline"),
-      smallPlaneOk: get("smallPlaneOk"),
-      bestExperience: get("bestExperience"),
-      personalStyle: get("personalStyle"),
-      allergies: get("allergies"),
-      mobility: get("mobility"),
-      drinkPreferences: get("drinkPreferences"),
-      agreedPlanningFees: agreedTerms,
-      agreedPackagedPricing: agreedTerms,
-      agreedCommunication: agreedTerms,
-      agreedPassportValidity: agreedTerms,
-      emailOptIn: data.get("optInEmail") === "on",
-    };
-
-    setStatus("sending");
-    try {
-      await send({
-        data: {
-          name: `${firstName} ${lastName}`.trim(),
-          email: get("email"),
-          phone: get("phone"),
-          experience_type: get("servicesWanted"),
-          dates: get("dates"),
-          destination: get("destination"),
-          travelers: get("travelerNames"),
-          details: get("bestExperience"),
-          referral_source: get("referral"),
-          form_type: "detailed",
-          intake_details,
-        },
-      });
-      form.reset();
-      setStatus("sent");
-    } catch (err) {
-      setStatus("error");
-      setError(
-        err instanceof Error && err.message
-          ? err.message
-          : "Something went wrong. Please try again or email hello@arpexperiences.com.",
-      );
-    }
-  }
-
   return (
     <>
       <PageHeader
         centered
         eyebrow="Inquiry"
         title="Let's start planning."
-        intro="Please fill out the Inquiry or Detailed Trip Inquiry form, and we will personally follow up to set up your complimentary consultation call."
+        intro="Please fill out the inquiry form, and we will personally follow up to set up your complimentary consultation call."
       />
 
       <Section className="!pt-0">
         <div className="grid gap-14 md:grid-cols-[1.2fr_1fr] md:items-start">
           <div>
-            <div className="mb-14 flex w-fit border border-deep">
-              <button
-                type="button"
-                onClick={() => setMode("quick")}
-                className={`eyebrow px-6 py-3 transition-colors ${
-                  mode === "quick" ? "bg-deep text-parchment" : "text-deep"
-                }`}
-              >
-                Inquiry
-              </button>
-              <button
-                type="button"
-                onClick={() => setMode("detailed")}
-                className={`eyebrow px-6 py-3 transition-colors ${
-                  mode === "detailed" ? "bg-deep text-parchment" : "text-deep"
-                }`}
-              >
-                Detailed Trip Inquiry
-              </button>
-            </div>
-
             <div>
-              {mode === "quick" ? (
-                <form onSubmit={onSubmitQuick} className="space-y-10">
-                  <p className="font-display text-2xl text-highlight">Client Intake</p>
-                  <p className="text-xs font-light text-muted-foreground">* Required</p>
-                  <div className="grid gap-10 sm:grid-cols-2">
-                    <div>
-                      <label className={labelClass} htmlFor="name">
-                        Full Name *
-                      </label>
-                      <input
-                        id="name"
-                        name="name"
-                        required
-                        maxLength={100}
-                        className={fieldClass}
-                      />
-                    </div>
-                    <div>
-                      <label className={labelClass} htmlFor="email">
-                        Email *
-                      </label>
-                      <input
-                        id="email"
-                        name="email"
-                        type="email"
-                        required
-                        maxLength={255}
-                        className={fieldClass}
-                      />
-                    </div>
-                  </div>
-
-                  <div className="grid gap-10 sm:grid-cols-2">
-                    <div>
-                      <label className={labelClass} htmlFor="phone">
-                        Phone
-                      </label>
-                      <input id="phone" name="phone" maxLength={50} className={fieldClass} />
-                    </div>
-                    <div>
-                      <label className={labelClass} htmlFor="type">
-                        Type of experience
-                      </label>
-                      <select
-                        id="type"
-                        name="type"
-                        defaultValue={prefillType}
-                        className={fieldClass}
-                      >
-                        <option>Hotel Bookings</option>
-                        <option>Itinerary Planning</option>
-                        <option>Group Travel</option>
-                        <option>Experiences</option>
-                        <option>Cruise</option>
-                        <option>Villa</option>
-                        <option>Yacht Charter</option>
-                        <option>Flights</option>
-                        <option>Private Aviation</option>
-                        <option>Something Else</option>
-                      </select>
-                    </div>
-                  </div>
-
-                  <div className="grid gap-10 sm:grid-cols-2">
-                    <div>
-                      <label className={labelClass} htmlFor="destination">
-                        Destination *
-                      </label>
-                      <input
-                        id="destination"
-                        name="destination"
-                        required
-                        maxLength={200}
-                        className={fieldClass}
-                      />
-                    </div>
-                    <div>
-                      <label className={labelClass} htmlFor="dates">
-                        Dates or timing *
-                      </label>
-                      <input
-                        id="dates"
-                        name="dates"
-                        required
-                        maxLength={200}
-                        className={fieldClass}
-                      />
-                    </div>
-                  </div>
-
+              <form onSubmit={onSubmitQuick} className="space-y-10">
+                <p className="font-display text-2xl text-highlight">Client Intake</p>
+                <p className="text-xs font-light text-muted-foreground">* Required</p>
+                <div className="grid gap-10 sm:grid-cols-2">
                   <div>
-                    <label className={labelClass} htmlFor="travelers">
-                      Number of travelers
+                    <label className={labelClass} htmlFor="name">
+                      Full Name *
                     </label>
-                    <input id="travelers" name="travelers" maxLength={50} className={fieldClass} />
+                    <input id="name" name="name" required maxLength={100} className={fieldClass} />
                   </div>
-
                   <div>
-                    <label className={labelClass} htmlFor="details">
-                      Tell us about the trip you have in mind
+                    <label className={labelClass} htmlFor="email">
+                      Email *
                     </label>
-                    <textarea
-                      id="details"
-                      name="details"
-                      rows={5}
-                      maxLength={2000}
+                    <input
+                      id="email"
+                      name="email"
+                      type="email"
+                      required
+                      maxLength={255}
                       className={fieldClass}
                     />
                   </div>
+                </div>
 
+                <div className="grid gap-10 sm:grid-cols-2">
                   <div>
-                    <label className={labelClass} htmlFor="referral">
-                      Who can we thank for referring you?
+                    <label className={labelClass} htmlFor="phone">
+                      Phone
                     </label>
-                    <input id="referral" name="referral" maxLength={200} className={fieldClass} />
+                    <input id="phone" name="phone" maxLength={50} className={fieldClass} />
                   </div>
-
-                  <FinePrintSection />
-
-                  <button type="submit" className="btn-arp" disabled={status === "sending"}>
-                    {status === "sending" ? "Sending…" : "Send inquiry"}
-                  </button>
-
-                  {status === "sent" && (
-                    <p aria-live="polite" className="text-sm font-light text-muted-foreground">
-                      Thank you — your inquiry has been received. We'll follow up with you shortly.
-                    </p>
-                  )}
-                  {status === "error" && (
-                    <p aria-live="polite" className="text-sm font-light text-highlight">
-                      {error}
-                    </p>
-                  )}
-                </form>
-              ) : (
-                <form onSubmit={onSubmitDetailed} className="space-y-14">
-                  <div className="space-y-8">
-                    <p className="font-display text-2xl text-highlight">Client Intake</p>
-                    <p className="text-xs font-light text-muted-foreground">* Required</p>
-                    <div className="grid gap-10 sm:grid-cols-2">
-                      <div>
-                        <label className={labelClass} htmlFor="firstName">
-                          First Name *
-                        </label>
-                        <input id="firstName" name="firstName" required className={fieldClass} />
-                      </div>
-                      <div>
-                        <label className={labelClass} htmlFor="lastName">
-                          Last Name *
-                        </label>
-                        <input id="lastName" name="lastName" required className={fieldClass} />
-                      </div>
-                    </div>
-                    <div className="grid gap-10 sm:grid-cols-2">
-                      <div>
-                        <label className={labelClass} htmlFor="d-email">
-                          Email *
-                        </label>
-                        <input
-                          id="d-email"
-                          name="email"
-                          type="email"
-                          required
-                          className={fieldClass}
-                        />
-                      </div>
-                      <div>
-                        <label className={labelClass} htmlFor="d-phone">
-                          Phone Number *
-                        </label>
-                        <input id="d-phone" name="phone" required className={fieldClass} />
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="space-y-8">
-                    <p className="font-display text-2xl text-highlight">Trip Details</p>
-                    <div>
-                      <label className={labelClass} htmlFor="d-destination">
-                        Where would you like to go? *
-                      </label>
-                      <input
-                        id="d-destination"
-                        name="destination"
-                        required
-                        className={fieldClass}
-                      />
-                    </div>
-                    <div className="grid gap-10 sm:grid-cols-2">
-                      <div>
-                        <label className={labelClass} htmlFor="d-dates">
-                          What are your travel dates? *
-                        </label>
-                        <input id="d-dates" name="dates" required className={fieldClass} />
-                      </div>
-                      <div>
-                        <label className={labelClass} htmlFor="datesFlexible">
-                          Are your travel dates flexible?
-                        </label>
-                        <input id="datesFlexible" name="datesFlexible" className={fieldClass} />
-                      </div>
-                    </div>
-                    <div className="grid gap-10 sm:grid-cols-2">
-                      <div>
-                        <label className={labelClass} htmlFor="departureCity">
-                          What is your departure city?
-                        </label>
-                        <input id="departureCity" name="departureCity" className={fieldClass} />
-                      </div>
-                      <div>
-                        <label className={labelClass} htmlFor="celebration">
-                          Celebrating anything special?
-                        </label>
-                        <input id="celebration" name="celebration" className={fieldClass} />
-                      </div>
-                    </div>
-                    <div>
-                      <label className={labelClass} htmlFor="travelerNames">
-                        Who will be traveling with you? Please list all full legal names (including
-                        yourself) and birthdates, as listed on passport. *
-                      </label>
-                      <textarea
-                        id="travelerNames"
-                        name="travelerNames"
-                        rows={3}
-                        required
-                        className={fieldClass}
-                      />
-                    </div>
-
-                    <div>
-                      <label className={labelClass} htmlFor="servicesWanted">
-                        What travel services are you looking for?
-                      </label>
-                      <select id="servicesWanted" name="servicesWanted" className={fieldClass}>
-                        <option>Hotel Bookings</option>
-                        <option>Itinerary Planning</option>
-                        <option>Group Travel</option>
-                        <option>Experiences</option>
-                        <option>Cruise</option>
-                        <option>Villa</option>
-                        <option>Yacht Charter</option>
-                        <option>Flights</option>
-                        <option>Private Aviation</option>
-                        <option>Something Else</option>
-                      </select>
-                    </div>
-                    <div className="grid gap-10 sm:grid-cols-2">
-                      <div>
-                        <label className={labelClass} htmlFor="nightlyBudget">
-                          Nightly budget for hotel-only bookings
-                        </label>
-                        <input id="nightlyBudget" name="nightlyBudget" className={fieldClass} />
-                      </div>
-                      <div>
-                        <label className={labelClass} htmlFor="totalBudget">
-                          Total trip budget (not including airfare)
-                        </label>
-                        <input id="totalBudget" name="totalBudget" className={fieldClass} />
-                      </div>
-                    </div>
-
-                    <div>
-                      <p className={labelClass}>What best describes your desired accommodations?</p>
-                      <CheckboxRow name="accommodationType" options={accommodationTypes} />
-                    </div>
-
-                    <div>
-                      <p className={labelClass}>What kind of room would you like?</p>
-                      <CheckboxRow name="roomType" options={roomTypes} />
-                    </div>
-
-                    <div>
-                      <label className={labelClass} htmlFor="amenities">
-                        What are your amenity "must haves"? (pool, on-site restaurant, bar, spa,
-                        gym, wellness facilities, etc.)
-                      </label>
-                      <textarea id="amenities" name="amenities" rows={2} className={fieldClass} />
-                    </div>
-                  </div>
-
-                  <div className="space-y-8">
-                    <p className="font-display text-2xl text-highlight">
-                      Flight &amp; Airline Preferences
-                    </p>
-                    <div>
-                      <p className={labelClass}>
-                        Do you need flights? (Premium economy, business, and first class only; a
-                        ticketing fee applies)
-                      </p>
-                      <CheckboxRow name="flightClasses" options={flightClasses} />
-                    </div>
-                    <div className="grid gap-10 sm:grid-cols-2">
-                      <div>
-                        <label className={labelClass} htmlFor="preferredAirline">
-                          Preferred airline (or airlines)
-                        </label>
-                        <input
-                          id="preferredAirline"
-                          name="preferredAirline"
-                          className={fieldClass}
-                        />
-                      </div>
-                      <div>
-                        <label className={labelClass} htmlFor="smallPlaneOk">
-                          Will you fly in a helicopter or smaller plane?
-                        </label>
-                        <input id="smallPlaneOk" name="smallPlaneOk" className={fieldClass} />
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="space-y-8">
-                    <p className="font-display text-2xl text-highlight">Trip Preferences</p>
-                    <div>
-                      <label className={labelClass} htmlFor="bestExperience">
-                        What would make this trip the best experience for you?
-                      </label>
-                      <textarea
-                        id="bestExperience"
-                        name="bestExperience"
-                        rows={3}
-                        className={fieldClass}
-                      />
-                    </div>
-                    <div>
-                      <label className={labelClass} htmlFor="personalStyle">
-                        Help me understand your personal style. What are some of your favorite
-                        hotels or experiences?
-                      </label>
-                      <textarea
-                        id="personalStyle"
-                        name="personalStyle"
-                        rows={3}
-                        className={fieldClass}
-                      />
-                    </div>
-                  </div>
-
-                  <div className="space-y-8">
-                    <p className="font-display text-2xl text-highlight">
-                      Health &amp; Dietary Information
-                    </p>
-                    <div>
-                      <label className={labelClass} htmlFor="allergies">
-                        Do you or any travelers have allergies that I should be aware of?
-                      </label>
-                      <textarea id="allergies" name="allergies" rows={2} className={fieldClass} />
-                    </div>
-                    <div>
-                      <label className={labelClass} htmlFor="mobility">
-                        Does anyone in the group have any mobility issues?
-                      </label>
-                      <textarea id="mobility" name="mobility" rows={2} className={fieldClass} />
-                    </div>
-                    <div>
-                      <label className={labelClass} htmlFor="drinkPreferences">
-                        What are your drink preferences? (coffee, tea, still or sparkling water,
-                        wine, specialty cocktails, etc.)
-                      </label>
-                      <textarea
-                        id="drinkPreferences"
-                        name="drinkPreferences"
-                        rows={2}
-                        className={fieldClass}
-                      />
-                    </div>
-                  </div>
-
                   <div>
-                    <label className={labelClass} htmlFor="d-referral">
-                      Who can I thank for referring you to us?
+                    <label className={labelClass} htmlFor="type">
+                      Type of experience
                     </label>
-                    <input id="d-referral" name="referral" className={fieldClass} />
+                    <select id="type" name="type" defaultValue={prefillType} className={fieldClass}>
+                      <option>Hotel Bookings</option>
+                      <option>Itinerary Planning</option>
+                      <option>Group Travel</option>
+                      <option>Experiences</option>
+                      <option>Cruise</option>
+                      <option>Villa</option>
+                      <option>Yacht Charter</option>
+                      <option>Flights</option>
+                      <option>Private Aviation</option>
+                      <option>Something Else</option>
+                    </select>
                   </div>
+                </div>
 
-                  <FinePrintSection />
+                <div className="grid gap-10 sm:grid-cols-2">
+                  <div>
+                    <label className={labelClass} htmlFor="destination">
+                      Destination *
+                    </label>
+                    <input
+                      id="destination"
+                      name="destination"
+                      required
+                      maxLength={200}
+                      className={fieldClass}
+                    />
+                  </div>
+                  <div>
+                    <label className={labelClass} htmlFor="dates">
+                      Dates or timing *
+                    </label>
+                    <input
+                      id="dates"
+                      name="dates"
+                      required
+                      maxLength={200}
+                      className={fieldClass}
+                    />
+                  </div>
+                </div>
 
-                  <button type="submit" className="btn-arp" disabled={status === "sending"}>
-                    {status === "sending" ? "Sending…" : "Submit Trip Intake"}
-                  </button>
+                <div>
+                  <label className={labelClass} htmlFor="travelers">
+                    Number of travelers
+                  </label>
+                  <input id="travelers" name="travelers" maxLength={50} className={fieldClass} />
+                </div>
 
-                  {status === "sent" && (
-                    <p aria-live="polite" className="text-sm font-light text-muted-foreground">
-                      Thank you — your inquiry has been received. We'll follow up with you shortly.
-                    </p>
-                  )}
-                  {status === "error" && (
-                    <p aria-live="polite" className="text-sm font-light text-highlight">
-                      {error}
-                    </p>
-                  )}
-                </form>
-              )}
+                <div>
+                  <label className={labelClass} htmlFor="details">
+                    Tell us about the trip you have in mind
+                  </label>
+                  <textarea
+                    id="details"
+                    name="details"
+                    rows={5}
+                    maxLength={2000}
+                    className={fieldClass}
+                  />
+                </div>
+
+                <div>
+                  <label className={labelClass} htmlFor="referral">
+                    Who can we thank for referring you?
+                  </label>
+                  <input id="referral" name="referral" maxLength={200} className={fieldClass} />
+                </div>
+
+                <FinePrintSection />
+
+                <button type="submit" className="btn-arp" disabled={status === "sending"}>
+                  {status === "sending" ? "Sending…" : "Send inquiry"}
+                </button>
+
+                {status === "sent" && (
+                  <p aria-live="polite" className="text-sm font-light text-muted-foreground">
+                    Thank you — your inquiry has been received. We'll follow up with you shortly.
+                  </p>
+                )}
+                {status === "error" && (
+                  <p aria-live="polite" className="text-sm font-light text-highlight">
+                    {error}
+                  </p>
+                )}
+              </form>
             </div>
           </div>
 
