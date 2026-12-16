@@ -6,7 +6,7 @@
 
 /*
  * ARP EXPERIENCES design system
- * Coastal, editorial: parchment cream, sand, walnut, Atlantic blue, brass.
+ * Coastal, editorial: warm cream, Atlantic blue, brass.
  *
  * To change the palette, edit the brand colors in :root below.
  * --deep colors the bands, footer and filled buttons; --highlight colors
@@ -53,7 +53,7 @@
 :root {
   --radius: 0.125rem;
 
-  --parchment: oklch(0.955 0.017 88);
+  --parchment: #faf6ec;
   --sand: #e8dcc6;
   --walnut: oklch(0.32 0.038 55);
   --oxblood: oklch(0.34 0.088 27);
@@ -65,17 +65,17 @@
   --highlight: var(--atlantic);
 
   --background: var(--parchment);
-  --foreground: var(--walnut);
-  --card: oklch(0.975 0.012 88);
-  --card-foreground: var(--walnut);
-  --popover: oklch(0.975 0.012 88);
-  --popover-foreground: var(--walnut);
+  --foreground: var(--atlantic);
+  --card: #fdfaf3;
+  --card-foreground: var(--atlantic);
+  --popover: #fdfaf3;
+  --popover-foreground: var(--atlantic);
   --primary: var(--deep);
   --primary-foreground: oklch(0.965 0.015 88);
   --secondary: var(--sand);
-  --secondary-foreground: var(--walnut);
+  --secondary-foreground: var(--atlantic);
   --muted: oklch(0.93 0.02 86);
-  --muted-foreground: oklch(0.5 0.03 62);
+  --muted-foreground: #5d6f7d;
   --accent: var(--brass);
   --accent-foreground: oklch(0.98 0.01 88);
   --destructive: oklch(0.45 0.14 28);
@@ -120,12 +120,12 @@
   font-weight: 400;
   letter-spacing: 0.28em;
   text-transform: uppercase;
-  color: color-mix(in oklab, var(--walnut) 62%, transparent);
+  color: color-mix(in oklab, var(--atlantic) 62%, transparent);
 }
 
 @utility rule-thin {
   height: 1px;
-  background: color-mix(in oklab, var(--walnut) 22%, transparent);
+  background: color-mix(in oklab, var(--atlantic) 22%, transparent);
 }
 
 @utility link-underline {
