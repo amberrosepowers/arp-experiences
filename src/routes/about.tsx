@@ -125,7 +125,7 @@ function About() {
             <div className="mt-10 space-y-6">
               {approach.map((a) => (
                 <div key={a.title} className="border-t border-border pt-5">
-                  <h3 className="font-display text-xl text-oxblood">{a.title}</h3>
+                  <h3 className="font-display text-xl text-highlight">{a.title}</h3>
                   <p className="mt-2 text-sm font-light leading-relaxed text-muted-foreground">
                     {a.body}
                   </p>

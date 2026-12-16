@@ -181,7 +181,7 @@ function splitInHalf<T>(items: T[]): [T[], T[]] {
 function BlockContent({ block }: { block: Block }) {
   return (
     <div>
-      <p className="font-display text-2xl text-brass">{block.num}</p>
+      <p className="font-display text-2xl text-seaglass">{block.num}</p>
       <h2 className="mt-2 text-3xl md:text-4xl">{block.title}</h2>
       <p className="mt-4 max-w-xl text-base font-light leading-relaxed text-muted-foreground">
         {block.lede}
@@ -189,7 +189,7 @@ function BlockContent({ block }: { block: Block }) {
 
       {block.bestFor && (
         <p className="mt-5 max-w-xl text-sm font-light leading-relaxed text-foreground/90">
-          <span className="eyebrow mr-2 text-brass">Best suited for</span>
+          <span className="eyebrow mr-2 !text-seaglass">Best suited for</span>
           {block.bestFor}
         </p>
       )}
@@ -279,7 +279,7 @@ function BlockContent({ block }: { block: Block }) {
           <Link
             to="/inquire"
             search={{ type: block.inquireType }}
-            className="eyebrow border border-border px-5 py-3 text-oxblood transition-colors hover:bg-oxblood hover:text-primary-foreground"
+            className="eyebrow border border-border px-5 py-3 text-highlight transition-colors hover:bg-highlight hover:text-primary-foreground"
           >
             {block.inquireLabel ?? "Inquire about this"}
           </Link>
@@ -290,7 +290,7 @@ function BlockContent({ block }: { block: Block }) {
             href={block.externalLink}
             target="_blank"
             rel="noopener noreferrer"
-            className="eyebrow border border-border px-5 py-3 text-oxblood transition-colors hover:bg-oxblood hover:text-primary-foreground"
+            className="eyebrow border border-border px-5 py-3 text-highlight transition-colors hover:bg-highlight hover:text-primary-foreground"
           >
             {block.externalLinkLabel ?? "Learn more"}
           </a>

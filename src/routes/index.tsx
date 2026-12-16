@@ -166,7 +166,7 @@ function Home() {
       <div className="h-16 md:h-24" />
 
       {/* Statement */}
-      <section className="bg-walnut text-primary-foreground">
+      <section className="bg-deep text-primary-foreground">
         <div className="mx-auto max-w-[1400px] px-6 py-16 text-center md:px-12 md:py-20">
           <h1 className="mx-auto max-w-4xl text-5xl leading-[1.05] md:text-7xl">
             Coastlines, islands, and the places that stay with you.
@@ -186,37 +186,39 @@ function Home() {
       </section>
 
       {/* Services */}
-      <section className="mx-auto max-w-[1400px] px-6 pt-16 pb-24 md:px-12 md:pt-20 md:pb-32">
-        <div className="grid gap-x-10 gap-y-14 md:grid-cols-3">
-          {services.map((s) => (
-            <Link key={s.label} to="/services" hash={s.to} className="group block">
-              <div className="overflow-hidden">
-                <img
-                  src={s.img}
-                  alt={s.label}
-                  loading="lazy"
-                  width={900}
-                  height={1125}
-                  className="aspect-[4/5] w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04]"
-                />
-              </div>
-              <p className="mt-6 font-display text-2xl text-brass">{s.n}</p>
-              <h3 className="link-underline mt-2 inline-block text-2xl">{s.label}</h3>
-              <p className="mt-4 max-w-sm text-sm font-light leading-relaxed text-muted-foreground">
-                {s.body}
-              </p>
+      <div className="bg-sand">
+        <section className="mx-auto max-w-[1400px] px-6 pt-16 pb-24 md:px-12 md:pt-20 md:pb-32">
+          <div className="grid gap-x-10 gap-y-14 md:grid-cols-3">
+            {services.map((s) => (
+              <Link key={s.label} to="/services" hash={s.to} className="group block">
+                <div className="overflow-hidden">
+                  <img
+                    src={s.img}
+                    alt={s.label}
+                    loading="lazy"
+                    width={900}
+                    height={1125}
+                    className="aspect-[4/5] w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.04]"
+                  />
+                </div>
+                <p className="mt-6 font-display text-2xl text-seaglass">{s.n}</p>
+                <h3 className="link-underline mt-2 inline-block text-2xl">{s.label}</h3>
+                <p className="mt-4 max-w-sm text-sm font-light leading-relaxed text-muted-foreground">
+                  {s.body}
+                </p>
+              </Link>
+            ))}
+          </div>
+          <div className="mt-14">
+            <Link to="/services" className="eyebrow link-underline">
+              All services
             </Link>
-          ))}
-        </div>
-        <div className="mt-14">
-          <Link to="/services" className="eyebrow link-underline">
-            All services
-          </Link>
-        </div>
-      </section>
+          </div>
+        </section>
+      </div>
 
       {/* CTA */}
-      <section className="bg-walnut text-primary-foreground">
+      <section className="bg-deep text-primary-foreground">
         <div className="mx-auto max-w-[1400px] px-6 py-24 text-center md:px-12">
           <p className="eyebrow !text-primary-foreground/70">Brand promise</p>
           <h2 className="mx-auto mt-6 max-w-3xl text-4xl leading-tight md:text-6xl">

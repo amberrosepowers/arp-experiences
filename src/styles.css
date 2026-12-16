@@ -6,7 +6,11 @@
 
 /*
  * ARP EXPERIENCES design system
- * Warm, rich, editorial — parchment cream, walnut, oxblood, brass.
+ * Coastal, editorial: parchment cream, sand, Atlantic blue, sea-glass green, brass.
+ *
+ * To change the palette, edit the brand colors in :root below.
+ * --deep colors the bands, footer and filled buttons; --highlight colors
+ * links, outline buttons and small accents.
  */
 
 @theme inline {
@@ -38,6 +42,10 @@
   --color-brass: var(--brass);
   --color-parchment: var(--parchment);
   --color-sand: var(--sand);
+  --color-atlantic: var(--atlantic);
+  --color-deep: var(--deep);
+  --color-highlight: var(--highlight);
+  --color-seaglass: var(--seaglass);
   --font-display: "Cormorant Garamond", Georgia, serif;
   --font-sans: "Archivo", "Helvetica Neue", sans-serif;
   --font-weight-light: 400;
@@ -47,23 +55,30 @@
   --radius: 0.125rem;
 
   --parchment: oklch(0.955 0.017 88);
-  --sand: oklch(0.915 0.025 84);
+  --sand: #e8dcc6;
   --walnut: oklch(0.32 0.038 55);
   --oxblood: oklch(0.34 0.088 27);
   --brass: oklch(0.62 0.078 72);
+  --atlantic: #2b4860;
+  --ink: #1f3140;
+  --seaglass: #5f8a78;
+
+  /* Where each brand color is used */
+  --deep: var(--atlantic);
+  --highlight: var(--atlantic);
 
   --background: var(--parchment);
-  --foreground: var(--walnut);
+  --foreground: var(--ink);
   --card: oklch(0.975 0.012 88);
-  --card-foreground: var(--walnut);
+  --card-foreground: var(--ink);
   --popover: oklch(0.975 0.012 88);
-  --popover-foreground: var(--walnut);
-  --primary: var(--oxblood);
+  --popover-foreground: var(--ink);
+  --primary: var(--deep);
   --primary-foreground: oklch(0.965 0.015 88);
   --secondary: var(--sand);
-  --secondary-foreground: var(--walnut);
+  --secondary-foreground: var(--ink);
   --muted: oklch(0.93 0.02 86);
-  --muted-foreground: oklch(0.5 0.03 62);
+  --muted-foreground: oklch(0.48 0.025 70);
   --accent: var(--brass);
   --accent-foreground: oklch(0.98 0.01 88);
   --destructive: oklch(0.45 0.14 28);
@@ -97,7 +112,7 @@
   }
 
   ::selection {
-    background: var(--oxblood);
+    background: var(--deep);
     color: var(--parchment);
   }
 }
@@ -108,12 +123,12 @@
   font-weight: 400;
   letter-spacing: 0.28em;
   text-transform: uppercase;
-  color: color-mix(in oklab, var(--walnut) 62%, transparent);
+  color: color-mix(in oklab, var(--ink) 62%, transparent);
 }
 
 @utility rule-thin {
   height: 1px;
-  background: color-mix(in oklab, var(--walnut) 22%, transparent);
+  background: color-mix(in oklab, var(--ink) 22%, transparent);
 }
 
 @utility link-underline {
@@ -144,15 +159,15 @@
   font-size: 0.6875rem;
   letter-spacing: 0.26em;
   text-transform: uppercase;
-  border: 1px solid var(--walnut);
-  background: var(--walnut);
+  border: 1px solid var(--deep);
+  background: var(--deep);
   color: var(--parchment);
   transition:
     background 0.4s ease,
     color 0.4s ease;
   &:hover {
     background: transparent;
-    color: var(--walnut);
+    color: var(--deep);
   }
 }
 
@@ -165,14 +180,14 @@
   font-size: 0.6875rem;
   letter-spacing: 0.26em;
   text-transform: uppercase;
-  border: 1px solid var(--walnut);
+  border: 1px solid var(--deep);
   background: transparent;
-  color: var(--walnut);
+  color: var(--deep);
   transition:
     background 0.4s ease,
     color 0.4s ease;
   &:hover {
-    background: var(--walnut);
+    background: var(--deep);
     color: var(--parchment);
   }
 }
@@ -193,7 +208,7 @@
     color 0.4s ease;
   &:hover {
     background: var(--parchment);
-    color: var(--walnut);
+    color: var(--deep);
   }
 }
 

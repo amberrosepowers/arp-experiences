@@ -61,7 +61,7 @@ export const Route = createFileRoute("/inquire")({
 });
 
 const fieldClass =
-  "mt-3 w-full border-b border-border bg-transparent pb-3 text-base font-light outline-none transition-colors placeholder:text-muted-foreground/60 focus:border-oxblood";
+  "mt-3 w-full border-b border-border bg-transparent pb-3 text-base font-light outline-none transition-colors placeholder:text-muted-foreground/60 focus:border-highlight";
 
 const labelClass = "eyebrow block";
 
@@ -226,7 +226,7 @@ function EmailOptIn() {
 function FinePrintSection() {
   return (
     <div className="space-y-8 border-t border-border pt-10">
-      <p className="font-display text-2xl text-oxblood">Let's Review the Fine Print</p>
+      <p className="font-display text-2xl text-highlight">Let's Review the Fine Print</p>
       {finePrint
         .filter((item) => !item.optional)
         .map((item) => (
@@ -372,12 +372,12 @@ function Inquire() {
       <Section className="!pt-0">
         <div className="grid gap-14 md:grid-cols-[1.2fr_1fr] md:items-start">
           <div>
-            <div className="mb-14 flex w-fit border border-walnut">
+            <div className="mb-14 flex w-fit border border-deep">
               <button
                 type="button"
                 onClick={() => setMode("quick")}
                 className={`eyebrow px-6 py-3 transition-colors ${
-                  mode === "quick" ? "bg-walnut text-parchment" : "text-walnut"
+                  mode === "quick" ? "bg-deep text-parchment" : "text-deep"
                 }`}
               >
                 Inquiry
@@ -386,7 +386,7 @@ function Inquire() {
                 type="button"
                 onClick={() => setMode("detailed")}
                 className={`eyebrow px-6 py-3 transition-colors ${
-                  mode === "detailed" ? "bg-walnut text-parchment" : "text-walnut"
+                  mode === "detailed" ? "bg-deep text-parchment" : "text-deep"
                 }`}
               >
                 Detailed Trip Inquiry
@@ -396,7 +396,7 @@ function Inquire() {
             <div>
               {mode === "quick" ? (
                 <form onSubmit={onSubmitQuick} className="space-y-10">
-                  <p className="font-display text-2xl text-oxblood">Client Intake</p>
+                  <p className="font-display text-2xl text-highlight">Client Intake</p>
                   <p className="text-xs font-light text-muted-foreground">* Required</p>
                   <div className="grid gap-10 sm:grid-cols-2">
                     <div>
@@ -522,7 +522,7 @@ function Inquire() {
                     </p>
                   )}
                   {status === "error" && (
-                    <p aria-live="polite" className="text-sm font-light text-oxblood">
+                    <p aria-live="polite" className="text-sm font-light text-highlight">
                       {error}
                     </p>
                   )}
@@ -530,7 +530,7 @@ function Inquire() {
               ) : (
                 <form onSubmit={onSubmitDetailed} className="space-y-14">
                   <div className="space-y-8">
-                    <p className="font-display text-2xl text-oxblood">Client Intake</p>
+                    <p className="font-display text-2xl text-highlight">Client Intake</p>
                     <p className="text-xs font-light text-muted-foreground">* Required</p>
                     <div className="grid gap-10 sm:grid-cols-2">
                       <div>
@@ -569,7 +569,7 @@ function Inquire() {
                   </div>
 
                   <div className="space-y-8">
-                    <p className="font-display text-2xl text-oxblood">Trip Details</p>
+                    <p className="font-display text-2xl text-highlight">Trip Details</p>
                     <div>
                       <label className={labelClass} htmlFor="d-destination">
                         Where would you like to go? *
@@ -674,7 +674,7 @@ function Inquire() {
                   </div>
 
                   <div className="space-y-8">
-                    <p className="font-display text-2xl text-oxblood">
+                    <p className="font-display text-2xl text-highlight">
                       Flight &amp; Airline Preferences
                     </p>
                     <div>
@@ -705,7 +705,7 @@ function Inquire() {
                   </div>
 
                   <div className="space-y-8">
-                    <p className="font-display text-2xl text-oxblood">Trip Preferences</p>
+                    <p className="font-display text-2xl text-highlight">Trip Preferences</p>
                     <div>
                       <label className={labelClass} htmlFor="bestExperience">
                         What would make this trip the best experience for you?
@@ -732,7 +732,7 @@ function Inquire() {
                   </div>
 
                   <div className="space-y-8">
-                    <p className="font-display text-2xl text-oxblood">
+                    <p className="font-display text-2xl text-highlight">
                       Health &amp; Dietary Information
                     </p>
                     <div>
@@ -780,7 +780,7 @@ function Inquire() {
                     </p>
                   )}
                   {status === "error" && (
-                    <p aria-live="polite" className="text-sm font-light text-oxblood">
+                    <p aria-live="polite" className="text-sm font-light text-highlight">
                       {error}
                     </p>
                   )}
