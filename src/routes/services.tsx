@@ -137,8 +137,8 @@ const offerings: Offering[] = [
   },
   {
     slug: "group-travel",
-    img: "/photos/alluz-arched-lounge.jpg",
-    imgAlt: "Double-height hotel lounge with arched windows looking out to the coast",
+    img: "/photos/comporta-indoor-pool.jpg",
+    imgAlt: "Long indoor pool beneath a vaulted wooden roof, framed by sheer curtains",
     blocks: [
       {
         title: "Group Travel & Retreats",

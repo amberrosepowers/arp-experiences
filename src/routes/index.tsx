@@ -7,7 +7,7 @@ const cardStays = "/photos/offering-hotel-seafront-room.jpg";
 const cardVillas = "/photos/service-travel-malta.jpg";
 const cardExperiences = "/photos/beach-restaurant-sunset.jpg";
 const cardSignature = "/photos/nazare-single-wave.jpg";
-const cardGroup = "/photos/alluz-arched-lounge.jpg";
+const cardGroup = "/photos/comporta-indoor-pool.jpg";
 const wideSuite = "/photos/white-ocean-suite.jpg";
 const promiseBackground = "/photos/comporta-empty-beach.jpg";
 
