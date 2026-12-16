@@ -104,15 +104,29 @@ const offerings: Offering[] = [
         inquireType: "Villa",
         inquireLabel: "Inquire about Villas, Charters, Cruises & Flights",
         lede: "Private villas, crewed yachts, private jets, cruises, and flights — arranged through partners we know and trust.",
-        paragraphs: [
-          "Whether you have a particular villa or yacht in mind, or would like us to find the right fit, we arrange it with the same personal attention as any hotel reservation, and stay in touch with the owner, crew, or operator before you arrive.",
-          "If you already know which cruise line and sailing you'd like to book, we can arrange it on your behalf with the same care and attention. Cruises often include onboard credit and other benefits depending on the ship, sailing, and partner program. Among the cruise lines we work with are Aman at Sea, Belmond, Explora Journeys, Four Seasons Yachts, National Geographic | Lindblad Expeditions, Orient Express Sailing Yachts, Ponant, Sea Cloud Cruises, Silversea, The Ritz-Carlton Yacht Collection, and Uniworld.",
-          "Flights from premium economy through first class are arranged and managed alongside the rest of your itinerary. When plans change, our flights desk team is there, with 24/7 support when a flight is delayed, a connection shifts, or the unexpected happens mid-trip.",
+        feeTiers: [
+          {
+            label: "Villas & Charters",
+            description:
+              "Whether you have a particular villa, yacht, or private jet in mind, or would like us to find the right fit, we arrange it with the same personal attention as any hotel reservation, and stay in touch with the owner, crew, or operator before you arrive.",
+            investment: "Planning fees, if any, are discussed during your consultation.",
+          },
+          {
+            label: "Cruises",
+            description:
+              "If you already know which cruise line and sailing you'd like to book, we can arrange it on your behalf with the same care and attention. Cruises often include onboard credit and other benefits depending on the ship, sailing, and partner program. Among the cruise lines we work with are Aman at Sea, Belmond, Explora Journeys, Four Seasons Yachts, National Geographic | Lindblad Expeditions, Orient Express Sailing Yachts, Ponant, Sea Cloud Cruises, Silversea, The Ritz-Carlton Yacht Collection, and Uniworld.",
+            investment: "Always complimentary.",
+          },
+          {
+            label: "Flights",
+            description:
+              "Flights from premium economy through first class are arranged and managed alongside the rest of your itinerary. When plans change, our flights desk team is there, with 24/7 support when a flight is delayed, a connection shifts, or the unexpected happens mid-trip.",
+            investment:
+              "A $50 per person ticketing fee applies to flight bookings. Any additional planning fees are discussed during your consultation.",
+          },
         ],
-        investment: "Cruise bookings are always complimentary",
-        pricingNote:
-          "For villas, yacht and private jet charters, and flights, planning fees, if any, are discussed during your consultation. Share your dates, destination, and party size, and we'll send a curated selection of options.",
-        finenote: "A $50 per person ticketing fee applies to flight bookings.",
+        finenote:
+          "Share your dates, destination, and party size, and we'll send a curated selection of options.",
       },
     ],
   },
