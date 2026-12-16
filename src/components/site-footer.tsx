@@ -7,9 +7,9 @@ const instagramPreview = [
   "/photos/sea-cloud-deck.jpg",
   "/photos/surf-lineup-soft-blue.jpg",
   "/photos/white-suite-ocean-view.jpg",
-  "/photos/nazare-blue-bay-cliffs.jpg",
-  "/photos/roundhill-white-pavilion.jpg",
   "/photos/aethos-arched-windows.jpg",
+  "/photos/roundhill-white-pavilion.jpg",
+  "/photos/nazare-blue-bay-cliffs.jpg",
 ];
 
 export function SiteFooter() {
