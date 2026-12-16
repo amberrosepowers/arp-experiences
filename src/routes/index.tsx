@@ -31,14 +31,14 @@ export const Route = createFileRoute("/")({
       { property: "og:type", content: "website" },
       {
         property: "og:image",
-        content: "https://www.arpexperiences.com/photos/coast-dunes-beach-club-wide.jpg",
+        content: "https://www.arpexperiences.com/photos/og-roundhill-pool.jpg",
       },
-      { property: "og:image:width", content: "2133" },
-      { property: "og:image:height", content: "1600" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:image",
-        content: "https://www.arpexperiences.com/photos/coast-dunes-beach-club-wide.jpg",
+        content: "https://www.arpexperiences.com/photos/og-roundhill-pool.jpg",
       },
     ],
   }),
