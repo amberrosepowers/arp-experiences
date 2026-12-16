@@ -180,16 +180,16 @@ function Home() {
             Designing exceptional stays &amp; experiences along the world&rsquo;s most beautiful
             coastlines.
           </h1>
-          <p className="mx-auto mt-8 max-w-3xl text-base font-light leading-relaxed !text-primary-foreground/80 md:text-lg">
+          <p className="mx-auto mt-8 max-w-3xl text-base font-light leading-relaxed text-pretty !text-primary-foreground/80 md:text-lg">
             ARP Experiences is a relationship-led travel company born from a love of hospitality and
             experience design.
           </p>
-          <p className="mx-auto mt-5 max-w-3xl text-base font-light leading-relaxed !text-primary-foreground/80 md:text-lg">
+          <p className="mx-auto mt-5 max-w-3xl text-base font-light leading-relaxed text-pretty !text-primary-foreground/80 md:text-lg">
             We have a deep admiration for the ocean and every shore it touches: a rugged Atlantic
             coastline, a glamorous riviera, a remote island and its surf, a fishing village at first
             light, or open water from the deck of a yacht.
           </p>
-          <p className="mx-auto mt-5 max-w-3xl text-base font-light leading-relaxed !text-primary-foreground/80 md:text-lg">
+          <p className="mx-auto mt-5 max-w-3xl text-base font-light leading-relaxed text-pretty !text-primary-foreground/80 md:text-lg">
             We don&rsquo;t simply arrange travel; we design the experience around it, and the way
             you want it to feel.
           </p>
