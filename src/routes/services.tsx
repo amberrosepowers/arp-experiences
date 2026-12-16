@@ -224,8 +224,8 @@ const offerings: Offering[] = [
   },
   {
     slug: "signature-experiences",
-    img: "/photos/experience-atlantic-waves.jpg",
-    imgAlt: "Atlantic waves rolling in under a grey sky",
+    img: "/photos/nazare-single-wave.jpg",
+    imgAlt: "A single wave breaking off Nazaré under a grey Atlantic sky",
     blocks: [
       {
         title: "Signature Experiences",
