@@ -156,7 +156,7 @@ const services = [
   {
     n: "IV",
     label: "Signature Experiences",
-    body: "The experience the trip is built around — a big-wave experience in Nazaré, private chefs and guided days, and access to Formula 1, championship golf, concerts, and sporting events.",
+    body: "The experience the trip is built around — big-wave days in Nazaré, surf expeditions, the Masters, Formula 1 or the World Cup, VIP concerts, and private culinary experiences.",
     to: "signature-experiences",
     img: cardSignature,
   },
