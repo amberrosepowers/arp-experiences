@@ -18,14 +18,14 @@ export const Route = createFileRoute("/services")({
       { property: "og:type", content: "website" },
       {
         property: "og:image",
-        content: "https://www.arpexperiences.com/photos/stay-veranda-palms.jpg",
+        content: "https://www.arpexperiences.com/photos/alluz-golden-french-doors.jpg",
       },
       { property: "og:image:width", content: "1600" },
       { property: "og:image:height", content: "2133" },
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:image",
-        content: "https://www.arpexperiences.com/photos/stay-veranda-palms.jpg",
+        content: "https://www.arpexperiences.com/photos/alluz-golden-french-doors.jpg",
       },
     ],
   }),
@@ -62,8 +62,8 @@ type Offering = {
 const offerings: Offering[] = [
   {
     slug: "coastal-stays",
-    img: "/photos/stay-veranda-palms.jpg",
-    imgAlt: "Balcony with striped awning and a table for two among the palms",
+    img: "/photos/alluz-golden-french-doors.jpg",
+    imgAlt: "Tall French doors opening onto a balcony above the beach in golden light",
     blocks: [
       {
         title: "Coastal Stays",

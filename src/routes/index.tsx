@@ -3,7 +3,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 const heroPlaceholder = "/photos/roundhill-infinity-pool.jpg";
 const founderPortrait = "/photos/founder-amber.jpg";
 
-const cardStays = "/photos/stay-veranda-palms.jpg";
+const cardStays = "/photos/alluz-golden-french-doors.jpg";
 const cardExperiences = "/photos/coast-aerial-cliffs-bay.jpg";
 const cardGroup = "/photos/roundhill-pavilion.jpg";
 
