@@ -97,7 +97,7 @@ function About() {
         centered
         eyebrow="About"
         title="Where travel, hospitality, and experience design align."
-        intro="Designing exceptional stays & experiences along the world's most beautiful coastlines. ARP Experiences is a relationship-led travel company. We don't simply arrange travel. We create experiences around it."
+        intro="ARP Experiences is a relationship-led travel company designing exceptional stays and experiences along the world's most beautiful coastlines. We don't simply arrange travel; we create the experience around it."
         introClassName="max-w-4xl"
       />
 
