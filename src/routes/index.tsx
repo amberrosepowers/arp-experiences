@@ -186,8 +186,8 @@ function Home() {
           </p>
           <p className="mx-auto mt-5 max-w-3xl text-base font-light leading-relaxed text-pretty !text-primary-foreground/80 md:text-lg">
             We have a deep admiration for the ocean and every shore it touches: a rugged Atlantic
-            coastline, a glamorous riviera, a remote island and its surf, a fishing village at first
-            light, or open water from the deck of a yacht.
+            coastline, a glamorous riviera, a remote island with world-class surf, a fishing village
+            at first light, or open water from the deck of a yacht.
           </p>
           <p className="mx-auto mt-5 max-w-3xl text-base font-light leading-relaxed text-pretty !text-primary-foreground/80 md:text-lg">
             We don&rsquo;t simply arrange travel; we design the experience around it, and the way
