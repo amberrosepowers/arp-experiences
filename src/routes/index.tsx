@@ -200,12 +200,12 @@ function Home() {
           <p className="mx-auto mt-5 max-w-3xl text-base font-light leading-relaxed text-pretty !text-primary-foreground/80 md:text-lg">
             We don&rsquo;t simply arrange travel; we design how it feels.
           </p>
-          <p className="mx-auto mt-10 max-w-4xl font-display text-2xl leading-tight md:text-4xl">
-            Travel, thoughtfully experienced.
-          </p>
-          <p className="mx-auto mt-5 max-w-2xl font-display text-lg italic leading-snug text-pretty !text-primary-foreground/80 md:text-xl">
+          <p className="mx-auto mt-10 max-w-2xl font-display text-lg italic leading-snug text-pretty !text-primary-foreground/80 md:text-xl">
             We are drawn to the places where land meets the sea, and where hospitality and a sense
             of place come together.
+          </p>
+          <p className="mx-auto mt-8 max-w-4xl font-display text-2xl leading-tight md:text-4xl">
+            Travel, thoughtfully experienced.
           </p>
           <Link to="/inquire" className="btn-arp-ghost mt-10">
             Inquire
