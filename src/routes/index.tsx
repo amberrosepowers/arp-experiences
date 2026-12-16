@@ -133,8 +133,8 @@ const services = [
   },
   {
     n: "II",
-    label: "Villas, Charters & Cruises",
-    body: "Private villas, crewed yachts, private jets, and cruises, with a selection of options to choose from. Cruise bookings are always complimentary.",
+    label: "Villas, Charters, Cruises & Flights",
+    body: "Private villas, crewed yachts, cruises, and flights, from premium cabins to private jets, with options to choose from. Cruise bookings are always complimentary.",
     to: "villas-charters-cruises",
     img: cardVillas,
   },

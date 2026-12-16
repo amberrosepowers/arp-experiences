@@ -8,13 +8,13 @@ export const Route = createFileRoute("/services")({
       {
         name: "description",
         content:
-          "Hotel bookings, villas, charters and cruises, itinerary planning, and group travel from ARP Experiences. Hotel and cruise bookings are always complimentary.",
+          "Hotel bookings, villas, charters, cruises and flights, itinerary planning, and group travel from ARP Experiences. Hotel and cruise bookings are always complimentary.",
       },
       { property: "og:title", content: "Services — ARP Experiences" },
       {
         property: "og:description",
         content:
-          "Hotel bookings, villas, charters and cruises, itinerary planning, and group travel.",
+          "Hotel bookings, villas, charters, cruises and flights, itinerary planning, and group travel.",
       },
       { property: "og:type", content: "website" },
       {
@@ -98,19 +98,20 @@ const offerings: Offering[] = [
     imgAlt: "Pool framed by stone pines and loungers under a soft sky",
     blocks: [
       {
-        title: "Villas, Charters & Cruises",
+        title: "Villas, Charters, Cruises & Flights",
         num: "II",
         inquireType: "Villa",
-        inquireLabel: "Inquire about villas, charters & cruises",
-        lede: "Private villas, crewed yachts, private jets, and cruises, arranged through partners we know and trust.",
-        bestFor: "A villa for the week, a yacht charter, a private flight, or a cruise.",
+        inquireLabel: "Inquire about villas, charters, cruises & flights",
+        lede: "Private villas, crewed yachts, cruises, and flights, from premium cabins to private jets, arranged through partners we know and trust.",
+        bestFor: "A villa for the week, a yacht charter, a cruise, or flights to get you there.",
         paragraphs: [
           "Share your dates, destination, and party size, and we'll send a selection of options to choose from. Whether you have a particular villa, yacht, or sailing in mind or would like us to find the right fit, we arrange it with the same personal attention as any hotel reservation and stay in touch with the owner, crew, or cruise line before you arrive.",
+          "For flights, we book premium economy, business, and first class on commercial airlines, as well as private jet charters, and can coordinate them with the rest of your trip.",
           "Among the cruise lines and small ships we work with are Sea Cloud, Aman at Sea, Four Seasons Yachts, Orient Express, Ponant, and The Ritz-Carlton Yacht Collection.",
         ],
         investment: "Cruise bookings are always complimentary",
         pricingNote:
-          "For villas and yacht or private jet charters, planning fees, if any, are discussed during your consultation.",
+          "For villas, yacht or private jet charters, and flights, planning fees, if any, are discussed during your consultation.",
       },
     ],
   },
@@ -384,9 +385,9 @@ function Services() {
         <div className="border-t border-border pt-14 text-center">
           <p className="eyebrow">Also arranged</p>
           <p className="mx-auto mt-6 max-w-2xl text-sm font-light leading-relaxed text-muted-foreground">
-            Signature experiences such as surf, sailing, and private boat days, and flights from
-            premium economy to first class. Each can be arranged on its own or alongside any of the
-            above, with planning fees, if any, discussed during your consultation.
+            Signature experiences such as surf, sailing, and private boat days, arranged on their
+            own or alongside any of the above, with planning fees, if any, discussed during your
+            consultation.
           </p>
         </div>
       </Section>

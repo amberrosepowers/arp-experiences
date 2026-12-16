@@ -32,7 +32,7 @@ const faqs = [
   },
   {
     q: "Why don't you publish set fees?",
-    a: "Because no two trips ask for the same thing. Hotel and cruise bookings are always complimentary. For villas, charters, itineraries, and group travel, we would rather understand what you have in mind first, so planning fees, if any, are discussed during your consultation. Anything agreed is outlined in one clear quote for your approval before work begins.",
+    a: "Because no two trips ask for the same thing. Hotel and cruise bookings are always complimentary. For villas, charters, flights, itineraries, and group travel, we would rather understand what you have in mind first, so planning fees, if any, are discussed during your consultation. Anything agreed is outlined in one clear quote for your approval before work begins.",
   },
   {
     q: "I already booked my hotel directly. Can we still work together?",

@@ -80,7 +80,7 @@ const process = [
   {
     n: "03",
     title: "Formalize",
-    body: "Hotel and cruise bookings are always complimentary. For villas, charters, itineraries, and group travel, any planning fees are discussed during your consultation, and everything is agreed before work begins.",
+    body: "Hotel and cruise bookings are always complimentary. For villas, charters, flights, itineraries, and group travel, any planning fees are discussed during your consultation, and everything is agreed before work begins.",
   },
   {
     n: "04",
@@ -134,7 +134,7 @@ const faqs = [
   },
   {
     q: "Why don't you publish set fees?",
-    a: "Because no two trips ask for the same thing. Hotel and cruise bookings are always complimentary. For villas, charters, itineraries, and group travel, we would rather understand what you have in mind first, so planning fees, if any, are discussed during your consultation. Anything agreed is outlined in one clear quote for your approval before work begins.",
+    a: "Because no two trips ask for the same thing. Hotel and cruise bookings are always complimentary. For villas, charters, flights, itineraries, and group travel, we would rather understand what you have in mind first, so planning fees, if any, are discussed during your consultation. Anything agreed is outlined in one clear quote for your approval before work begins.",
   },
   {
     q: "I already booked my hotel directly. Can we still work together?",
@@ -179,7 +179,7 @@ const finePrint = [
   {
     name: "agreeFees",
     description:
-      "Hotel and cruise bookings are always complimentary, whether we book for you or you reserve through our client portal. For villas, charters, itineraries, and group travel, planning fees, if any, are discussed during your consultation. Whatever you choose, you'll receive one clear quote to approve before any work begins.",
+      "Hotel and cruise bookings are always complimentary, whether we book for you or you reserve through our client portal. For villas, charters, flights, itineraries, and group travel, planning fees, if any, are discussed during your consultation. Whatever you choose, you'll receive one clear quote to approve before any work begins.",
     agreement: "Yes, I agree to pay any planning fees if applicable to my chosen services.",
   },
   {
@@ -451,6 +451,7 @@ function Inquire() {
                         <option>Cruise</option>
                         <option>Villa</option>
                         <option>Yacht Charter</option>
+                        <option>Flights</option>
                         <option>Private Aviation</option>
                         <option>Something Else</option>
                       </select>
@@ -636,6 +637,7 @@ function Inquire() {
                         <option>Cruise</option>
                         <option>Villa</option>
                         <option>Yacht Charter</option>
+                        <option>Flights</option>
                         <option>Private Aviation</option>
                         <option>Something Else</option>
                       </select>
