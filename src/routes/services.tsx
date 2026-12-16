@@ -184,11 +184,11 @@ const offerings: Offering[] = [
         inquireLabel: "Inquire about Signature Experiences",
         lede: "Sometimes the experience is the reason for the trip — and everything else is planned around it.",
         paragraphs: [
-          "Through our trusted destination partners, we arrange the moments that are difficult to find or book on your own — from big-wave surfing in Nazaré with Nic Von Rupp to a private chef at your villa or a guided day with a local expert. Whether it's a single experience or the centerpiece of a larger journey, we can plan the stay, transportation, and the rest of the trip around it.",
+          "Through our trusted destination partners, we arrange the moments that are difficult to find or book on your own — from a big-wave experience in Nazaré to a private chef at your villa or a guided day with a local expert. Whether it's a single experience or the centerpiece of a larger journey, we can plan the stay, transportation, and the rest of the trip around it.",
           "We also secure access to sought-after events: Formula 1, championship golf, concerts, and the sporting moments worth traveling for.",
         ],
         items: [
-          "Big-wave surfing and other once-in-a-lifetime experiences",
+          "Big-wave experiences in Nazaré and other once-in-a-lifetime moments",
           "Tickets to Formula 1, championship golf, concerts, and sporting events",
           "Private chefs, guides, and specialists",
           "Accommodations and transportation planned around the experience",
