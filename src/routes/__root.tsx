@@ -81,7 +81,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       {
         title:
-          "ARP Experiences — Designing exceptional stays & experiences along the world’s most beautiful coastlines.",
+          "ARP Experiences — Coastal travel, thoughtfully experienced.",
       },
       {
         name: "description",
