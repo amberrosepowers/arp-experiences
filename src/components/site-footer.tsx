@@ -4,7 +4,7 @@ const instagramPreview = [
   "/photos/comporta-indoor-pool.jpg",
   "/photos/lisbon-azulejo-hallway.jpg",
   "/photos/coast-golden-cliffs.jpg",
-  "/photos/roundhill-pool-loungers.jpg",
+  "/photos/coast-cliffs-surf-beach.jpg",
   "/photos/dunes-beach-house.jpg",
   "/photos/roundhill-palm-sunset.jpg",
 ];
