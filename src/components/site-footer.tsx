@@ -1,14 +1,14 @@
 import { Link } from "@tanstack/react-router";
 
 const instagramPreview = [
-  "/photos/lisbon-azulejo-hallway.jpg",
   "/photos/roundhill-umbrella-infinity-pool.jpg",
-  "/photos/white-suite-ocean-view.jpg",
+  "/photos/lisbon-azulejo-hallway.jpg",
   "/photos/clear-turquoise-bay.jpg",
-  "/photos/roundhill-white-pavilion.jpg",
-  "/photos/surf-lineup-soft-blue.jpg",
   "/photos/sea-cloud-deck.jpg",
+  "/photos/surf-lineup-soft-blue.jpg",
+  "/photos/white-suite-ocean-view.jpg",
   "/photos/nazare-blue-bay-cliffs.jpg",
+  "/photos/roundhill-white-pavilion.jpg",
   "/photos/aethos-arched-windows.jpg",
 ];
 
