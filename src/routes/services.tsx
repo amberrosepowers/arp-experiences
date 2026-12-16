@@ -234,13 +234,13 @@ const offerings: Offering[] = [
         inquireLabel: "Inquire about Signature Experiences",
         lede: "Sometimes the experience is the reason for the trip — and everything else is planned around it.",
         paragraphs: [
-          "Through our trusted destination partners, we arrange the moments that are difficult to find or book on your own — from a big-wave experience in Nazaré to a private chef at your villa or a guided day with a local expert. Whether it's a single experience or the centerpiece of a larger journey, we can plan the stay, transportation, and the rest of the trip around it.",
-          "We also secure access to the events worth traveling for, from a regatta on the Riviera or links golf by the sea to the World Cup and front-row concerts.",
+          "Through our trusted destination partners, we arrange the moments that are difficult to find or book on your own — from a big-wave experience in Nazaré to Formula 1 on the Riviera or a day on the water at Les Voiles de St‑Tropez. Whether it's a single experience or the centerpiece of a larger journey, we can plan the stay, transportation, and the rest of the trip around it.",
+          "We also secure access to the events worth traveling for, from links golf by the sea to the World Cup and front-row concerts.",
         ],
         items: [
           "Big-wave experiences in Nazaré",
           "Surf expeditions to remote breaks, with guides who know the water",
-          "Private yacht days and sailing events, such as Les Voiles de St-Tropez and the America's Cup",
+          "Private yacht days and sailing events, such as Les Voiles de St‑Tropez and the America's Cup",
           "Sporting events on the coast: Formula 1 on the Riviera and in Miami, and links golf at St Andrews, the Open, and Pebble Beach",
           "VIP concert experiences",
           "Private food and culinary experiences, including chefs at your villa",
