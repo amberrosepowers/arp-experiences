@@ -222,7 +222,8 @@ function About() {
               The coast runs through all of it. Amber is always in search of the perfect beach, and
               she pays attention to what makes a coastline worth the journey: the feel of the sand,
               the color of the water, the nature around it, and the rhythm of the seaside towns
-              nearby, from morning markets and fishing boats to long lunches by the sea.
+              nearby, from morning markets and fishing boats to long lunches by the sea and riviera
+              evenings that stretch past midnight.
             </p>
             <p className="font-display text-xl italic leading-snug text-foreground">
               She is drawn to the places where land meets the sea, and where hospitality and a sense
