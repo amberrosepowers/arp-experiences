@@ -13,7 +13,7 @@ const promiseBackground = "/photos/comporta-empty-beach.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "ARP Experiences — Coastal travel, thoughtfully experienced." },
+      { title: "ARP Experiences — Travel, thoughtfully experienced." },
       {
         name: "description",
         content:
@@ -21,7 +21,7 @@ export const Route = createFileRoute("/")({
       },
       {
         property: "og:title",
-        content: "ARP Experiences — Coastal travel, thoughtfully experienced.",
+        content: "ARP Experiences — Travel, thoughtfully experienced.",
       },
       {
         property: "og:description",
