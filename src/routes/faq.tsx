@@ -52,7 +52,7 @@ const faqs = [
   },
   {
     q: "Can I work with ARP Experiences for a short weekend away?",
-    a: "Absolutely. We work with travelers planning everything from a single hotel stay to a longer, more layered trip. For itinerary planning, the scope, and any planning fee, will depend on the destination, length, complexity, and level of support required.",
+    a: "Absolutely. We work with travelers planning everything from a hotel stay to a longer, more layered trip. For itinerary planning, the scope, and any planning fee, will depend on the destination, length, complexity, and level of support required.",
   },
   {
     q: "Do you work with Airbnb or VRBO?",
