@@ -214,7 +214,7 @@ const offerings: Offering[] = [
             description:
               "Flights from premium economy through first class are arranged and managed alongside the rest of your itinerary. When plans change, our flights desk team is there, with 24/7 support when a flight is delayed, a connection shifts, or the unexpected happens mid-trip.",
             investment:
-              "A $50 per person ticketing fee applies to flight bookings. Any additional planning fees are discussed during your consultation.",
+              "A $50 per person ticketing fee applies to flight bookings.",
           },
         ],
         finenote:
